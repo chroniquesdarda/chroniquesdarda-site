@@ -225,6 +225,9 @@ STORIES = [
 # recadrée sur x 660-1400, y 60-440.
 H1_SUB = {'les-enfants-de-hurin': 'le résumé complet de la légende', 'beren-et-luthien': 'le résumé complet de la légende', 'sauron': "toute son histoire, de Mairon à l'Œil", 'galadriel': "toute son histoire, de Valinor à l'Anneau", 'gollum': 'toute son histoire, de Sméagol à la Montagne du Destin'}
 
+META = {'/': ("Les Chroniques d'Arda : les légendes de Tolkien", 'Les grandes légendes de Tolkien racontées en entier, en vidéo et à lire : Húrin, Beren et Lúthien, Sauron, Galadriel, Gollum… avec des cartes.'), '/histoires/les-enfants-de-hurin/': ('Les Enfants de Húrin : résumé complet avec carte', None), '/histoires/beren-et-luthien/': ('Beren et Lúthien : résumé complet de la légende', "Résumé complet de Beren et Lúthien : l'anneau de Finrod, Huan, Sauron vaincu, le Silmaril arraché à Morgoth et le choix de Lúthien."), '/histoires/sauron/': ("Sauron : toute son histoire, de Mairon à l'Œil", "L'histoire complète de Sauron : Mairon, lieutenant de Morgoth, Annatar et les Anneaux, la chute de Númenor, la Dernière Alliance et sa fin."), '/histoires/galadriel/': ("Galadriel : toute son histoire, de Valinor à l'Anneau", "L'histoire complète de Galadriel selon Tolkien : les Deux Arbres, la révolte des Noldor, Nenya, la Lórien et le refus de l'Anneau."), '/histoires/gollum/': ("Gollum : toute l'histoire de Sméagol (Tolkien)", "L'histoire complète de Gollum : Sméagol et Déagol, cinq siècles sous la montagne, Bilbon, la traque et la Montagne du Destin. Avant le film."), '/glossaire/morgoth/': ('Morgoth (Melkor) : le premier Seigneur des Ténèbres', 'Qui est Morgoth (Melkor) chez Tolkien : la discorde des Ainur, les Deux Arbres, le vol des Silmarils, Angband et sa chute dans le Vide.'), '/glossaire/feanor/': ('Fëanor : le créateur des Silmarils chez Tolkien', "Qui est Fëanor dans Le Silmarillion : les Silmarils, le serment, le massacre d'Alqualondë, les navires de Losgar et sa mort au Beleriand."), '/glossaire/silmarils/': ('Les Silmarils : les joyaux de Fëanor et leur destin', 'Que sont les Silmarils de Tolkien : les joyaux de Fëanor, leur vol par Morgoth, et leur destin dans le ciel, la terre et la mer.'), '/glossaire/anneaux-de-pouvoir/': ('Les Anneaux de Pouvoir : qui les a forgés et portés', "Les Anneaux de Pouvoir de Tolkien : les Trois, les Sept, les Neuf et l'Unique. Qui les a forgés, qui les porte, ce qu'ils deviennent."), '/glossaire/numenor/': ("Númenor : l'histoire de l'île engloutie de Tolkien", "L'histoire de Númenor : l'île offerte aux Hommes, Sauron conseiller d'Ar-Pharazôn, l'engloutissement, et l'origine d'Aragorn."), '/glossaire/nazgul/': ('Les Nazgûl : qui sont les Neuf Cavaliers Noirs ?', "Qui sont les Nazgûl : neuf rois asservis par Sauron, le Roi-Sorcier d'Angmar, Minas Morgul, la traque de Frodon et leur fin."), '/glossaire/gandalf/': ('Gandalf : qui est vraiment le magicien gris ?', "Qui est Gandalf : Olórin le Maia, l'un des cinq Istari, porteur de l'Anneau de Feu, mort face au Balrog et revenu en Gandalf le Blanc."), '/glossaire/saroumane/': ('Saroumane : comment le chef des magiciens a trahi', "L'histoire de Saroumane : chef des Istari, seigneur d'Orthanc, piégé par le palantír, vaincu par les Ents, tué dans la Comté."), '/glossaire/derniere-alliance/': ('La Dernière Alliance des Elfes et des Hommes', "La Dernière Alliance des Elfes et des Hommes : Dagorlad, le siège de Barad-dûr, le duel contre Sauron, Isildur et l'Anneau."), '/guides/par-ou-commencer-tolkien/': ("Par où commencer Tolkien ? L'ordre de lecture", 'Dans quel ordre lire Tolkien : Le Hobbit, Le Seigneur des Anneaux, Les Enfants de Húrin, Le Silmarillion… avec les traductions françaises.'), '/chronologie-des-ages/': ('Chronologie de Tolkien : les Âges de la Terre du Milieu', "La chronologie de Tolkien Âge par Âge : les Années des Arbres, Morgoth, Númenor, les Anneaux et la Guerre de l'Anneau, avec les dates clés."), '/glossaire/': ('Glossaire de Tolkien : les noms expliqués', "Les noms de l'univers de Tolkien expliqués simplement : Morgoth, Fëanor, Silmarils, Valar, Nazgûl, Gandalf… avec des fiches illustrées."), '/a-propos/': ("À propos des Chroniques d'Arda", "Qui sont Les Chroniques d'Arda : nos sources (les livres de Tolkien), notre méthode, et ce qui est fait avec l'IA sur la chaîne et le site.")}
+ABOUT = {'les-enfants-de-hurin': ('Les Enfants de Húrin', 'des Enfants de Húrin'), 'beren-et-luthien': ('Beren et Lúthien', 'de Beren et Lúthien'), 'sauron': ('Sauron', "de l'histoire de Sauron"), 'galadriel': ('Galadriel', "de l'histoire de Galadriel"), 'gollum': ('Gollum', "de l'histoire de Gollum"), 'morgoth': ('Morgoth', ''), 'feanor': ('Fëanor', ''), 'silmarils': ('les Silmarils', ''), 'anneaux-de-pouvoir': ('les Anneaux de Pouvoir', ''), 'numenor': ('Númenor', ''), 'nazgul': ('les Nazgûl', ''), 'gandalf': ('Gandalf', ''), 'saroumane': ('Saroumane', ''), 'derniere-alliance': ('la Dernière Alliance', '')}
+
 MAPS = {
     "turin": {
         "img": "/assets/img/hurin/carte-turin.webp",
@@ -261,6 +264,11 @@ def ld(obj):
     return f'<script type="application/ld+json">{json.dumps(obj, ensure_ascii=False)}</script>'
 
 
+def crumbs_nav(items):
+    parts = [f'<a href="{u}">{html.escape(n)}</a>' for n, u in items[:-1]] + [f'<span aria-current="page">{html.escape(items[-1][0])}</span>']
+    return '<nav class="crumbs" aria-label="Fil d\'Ariane">' + ' <span aria-hidden="true">›</span> '.join(parts) + '</nav>'
+
+
 def crumbs(items):
     return ld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + u} for i, (n, u) in enumerate(items)]})
@@ -268,6 +276,9 @@ def crumbs(items):
 
 def head(title, desc, path, image, extra=""):
     extra = ld(ORG) + extra
+    if path in META:
+        title = META[path][0]
+        desc = META[path][1] or desc
     url = SITE + path
     return f"""<!doctype html>
 <html lang="fr">
@@ -342,7 +353,7 @@ def foot():
 
 def newsletter(source):
     return f"""<section class="letter" aria-labelledby="letter-t">
-  <h2 id="letter-t">Recevoir la prochaine chronique</h2>
+  <p class="letter-h" id="letter-t">Recevoir la prochaine chronique</p>
   <p>Un e-mail à chaque nouvelle légende, rien d'autre. Désinscription en un clic.</p>
   <form name="newsletter" method="POST" action="/merci/" data-netlify="true" netlify-honeypot="pot">
     <input type="hidden" name="form-name" value="newsletter">
@@ -446,9 +457,10 @@ def strip_tags(t):
     return re.sub(r"<[^>]+>", "", t)
 
 
-def faq_html(items, hid="faq"):
+def faq_html(items, hid="faq", sujet=""):
     qa = "".join(f'<div class="qa"><h3>{html.escape(q)}</h3><p>{r}</p></div>' for q, r in items)
-    return f'<section class="faq" aria-labelledby="{hid}"><h2 id="{hid}">Questions fréquentes</h2>{qa}</section>'
+    h = "Questions fréquentes" + (f" sur {html.escape(sujet)}" if sujet else "")
+    return f'<section class="faq" aria-labelledby="{hid}"><h2 id="{hid}">{h}</h2>{qa}</section>'
 
 
 def faq_ld(items):
@@ -488,12 +500,12 @@ def article(story):
     others = "".join(card(s) for s in STORIES if s.get("slug") != story["slug"])
     ess = ""
     if story.get("essentiel"):
-        ess = '<aside class="essentiel" aria-labelledby="ess-t"><h2 id="ess-t">L\'essentiel</h2><ul>' + "".join(f"<li>{x}</li>" for x in story["essentiel"]) + "</ul></aside>"
+        ess = f'<aside class="essentiel" aria-labelledby="ess-t"><h2 id="ess-t">L\'essentiel sur {html.escape(ABOUT[story["slug"]][0])}</h2><ul>' + "".join(f"<li>{x}</li>" for x in story["essentiel"]) + "</ul></aside>"
     pers = ""
     if story.get("personnages"):
-        pers = '<section class="cast" aria-labelledby="personnages"><h2 id="personnages">Les personnages</h2><dl>' + "".join(
+        pers = f'<section class="cast" aria-labelledby="personnages"><h2 id="personnages">Les personnages {html.escape(ABOUT[story["slug"]][1])}</h2><dl>' + "".join(
             f"<dt>{html.escape(n)}</dt><dd>{html.escape(d)}</dd>" for n, d in story["personnages"]) + "</dl></section>"
-    faq = faq_html(story["faq"]) if story.get("faq") else ""
+    faq = faq_html(story["faq"], sujet=ABOUT[story["slug"]][0]) if story.get("faq") else ""
     src = f'<p class="sources small">Sources : {html.escape(story["sources"])}</p>' if story.get("sources") else ""
     if yt:
         watch = f"""<div class="watch">
@@ -512,6 +524,7 @@ def article(story):
   <header class="story-head">
     <img class="story-bg" src="{hero}-1600.webp" srcset="{hero}-800.webp 800w, {hero}-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="{html.escape(story['hero_alt'])}" fetchpriority="high">
     <div class="story-title">
+      {crumbs_nav([("Accueil", "/"), ("Les récits", "/#recits"), (story["title"], path)])}
       <p class="kicker">{html.escape(story['kicker'])}</p>
       <h1>{html.escape(story['title'])}<span class="h1-sub">{html.escape(H1_SUB.get(story['slug'], ''))}</span></h1>
       <p class="lede">{html.escape(story['lede'])}</p>
@@ -532,7 +545,7 @@ def article(story):
   {faq}
 
   <aside class="books" aria-labelledby="books-t">
-    <h2 id="books-t">Lire la légende</h2>
+    <h2 id="books-t">Quel livre lire sur {html.escape(ABOUT[story['slug']][0])} ?</h2>
     <ul>{books}</ul>
     <p class="small">Liens affiliés Amazon : la chaîne touche une petite commission, sans surcoût pour vous. Choisissez l'édition qui vous plaît, poche, illustrée ou coffret. Pas sûr de l'ordre ? Voir <a href="/guides/par-ou-commencer-tolkien/">par où commencer Tolkien</a>.</p>
     {src}
@@ -540,7 +553,7 @@ def article(story):
 </article>
 {newsletter(story['slug'])}
 <section class="more" aria-labelledby="more-t">
-  <h2 id="more-t">Les autres récits</h2>
+  <h2 id="more-t">Les autres légendes de Tolkien</h2>
   <div class="cards">{others}</div>
 </section>
 </main>
@@ -655,7 +668,7 @@ def guide():
   <h2 id="decouvrir">Découvrir les légendes avant de lire</h2>
   <p>Si une histoire du Premier Âge vous intimide, nos chroniques la racontent en entier en un quart d'heure, carte à l'appui : <a href="/histoires/les-enfants-de-hurin/">Les Enfants de Húrin</a>, <a href="/histoires/beren-et-luthien/">Beren et Lúthien</a>, <a href="/histoires/sauron/">Sauron</a>, <a href="/histoires/galadriel/">Galadriel</a> et <a href="/histoires/gollum/">Gollum</a>. Pour vous repérer, gardez sous la main <a href="/chronologie-des-ages/">la chronologie des Âges</a> et <a href="/glossaire/">le glossaire</a>.</p>
 </div>
-{faq_html(GUIDE_FAQ)}
+{faq_html(GUIDE_FAQ, sujet="l'ordre de lecture de Tolkien")}
 {newsletter('guide')}
 </main>
 """
@@ -768,7 +781,7 @@ def fiche(f):
            "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": SITE + path,
            "about": {"@type": "Thing", "name": f["name"], "description": strip_tags(f["essentiel"][0])}}
     extra = ld(art) + faq_ld(f["faq"]) + crumbs([("Accueil", "/"), ("Glossaire", "/glossaire/"), (f["name"], path)])
-    ess = '<aside class="essentiel" aria-labelledby="ess-t"><h2 id="ess-t">L\'essentiel</h2><ul>' + "".join(f"<li>{x}</li>" for x in f["essentiel"]) + "</ul></aside>"
+    ess = f'<aside class="essentiel" aria-labelledby="ess-t"><h2 id="ess-t">L\'essentiel sur {html.escape(ABOUT[f["slug"]][0])}</h2><ul>' + "".join(f"<li>{x}</li>" for x in f["essentiel"]) + "</ul></aside>"
     books = "".join(f'<li><a href="{amazon(q)}" rel="sponsored noopener">{html.escape(n)}</a><span>{html.escape(w)}</span></li>' for n, q, w in f["books"])
     rel = []
     for r in f["related"]:
@@ -780,7 +793,8 @@ def fiche(f):
   <header class="story-head">
     <img class="story-bg" src="{hero}-1600.webp" srcset="{hero}-800.webp 800w, {hero}-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="{html.escape(f['hero_alt'])}" fetchpriority="high">
     <div class="story-title">
-      <p class="kicker"><a href="/glossaire/">Glossaire</a>, {html.escape(f['kicker'])}</p>
+      {crumbs_nav([("Accueil", "/"), ("Glossaire", "/glossaire/"), (f["name"], path)])}
+      <p class="kicker">{html.escape(f['kicker'])}</p>
       <h1>{html.escape(f['name'])}<span class="h1-sub">{html.escape(f['h1_sub'])}</span></h1>
       <p class="lede">{html.escape(f['lede'])}</p>
     </div>
@@ -790,16 +804,16 @@ def fiche(f):
   <div class="prose">
 {chr(10).join(body)}
   </div>
-  {faq_html(f["faq"])}
+  {faq_html(f["faq"], sujet=ABOUT[f["slug"]][0])}
   <aside class="books" aria-labelledby="books-t">
-    <h2 id="books-t">Lire la légende</h2>
+    <h2 id="books-t">Quel livre lire sur {html.escape(ABOUT[f["slug"]][0])} ?</h2>
     <ul>{books}</ul>
     <p class="small">Liens affiliés Amazon : la chaîne touche une petite commission, sans surcoût pour vous. Pas sûr de l'ordre ? Voir <a href="/guides/par-ou-commencer-tolkien/">par où commencer Tolkien</a>.</p>
     <p class="sources small">Sources : {html.escape(f["sources"])}</p>
   </aside>
 </article>
 <section class="more" aria-labelledby="more-t">
-  <h2 id="more-t">À lire ensuite</h2>
+  <h2 id="more-t">À lire ensuite sur Tolkien</h2>
   <div class="minis">{''.join(rel)}</div>
 </section>
 {newsletter(f['slug'])}
@@ -829,9 +843,9 @@ def glossaire():
 <div class="plain">
   <h1>Glossaire de Tolkien<span class="h1-sub">les noms du Silmarillion et du Seigneur des Anneaux</span></h1>
   <p class="lede-plain">Les noms qui reviennent sans cesse dans <i>Le Silmarillion</i> et <i>Le Seigneur des Anneaux</i>, expliqués en deux phrases. Les plus importants ont leur fiche illustrée.</p>
-  <h2>Les fiches illustrées</h2>
+  <h2>Les fiches illustrées : personnages, lieux et objets</h2>
   <div class="minis">{feats}</div>
-  <h2>De A à Z</h2>
+  <h2>Les noms de Tolkien de A à Z</h2>
   <dl class="gloss">{''.join(rows)}</dl>
   <p class="small">Les noms suivent les traductions françaises publiées chez Christian Bourgois. Pour situer les événements, voir <a href="/chronologie-des-ages/">la chronologie des Âges</a>.</p>
 </div>
@@ -867,7 +881,7 @@ def chrono():
   <p>Les années sont comptées depuis le début de chaque Âge. Une date comme « 3019 » renvoie donc au Troisième Âge, celle du <i>Seigneur des Anneaux</i>. Les événements les plus anciens n'ont pas de date précise dans les livres publiés. Chaque lien mène au récit complet ou à la fiche du glossaire.</p>
   {''.join(secs)}
 </div>
-{faq_html(CHRONO_FAQ)}
+{faq_html(CHRONO_FAQ, sujet="la chronologie de Tolkien")}
 {newsletter('chronologie')}
 </main>
 """

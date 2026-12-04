@@ -2,7 +2,7 @@ import sys; sys.path.insert(0, '_src')
 from subs2md import convert
 S='/home/claude/subs/'
 sauron = convert(S+'sauron.txt',
-  chapters={29:"ch1 | Mairon, l'Admirable",85:"ch2 | Le lieutenant de Morgoth",135:"ch3 | Annatar et les Anneaux de Pouvoir",247:"ch4 | La chute de Númenor",339:"ch5 | La Dernière Alliance",389:"ch6 | Le Nécromancien de Dol Guldur",435:"ch7 | La fin de l'Œil",509:"epilogue | Celle qui l'avait percé à jour"},
+  chapters={29:"ch1 | Mairon, l'Admirable",85:"ch2 | Le lieutenant de Morgoth",135:"ch3 | Annatar et les Anneaux de Pouvoir",247:"ch4 | La chute de Númenor",339:"ch5 | La Dernière Alliance",389:"ch6 | Le Nécromancien de Dol Guldur",435:"ch7 | La Guerre de l'Anneau et la fin de l'Œil",509:"epilogue | Épilogue : Galadriel, celle qui l'avait percé à jour"},
   drop={23,25,27},
   replace={21:"Voici toute l'histoire de Sauron, du premier chant du monde jusqu'à la dernière seconde, sur les pentes de la Montagne du Destin.",
            101:"Cette histoire est racontée en entier dans notre récit de [Beren et Lúthien](/histoires/beren-et-luthien/).",
@@ -22,7 +22,7 @@ sauron = convert(S+'sauron.txt',
           411:"dol-guldur|Gandalf entre dans la forteresse en ruine de Dol Guldur|Gandalf à Dol Guldur.",
           473:"montagne-du-destin|Gollum au bord de la Crevasse du Destin, l'Anneau à la main|La Montagne du Destin."})
 gal = convert(S+'galadriel.txt',
-  chapters={23:"ch1 | La lumière des Deux Arbres",61:"ch2 | La révolte des Noldor",107:"ch3 | L'exil en Terre du Milieu",139:"ch4 | Les Anneaux et la Lothlórien",183:"ch5 | La Communauté en Lórien",201:"ch6 | L'épreuve du Miroir",259:"ch7 | Le dernier navire"},
+  chapters={23:"ch1 | La lumière des Deux Arbres",61:"ch2 | La révolte des Noldor",107:"ch3 | L'exil en Terre du Milieu",139:"ch4 | Les Anneaux et la Lothlórien",183:"ch5 | La Communauté en Lórien",201:"ch6 | Le Miroir et la tentation de l'Anneau",259:"ch7 | Le dernier navire vers l'Ouest"},
   drop={19,21,285,287},
   replace={17:"Voici toute l'histoire de Galadriel, la Dame de la Lumière, des jardins de Valinor jusqu'au dernier navire vers l'Ouest.",
            63:"Morgoth, le premier Seigneur des Ténèbres, frappe les Deux Arbres avec l'aide de l'araignée géante Ungoliant, qui en boit toute la lumière.",
@@ -36,7 +36,7 @@ gal = convert(S+'galadriel.txt',
           181:"dol-guldur|Un magicien entre dans la forteresse sombre de Dol Guldur|Dol Guldur, de l'autre côté du fleuve.",
           275:"havres-gris|Un navire blanc aux Havres Gris au crépuscule|Le départ des Havres Gris."})
 beren = convert(S+'beren.txt',
-  chapters={29:"ch1 | Le monde du Premier Âge",81:"ch2 | Barahir et l'anneau de Finrod",139:"ch3 | Tinúviel",183:"ch4 | Le prix d'un Silmaril",223:"ch5 | Finrod et l'Île des Loups-Garous",295:"ch6 | Lúthien et Huan",367:"ch7 | Dans la salle du trône de Morgoth",451:"ch8 | La main et le loup",505:"ch9 | La chasse au loup Carcharoth",543:"ch10 | Le chant devant Mandos",585:"epilogue | L'héritage de Beren et Lúthien"},
+  chapters={29:"ch1 | Le monde du Premier Âge",81:"ch2 | Barahir et l'anneau de Finrod",139:"ch3 | La rencontre de Beren et Lúthien",183:"ch4 | Le prix d'un Silmaril",223:"ch5 | Finrod et l'Île des Loups-Garous",295:"ch6 | Lúthien et Huan",367:"ch7 | Dans la salle du trône de Morgoth",451:"ch8 | Le Silmaril et la main de Beren",505:"ch9 | La chasse au loup Carcharoth",543:"ch10 | Le chant devant Mandos",585:"epilogue | L'héritage de Beren et Lúthien"},
   drop={27},
   replace={25:"Voici, du début à la fin, la plus belle légende de la Terre du Milieu."},
   images={49:"silmarils|Morgoth tient les trois Silmarils, les mains brûlées|Les Silmarils, que Morgoth porte sur sa couronne de fer.",

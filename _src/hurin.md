@@ -62,7 +62,7 @@ Ce qu'il ignore, c'est que Thingol l'a pardonné. Une témoin a tout raconté au
 
 C'est le premier piège de la malédiction : Túrin choisit toujours seul. Et il choisit toujours mal.
 
-## ch3 | L'arc et le heaume
+## ch3 | Beleg, l'arc et le heaume du Dragon
 
 Les hors-la-loi capturent un être étrange : Mîm, un Petit-Nain, vieux et rusé. Pour sauver sa vie, il leur offre un refuge : sa demeure creusée au sommet d'une colline chauve, Amon Rûdh. Mais dans l'escarmouche, une flèche des hors-la-loi a tué son fils. Mîm ne l'oubliera pas.
 
@@ -146,7 +146,7 @@ Brandir, qui l'aime aussi, a un mauvais pressentiment. Il la supplie d'attendre.
 
 Ni l'un ni l'autre ne sait qu'ils sont frère et sœur. Mais Glaurung, lui, le sait.
 
-## ch6 | Cabed-en-Aras
+## ch6 | Cabed-en-Aras : la mort de Glaurung
 
 Trois ans ont passé. Glaurung quitte Nargothrond et rampe vers Brethil pour détruire ce dernier refuge des Hommes.
 

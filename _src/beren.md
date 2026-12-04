@@ -34,7 +34,7 @@ Il poursuit les assassins, les surprend autour d'un feu, et tue celui qui exhibe
 
 Morgoth met sa tête à prix, au même niveau que celle des plus grands rois elfes.
 
-## ch3 | Tinúviel
+## ch3 | La rencontre de Beren et Lúthien
 
 Alors Beren fait quelque chose que personne n'a jamais réussi. Il part vers le sud, à travers les Montagnes de la Terreur, une région infestée d'araignées géantes, les ancêtres de celles que croisera Frodon des milliers d'années plus tard. Il traverse ce cauchemar seul, à moitié mort de faim. Et il franchit la ceinture de Melian.
 
@@ -92,7 +92,7 @@ Beren sort de sa peau de loup. Il tient un couteau, Angrist, volé à Curufin, u
 
 Il frappe à nouveau, et le couteau se brise. Un éclat vole et entaille la joue de Morgoth. Le Seigneur des Ténèbres gémit dans son sommeil. Toute la forteresse commence à s'agiter.
 
-## ch8 | La main et le loup
+## ch8 | Le Silmaril et la main de Beren
 
 Ils fuient. Ils remontent les tunnels, ils courent vers la lumière… et devant les portes, Carcharoth s'est réveillé. Beren brandit le Silmaril. Il croit que sa lumière sacrée va effrayer le loup. Erreur. Carcharoth bondit, et d'un coup de mâchoire, il lui arrache la main. La main qui tenait le joyau. Le loup avale la main et le Silmaril.
 

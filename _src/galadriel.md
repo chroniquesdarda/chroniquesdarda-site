@@ -64,7 +64,7 @@ Un jour, une compagnie épuisée entre dans la forêt. Huit voyageurs. Ils vienn
 
 Il découvre une reine d'une beauté qu'il n'oubliera jamais.
 
-## ch6 | L'épreuve du Miroir
+## ch6 | Le Miroir et la tentation de l'Anneau
 
 Une nuit, Galadriel conduit Frodon jusqu'à un bassin d'argent : son Miroir. On y voit le passé, le présent, et ce qui pourrait arriver. Frodon y voit un Œil immense, entouré de flammes, qui le cherche. Alors Frodon fait une chose incroyable. Il tend l'Anneau Unique à Galadriel. Il le lui offre. Il lui dit qu'elle est sage, puissante, et qu'elle saurait quoi en faire.
 
@@ -74,7 +74,7 @@ Puis la lumière retombe. Elle redevient une simple Elfe, mince et silencieuse. 
 
 Avant le départ, elle offre un cadeau à chacun. À Frodon, une fiole qui contient la lumière d'une étoile. Et Gimli ose lui demander un seul de ses cheveux. Des milliers d'années plus tôt, elle avait refusé une mèche à Fëanor, le plus grand des Elfes. Au nain, elle en donne trois.
 
-## ch7 | Le dernier navire
+## ch7 | Le dernier navire vers l'Ouest
 
 La suite, vous la connaissez. Frodon détruit l'Anneau. Sauron s'effondre. Et Galadriel traverse le fleuve avec Celeborn, abat les murs de Dol Guldur, et purifie la forêt. Comme elle l'avait prévu, sa magie s'éteint. Les feuilles d'or de Lothlórien commencent à faner. Alors, à la fin du Troisième Âge, Galadriel se rend aux Havres Gris.
 

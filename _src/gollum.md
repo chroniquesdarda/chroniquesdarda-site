@@ -10,7 +10,7 @@ Le jour de son anniversaire, Sméagol part pêcher en barque avec son ami Déago
 
 [[img:deagol|Deux jeunes du petit peuple du fleuve penchés sur un anneau d'or brillant dans une main boueuse|Déagol vient de trouver l'Anneau au fond de l'Anduin.]]
 
-## ch2 | Le premier meurtre
+## ch2 | Le meurtre de Déagol
 
 Sméagol le regarde, et le désire aussitôt. Il le réclame comme cadeau d'anniversaire. Déagol refuse : il lui a déjà fait un cadeau, celui-ci, c'est lui qui l'a trouvé. Alors Sméagol l'étrangle. Il prend l'Anneau, cache le corps, et rentre chez lui comme si de rien n'était.
 
@@ -34,7 +34,7 @@ En 2941, l'Anneau abandonne Gollum. Il glisse de son doigt dans un tunnel, et un
 
 Bilbon gagne, en demandant : « Qu'est-ce que j'ai dans ma poche ? ». Gollum court chercher son précieux pour tuer l'intrus en invisible. Il ne le trouve pas. Il comprend, et pousse un cri que Bilbon n'oubliera jamais : « Voleur ! Sacquet ! Nous le haïssons pour toujours ! ». Bilbon, invisible, pourrait le tuer. Il a pitié, et saute par-dessus lui pour s'enfuir. Cette pitié va changer le destin du monde.
 
-## ch5 | La traque
+## ch5 | La traque de Gollum, du Mordor à Aragorn
 
 Quelques années plus tard, Gollum quitte enfin les montagnes pour retrouver le voleur. Il cherche « Sacquet » et « la Comté », deux noms qui ne lui disent rien. Sa route le mène vers le sud et, attiré par l'ombre, jusqu'au Mordor. Là, il est capturé. Sous la torture, il livre à Sauron ce qu'il sait : l'Anneau a été retrouvé, et il est entre les mains d'un hobbit nommé Sacquet, dans un pays appelé la Comté.
 

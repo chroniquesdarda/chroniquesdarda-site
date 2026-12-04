@@ -110,7 +110,7 @@ Il est revenu. Le Conseil Blanc finit par chasser le Nécromancien de la forêt.
 
 Son Anneau. Car l'Anneau n'a pas disparu. Il a été repêché par une créature misérable, Gollum, qui l'a gardé dans une caverne pendant des siècles. Puis il est tombé dans la poche d'un hobbit, Bilbon Sacquet. Et enfin, dans celle de son neveu : Frodon.
 
-## ch7 | La fin de l'Œil
+## ch7 | La Guerre de l'Anneau et la fin de l'Œil
 
 Vous connaissez la suite. La Communauté de l'Anneau. Le Gouffre de Helm. Minas Tirith. Mais voici ce qui rend la fin de Sauron si fascinante. Il a tout prévu. Il connaît chaque roi, chaque armée, chaque faiblesse. Il sait qu'Aragorn a l'Anneau à portée de main… et il est certain qu'Aragorn va s'en servir. Parce que c'est ce que lui, Sauron, ferait.
 
@@ -126,6 +126,6 @@ Il avait trahi tous ceux qui lui avaient fait confiance. Le forgeron des dieux. 
 
 Et de lui, il ne reste rien.
 
-## epilogue | Celle qui l'avait percé à jour
+## epilogue | Épilogue : Galadriel, celle qui l'avait percé à jour
 
 Pourtant, une personne l'avait percé à jour dès le premier jour, bien avant tout le monde. Une Elfe qui l'a combattu pendant des milliers d'années. Elle s'appelle Galadriel. Et son histoire est racontée dans [la chronique de Galadriel](/histoires/galadriel/).
