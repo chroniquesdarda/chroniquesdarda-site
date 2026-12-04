@@ -294,11 +294,11 @@ CHRONO = [
         ("1697", "Destruction de l'Eregion, mort de Celebrimbor.", "/glossaire/anneaux-de-pouvoir/"),
         ("3262", "Ar-Pharazôn emmène Sauron captif à Númenor.", "/glossaire/numenor/"),
         ("3319", "Chute de Númenor ; Élendil fonde l'Arnor et le Gondor.", "/glossaire/numenor/"),
-        ("3441", "La Dernière Alliance renverse Sauron ; Isildur prend l'Anneau.", "/histoires/sauron/"),
+        ("3441", "La Dernière Alliance renverse Sauron ; Isildur prend l'Anneau.", "/glossaire/derniere-alliance/"),
     ]),
     ("Le Troisième Âge", "3 021 ans : jusqu'à la Guerre de l'Anneau", [
-        ("2", "Isildur est tué aux Champs aux Iris ; l'Anneau se perd dans l'Anduin.", "/histoires/sauron/"),
-        ("vers 1000", "Arrivée des Istari, dont Gandalf.", None),
+        ("2", "Isildur est tué aux Champs aux Iris ; l'Anneau se perd dans l'Anduin.", "/glossaire/derniere-alliance/"),
+        ("vers 1000", "Arrivée des Istari, dont Gandalf et Saroumane.", "/glossaire/gandalf/"),
         ("vers 2463", "Déagol trouve l'Anneau ; Sméagol le tue.", "/histoires/gollum/"),
         ("2941", "Bilbon trouve l'Anneau sous les Monts Brumeux (<i>Le Hobbit</i>).", "/histoires/gollum/"),
         ("3018", "Frodon quitte la Comté avec l'Anneau.", None),
@@ -313,3 +313,233 @@ CHRONO_FAQ = [
     ("Quand se passe Le Silmarillion ?", "Pour l'essentiel aux Années des Arbres et au Premier Âge. Ses dernières parties racontent aussi la chute de Númenor (Second Âge) et l'histoire des Anneaux jusqu'à la fin du Troisième Âge."),
     ("Quand se passe la série Les Anneaux de Pouvoir ?", "Au Second Âge, l'époque de Númenor et de la forge des Anneaux. La série en condense la chronologie, qui s'étend dans les livres sur plus de trois mille ans."),
 ]
+
+FICHES += [
+    {
+        "slug": "nazgul", "name": "Les Nazgûl", "kicker": "Les Spectres de l'Anneau",
+        "h1_sub": "qui sont les Neuf Cavaliers Noirs ?",
+        "seo_title": "Les Nazgûl : qui sont les Neuf Cavaliers Noirs de Tolkien ?",
+        "description": "Qui sont les Nazgûl selon Tolkien : neuf rois des Hommes asservis par les anneaux de Sauron, le Roi-Sorcier d'Angmar, Minas Morgul, la traque de Frodon et leur fin.",
+        "lede": "Neuf rois des Hommes ont accepté un cadeau de Sauron. Ils ont obtenu la vie sans fin, et perdu tout le reste. Les voici, devenus ses serviteurs les plus terribles.",
+        "hero": "nazgul-miniature", "hero_alt": "Le Roi-Sorcier encapuchonné, couronne sur la tête, lève une épée devant un ciel de feu",
+        "essentiel": [
+            "Les Nazgûl, ou Spectres de l'Anneau, sont neuf rois et sorciers humains à qui Sauron a offert les Neuf Anneaux au Second Âge.",
+            "Les anneaux leur donnent une vie sans fin, puis les rendent invisibles et entièrement soumis à l'Anneau Unique.",
+            "Leur chef, le Roi-Sorcier d'Angmar, détruit le royaume d'Arnor au Troisième Âge, puis prend Minas Ithil, qui devient Minas Morgul.",
+            "En 3018, ils traquent Frodon jusqu'au Gué de Bruinen. Le Roi-Sorcier est tué par Éowyn et Merry ; les autres périssent quand l'Anneau est détruit.",
+        ],
+        "sections": [
+            ("Neuf rois des Hommes", [
+                "Après la forge de l'Anneau Unique, Sauron distribue les Neuf Anneaux à des hommes puissants : des rois, des sorciers, des guerriers, dont trois seigneurs de Númenor. Ils deviennent riches et redoutés. Mais leurs anneaux les consument lentement.",
+                ("img", "nazgul-neuf-rois", "Un seigneur encapuchonné tend des anneaux d'or à des rois agenouillés", "Les Neuf Anneaux offerts aux rois des Hommes."),
+                "Un à un, ils deviennent invisibles, sauf aux yeux de ceux qui portent un anneau, et entrent dans le monde des ombres. Vers l'an 2251 du Second Âge, on les voit apparaître pour la première fois : les Úlairi, les Spectres de l'Anneau. Leur volonté n'est plus que celle de Sauron.",
+                ("img", "nazgul-spectres", "Une file de rois couronnés qui s'effacent en ombres grises dans le brouillard", "Les rois deviennent des spectres."),
+            ]),
+            ("Le Roi-Sorcier d'Angmar", [
+                "Le plus grand des Neuf, le Roi-Sorcier, fonde vers l'an 1300 du Troisième Âge le royaume d'Angmar, au nord des Monts Brumeux. Pendant des siècles, il fait la guerre aux héritiers d'Élendil, jusqu'à détruire en 1974 le dernier royaume du Nord, l'Arthedain.",
+                ("img", "nazgul-angmar", "Un roi spectral couronné domine une armée et des loups sur les remparts d'une forteresse enneigée", "Le Roi-Sorcier d'Angmar."),
+                "L'année suivante, l'armée du Gondor et les Elfes l'écrasent à la bataille de Fornost. L'Elfe Glorfindel prédit alors que le Roi-Sorcier ne tombera pas de la main d'un homme. Il s'enfuit vers le sud.",
+                ("img", "nazgul-fornost", "Un seigneur elfe à cheval blanc charge un cavalier noir qui s'enfuit", "Glorfindel à la bataille de Fornost."),
+                "En 2002, les Nazgûl prennent la cité gondorienne de Minas Ithil. Elle devient Minas Morgul, la Tour de la Sorcellerie, d'où le Roi-Sorcier menacera le Gondor pendant plus de mille ans.",
+                ("img", "nazgul-minas-morgul", "Une cité fantomatique éclairée d'une lumière verte, une armée sur son pont", "Minas Morgul."),
+            ]),
+            ("La traque de l'Anneau", [
+                "En 3018, Sauron apprend de Gollum que l'Anneau est chez un « Sacquet », dans la Comté. Il envoie les Neuf, vêtus de noir et montés sur des chevaux noirs. Ils arrivent dans la Comté le jour même où Frodon la quitte.",
+                ("img", "nazgul-cavalier-comte", "Un hobbit caché sous les racines d'un arbre, un cavalier noir à cheval sur le chemin", "Un Cavalier Noir dans la Comté."),
+                "Au Mont Venteux, le Roi-Sorcier frappe Frodon d'une lame de Morgul, dont un éclat cherche son cœur. Au Gué de Bruinen, les Neuf sont emportés par une crue qu'Elrond déchaîne, ornée de chevaux d'écume blanche. Ils perdent leurs montures et doivent retourner au Mordor.",
+                ("img", "nazgul-mont-venteux", "Des spectres armés d'épées encerclent des hobbits sur une colline en ruine", "L'attaque du Mont Venteux."),
+                ("img", "nazgul-gue", "Une crue de vagues en forme de chevaux emporte des cavaliers noirs, un elfe à cheval blanc sur la rive", "Le Gué de Bruinen."),
+            ]),
+            ("La fin des Neuf", [
+                "Pendant la Guerre de l'Anneau, les Nazgûl reviennent montés sur des bêtes ailées. Devant Minas Tirith, le Roi-Sorcier affronte Éowyn, nièce du roi Théoden, déguisée en guerrier. Merry le frappe d'une lame ancienne forgée contre Angmar, et Éowyn l'achève : ce n'est pas un homme qui le tue, mais une femme et un hobbit.",
+                ("img", "nazgul-eowyn", "Une guerrière blonde affronte le Roi-Sorcier, un hobbit armé d'une dague derrière elle", "Éowyn et Merry face au Roi-Sorcier."),
+                "Le 25 mars 3019, quand l'Anneau tombe dans le feu, les huit derniers Nazgûl volent vers la Montagne du Destin. Ils sont pris dans l'éruption et disparaissent pour toujours.",
+                ("img", "nazgul-fin", "Des bêtes ailées en flammes tombent au-dessus d'un volcan en éruption", "La fin des Nazgûl."),
+            ]),
+        ],
+        "faq": [
+            ("Qui sont les Nazgûl ?", "Neuf hommes, rois et sorciers, à qui Sauron a donné les Neuf Anneaux au Second Âge. Devenus invisibles et immortels, ils sont ses serviteurs les plus puissants, aussi appelés Spectres de l'Anneau ou Cavaliers Noirs."),
+            ("Que veut dire Nazgûl ?", "« Spectre de l'Anneau » en Noir Parler, la langue créée par Sauron."),
+            ("Qui est le chef des Nazgûl ?", "Le Roi-Sorcier d'Angmar, aussi appelé le Seigneur des Nazgûl. Son second est Khamûl, l'Oriental, qui tient Dol Guldur."),
+            ("Qui tue le Roi-Sorcier ?", "Éowyn, aidée de Merry, à la bataille des Champs du Pelennor. La lame de Merry, forgée autrefois en Arnor contre Angmar, rompt le sortilège qui protège le Roi-Sorcier."),
+            ("Les Nazgûl ont-ils un nom ?", "Tolkien n'en nomme que deux : le Roi-Sorcier et Khamûl. Les sept autres restent anonymes."),
+        ],
+        "books": [("Le Seigneur des Anneaux", "le+seigneur+des+anneaux+tolkien+livre", "La traque de Frodon et la bataille du Pelennor."),
+                  ("Contes et légendes inachevés", "contes+et+legendes+inacheves+tolkien", "« La traque de l'Anneau » : les Nazgûl dans la Comté.")],
+        "sources": "Le Silmarillion, « Les Anneaux de Pouvoir et le Troisième Âge » ; Le Seigneur des Anneaux et l'appendice A ; Contes et légendes inachevés, « La traque de l'Anneau ».",
+        "related": ["anneaux-de-pouvoir", "sauron", "gandalf"],
+    },
+    {
+        "slug": "gandalf", "name": "Gandalf", "kicker": "L'un des cinq Istari",
+        "h1_sub": "qui est vraiment le magicien gris ?",
+        "seo_title": "Gandalf : qui est-il vraiment ? Olórin, l'Istar et l'Anneau de Feu (Tolkien)",
+        "description": "Qui est Gandalf selon Tolkien : Olórin le Maia, l'un des cinq Istari, porteur de Narya, l'Anneau de Feu, son combat contre Sauron, sa mort dans la Moria et son retour en Gandalf le Blanc.",
+        "lede": "Un vieil homme au chapeau pointu, qui arrive toujours au bon moment. En réalité, un esprit plus ancien que le soleil, envoyé pour réveiller le courage de ceux qui résistent à Sauron.",
+        "hero": "gandalf-miniature", "hero_alt": "Gandalf au chapeau pointu tient un bâton lumineux devant des flammes",
+        "essentiel": [
+            "Gandalf est un Maia, un esprit de la création, nommé Olórin à Valinor. Il est l'un des cinq Istari, les magiciens envoyés en Terre du Milieu vers l'an 1000 du Troisième Âge.",
+            "Le marin elfe Círdan lui confie Narya, l'Anneau de Feu, l'un des Trois Anneaux des Elfes.",
+            "Il découvre le retour de Sauron à Dol Guldur, envoie Bilbon dans l'aventure du <i>Hobbit</i>, puis guide la Communauté de l'Anneau.",
+            "Il meurt en combattant un Balrog dans la Moria et revient en Gandalf le Blanc. Il part vers l'Ouest en 3021, sa mission accomplie.",
+        ],
+        "sections": [
+            ("Olórin", [
+                "À Valinor, Gandalf s'appelait Olórin. Il vivait dans les jardins de Lórien, le Vala des rêves, et rendait souvent visite à Nienna, qui lui a appris la pitié. Il était le plus sage des Maiar, mais aussi l'un des plus humbles.",
+                ("img", "gandalf-olorin", "Un jeune homme encapuchonné dans un jardin lumineux plein de cascades", "Olórin dans les jardins de Lórien."),
+            ]),
+            ("Les cinq Istari", [
+                "Vers l'an 1000 du Troisième Âge, les Valar envoient en Terre du Milieu cinq messagers, les Istari, sous l'apparence de vieillards. Ils ne doivent pas dominer les peuples par la force, mais les aider à résister à Sauron. Olórin hésite : il craint Sauron. Il part pourtant.",
+                "Il y a Saroumane le Blanc, chef de l'ordre, Radagast le Brun, ami des bêtes et des oiseaux, et deux magiciens bleus qui partent vers l'Est et dont on n'entend plus parler. Gandalf arrive le dernier. À son débarquement aux Havres Gris, Círdan lui remet Narya, l'Anneau de Feu, au grand dépit de Saroumane.",
+                ("img", "saroumane-anneau-feu", "Un vieil elfe remet un anneau rouge à un magicien gris, un magicien blanc les observe", "Círdan confie Narya à Gandalf."),
+                ("img", "gandalf-radagast", "Un magicien brun assis dans une forêt entouré d'animaux", "Radagast le Brun."),
+                ("img", "gandalf-bleus", "Deux magiciens en bleu s'éloignent vers un soleil rouge à l'est", "Les deux magiciens bleus partent vers l'Est."),
+            ]),
+            ("Mithrandir, le Pèlerin Gris", [
+                "Pendant deux mille ans, Gandalf voyage sans cesse, sans royaume ni maison. Les Elfes l'appellent Mithrandir, le Pèlerin Gris. Il entre deux fois dans la forteresse de Dol Guldur pour découvrir qui est le Nécromancien. La seconde fois, en 2850, il en a la certitude : c'est Sauron.",
+                ("img", "gandalf-dol-guldur", "Un magicien entre dans une forteresse en ruine baignée de lumière verte", "Gandalf à Dol Guldur."),
+                "En 2941, il pousse Bilbon dans l'aventure du <i>Hobbit</i>. Soixante-dix-sept ans plus tard, il comprend que l'anneau de Bilbon est l'Anneau Unique, grâce à ce que lui apprend Gollum. Son histoire est dans <a href=\"/histoires/gollum/\">notre récit de Gollum</a>. Il envoie Frodon vers Fondcombe, et affronte seul les Neuf au Mont Venteux.",
+                ("img", "gandalf-feux", "Un magicien lance des éclairs contre des cavaliers noirs sur une colline en ruine", "Gandalf contre les Nazgûl au Mont Venteux."),
+            ]),
+            ("Gandalf le Blanc", [
+                "Dans la Moria, sur le pont de Khazad-dûm, Gandalf affronte un Balrog pour sauver la Communauté. Ils tombent ensemble dans l'abîme et combattent jusqu'au sommet d'une montagne, où Gandalf meurt après l'avoir vaincu. Il est renvoyé, plus puissant, en Gandalf le Blanc.",
+                ("img", "gandalf-gripoil", "Un magicien blanc chevauche un cheval blanc au galop dans les plaines", "Gandalf le Blanc sur Gripoil."),
+                "Il chasse Saroumane de l'ordre, défend Minas Tirith et, seul sur son cheval, tient tête au Roi-Sorcier devant la porte brisée de la cité. En 3021, sa mission accomplie, il embarque aux Havres Gris avec Frodon, Bilbon, Elrond et Galadriel. Ce n'est qu'à ce moment qu'il montre Narya à son doigt.",
+                ("img", "gandalf-portes", "Un magicien blanc à cheval fait face à un cavalier noir sous une porte en ruine", "Gandalf face au Roi-Sorcier, à la porte de Minas Tirith."),
+                ("img", "gandalf-havres", "Un magicien et des hobbits sur un quai, devant un navire blanc au coucher du soleil", "Le départ des Havres Gris."),
+            ]),
+        ],
+        "faq": [
+            ("Qui est vraiment Gandalf ?", "Un Maia nommé Olórin, un esprit de la création venu des Terres Immortelles. Il a pris la forme d'un vieil homme pour aider les peuples de la Terre du Milieu à résister à Sauron."),
+            ("Combien y a-t-il de magiciens chez Tolkien ?", "Cinq Istari : Saroumane le Blanc, Gandalf le Gris, Radagast le Brun et les deux magiciens bleus, Alatar et Pallando, partis vers l'Est."),
+            ("Gandalf porte-t-il un anneau ?", "Oui, Narya, l'Anneau de Feu, l'un des Trois Anneaux des Elfes. Círdan le lui a donné à son arrivée en Terre du Milieu."),
+            ("Pourquoi Gandalf devient-il blanc ?", "Après sa mort face au Balrog, il est renvoyé en Terre du Milieu avec plus de pouvoir, pour prendre la place que Saroumane a trahie à la tête de l'ordre."),
+            ("Quel âge a Gandalf ?", "En tant que Maia, il existe depuis avant la création du monde. Il a passé environ deux mille ans en Terre du Milieu, de l'an 1000 du Troisième Âge à son départ en 3021."),
+        ],
+        "books": [("Le Hobbit", "le+hobbit+tolkien", "Gandalf lance Bilbon dans l'aventure."),
+                  ("Le Seigneur des Anneaux", "le+seigneur+des+anneaux+tolkien+livre", "De la Comté aux Havres Gris."),
+                  ("Contes et légendes inachevés", "contes+et+legendes+inacheves+tolkien", "« Les Istari » : l'origine des magiciens.")],
+        "sources": "Le Seigneur des Anneaux ; Le Silmarillion, « Valaquenta » et « Les Anneaux de Pouvoir et le Troisième Âge » ; Contes et légendes inachevés, « Les Istari ».",
+        "related": ["saroumane", "anneaux-de-pouvoir", "nazgul"],
+    },
+    {
+        "slug": "saroumane", "name": "Saroumane", "kicker": "L'un des cinq Istari",
+        "h1_sub": "comment le chef des magiciens a trahi",
+        "seo_title": "Saroumane : comment le chef des magiciens a trahi (Tolkien)",
+        "description": "L'histoire de Saroumane selon Tolkien : chef des Istari et du Conseil Blanc, seigneur d'Orthanc, piégé par le palantír, traître à Gandalf, vaincu par les Ents, et sa fin misérable dans la Comté.",
+        "lede": "Le plus grand des magiciens, envoyé pour combattre Sauron. Il a voulu l'Anneau pour lui-même, et il a fini sous les coups de son propre serviteur, sur le seuil d'un trou de hobbit.",
+        "hero": "saroumane-miniature", "hero_alt": "Saroumane, cheveux blancs, les mains sur un globe sombre qui reflète des flammes",
+        "essentiel": [
+            "Saroumane est un Maia, Curunír de son nom elfique, chef des cinq Istari envoyés pour s'opposer à Sauron au Troisième Âge.",
+            "Il dirige le Conseil Blanc et s'installe dans la tour d'Orthanc, en Isengard. Par le palantír de la tour, il tombe sous l'emprise de Sauron.",
+            "Il cherche l'Anneau pour lui-même, emprisonne Gandalf et lève une armée d'Uruk-hai. Les Ents détruisent l'Isengard, et Gandalf brise son bâton.",
+            "Réfugié dans la Comté, il la ravage, puis il est tué par son serviteur Gríma Langue de Serpent.",
+        ],
+        "sections": [
+            ("Le chef de l'ordre", [
+                "Saroumane arrive le premier des Istari, vers l'an 1000 du Troisième Âge, vêtu de blanc. Il vient du peuple d'Aulë le forgeron, comme Sauron autrefois. Il est le plus savant des magiciens, et le plus fier.",
+                ("img", "saroumane-arrivee", "Un magicien blanc et d'autres en robes colorées débarquent sur un quai", "L'arrivée des Istari aux Havres Gris."),
+                "Quand le Conseil Blanc se réunit en 2463 pour lutter contre l'ombre, c'est lui qu'on choisit pour le présider, contre l'avis de Galadriel, qui aurait préféré Gandalf.",
+                ("img", "saroumane-conseil", "Un magicien blanc debout parle devant des seigneurs elfes assis autour d'une table", "Saroumane préside le Conseil Blanc."),
+            ]),
+            ("Orthanc et le palantír", [
+                "En 2759, l'intendant du Gondor lui confie les clés d'Orthanc, la tour noire de l'Isengard. Saroumane étudie l'art des Anneaux, et cherche en secret l'Anneau Unique près des Champs aux Iris. Il découvre dans la tour un palantír, une pierre de vision des anciens rois.",
+                ("img", "saroumane-orthanc", "Un magicien blanc regarde une tour noire au milieu d'une vallée verdoyante", "Orthanc, au cœur de l'Isengard."),
+                "Par cette pierre, il veut espionner Sauron. Mais Sauron possède une autre pierre et il est le plus fort : Saroumane croit rester libre, et il devient peu à peu son instrument.",
+                ("img", "saroumane-palantir", "Un magicien penché sur un globe sombre où brille un œil de feu", "Le palantír d'Orthanc."),
+            ]),
+            ("La trahison", [
+                "Saroumane abat les arbres de l'Isengard pour nourrir ses forges et lève une armée d'Orques et d'Uruk-hai. En 3018, Gandalf vient lui demander conseil. Saroumane lui propose de s'allier au pouvoir qui monte. Gandalf refuse : il est enfermé au sommet d'Orthanc, d'où l'aigle Gwaihir finit par le sauver.",
+                ("img", "saroumane-isengard", "Un magicien blanc contemple une vallée transformée en forges fumantes autour d'une tour", "L'Isengard devenu forge de guerre."),
+                ("img", "saroumane-gandalf-prisonnier", "Un magicien gris prisonnier au sommet d'une tour, un aigle géant arrive dans la nuit", "Gandalf prisonnier d'Orthanc."),
+                "Pendant que son armée attaque le Rohan au Gouffre de Helm, les Ents, menés par Sylvebarbe, détruisent l'Isengard et le noient sous les eaux de l'Isen. Enfermé dans sa tour, Saroumane refuse la dernière chance que lui offre Gandalf, qui brise son bâton et le chasse de l'ordre.",
+                ("img", "saroumane-ents", "Des arbres géants marchent et détruisent les murs de l'Isengard inondé", "Les Ents détruisent l'Isengard."),
+                ("img", "saroumane-baton-brise", "Un magicien blanc tend la main vers un autre au balcon d'une tour", "Gandalf brise le bâton de Saroumane."),
+            ]),
+            ("La fin dans la Comté", [
+                "Libéré par les Ents, Saroumane gagne la Comté avant le retour des hobbits. Il y installe des bandits, rase les arbres et construit des ateliers enfumés. Frodon, Sam, Merry et Pippin soulèvent les hobbits et le chassent.",
+                ("img", "saroumane-comte", "Un magicien appuyé à la porte ronde d'un trou de hobbit, des bandits et une cheminée d'usine", "Saroumane dans la Comté."),
+                "Frodon l'épargne. Mais Gríma, son serviteur humilié, lui tranche la gorge devant Cul-de-Sac. Un brouillard gris s'élève de son corps et se tourne vers l'Ouest ; un vent froid le disperse. Il n'y aura pas de retour pour lui.",
+                ("img", "saroumane-fin", "Une forme de brume s'élève d'un corps couvert d'un drap devant un trou de hobbit", "La fin de Saroumane."),
+            ]),
+        ],
+        "faq": [
+            ("Pourquoi Saroumane a-t-il trahi ?", "Par orgueil et par désir de pouvoir. Il voulait l'Anneau pour imposer l'ordre à sa façon. En utilisant le palantír pour espionner Sauron, il est tombé sous son influence."),
+            ("Saroumane est-il plus puissant que Gandalf ?", "Au départ, il est le chef de l'ordre et le plus savant. Mais après son retour en Gandalf le Blanc, Gandalf est plus puissant que lui et peut briser son bâton."),
+            ("Qui est Gríma Langue de Serpent ?", "Le conseiller du roi Théoden du Rohan, secrètement au service de Saroumane. Il le suit jusqu'à la Comté, où il finit par le tuer."),
+            ("Comment Saroumane meurt-il ?", "Dans la Comté, à la fin du <i>Seigneur des Anneaux</i>, Gríma lui tranche la gorge."),
+        ],
+        "books": [("Le Seigneur des Anneaux", "le+seigneur+des+anneaux+tolkien+livre", "La trahison, la chute de l'Isengard et le « Nettoyage de la Comté »."),
+                  ("Contes et légendes inachevés", "contes+et+legendes+inacheves+tolkien", "« Les Istari » et « Les palantíri ».")],
+        "sources": "Le Seigneur des Anneaux (« Le Conseil d'Elrond », « La Voix de Saroumane », « Le Nettoyage de la Comté », appendice B) ; Contes et légendes inachevés.",
+        "related": ["gandalf", "anneaux-de-pouvoir", "sauron"],
+    },
+    {
+        "slug": "derniere-alliance", "name": "La Dernière Alliance", "kicker": "La fin du Second Âge",
+        "h1_sub": "des Elfes et des Hommes contre Sauron",
+        "seo_title": "La Dernière Alliance des Elfes et des Hommes : la guerre qui vainquit Sauron (Tolkien)",
+        "description": "La Dernière Alliance selon Tolkien : Gil-galad et Élendil contre Sauron, la bataille de Dagorlad, le siège de Barad-dûr, le duel final, Isildur et l'Anneau, et le désastre des Champs aux Iris.",
+        "lede": "La plus grande armée jamais réunie contre Sauron. Elle a gagné. Et pourtant, un seul refus, au pied de la Montagne du Destin, a tout remis en jeu pour trois mille ans.",
+        "hero": "alliance-duel", "hero_alt": "Gil-galad et Élendil affrontent Sauron sur les pentes d'un volcan",
+        "essentiel": [
+            "La Dernière Alliance unit les Elfes de Gil-galad et les Hommes d'Élendil contre Sauron, à la fin du Second Âge (3430).",
+            "Après la victoire de Dagorlad, l'Alliance assiège Barad-dûr pendant sept ans.",
+            "En 3441, Sauron sort combattre : il tue Gil-galad et Élendil, mais Isildur lui coupe l'Anneau du doigt. Sauron est vaincu.",
+            "Isildur refuse de détruire l'Anneau. Il le perd deux ans plus tard aux Champs aux Iris, où il est tué.",
+        ],
+        "sections": [
+            ("Le pacte", [
+                "Après la chute de Númenor, Sauron rentre au Mordor et attaque le jeune royaume de Gondor, fondé par Élendil et ses fils. Élendil et Gil-galad, le Haut-Roi des Elfes, comprennent qu'aucun ne peut le vaincre seul. En 3430 du Second Âge, ils forment la Dernière Alliance des Elfes et des Hommes.",
+                ("img", "alliance-pacte", "Un roi humain et un roi elfe se serrent la main devant leurs armées", "Le pacte de Gil-galad et d'Élendil."),
+            ]),
+            ("Dagorlad et le siège", [
+                "En 3434, leur armée affronte celle de Sauron sur la plaine de Dagorlad, devant le Mordor. Toutes les créatures de la Terre du Milieu se battent, d'un côté ou de l'autre, sauf les Elfes. La victoire est à l'Alliance, et la plaine devient les Marais Morts, où les morts brillent encore sous l'eau au temps de Frodon.",
+                ("img", "alliance-dagorlad", "Deux immenses armées face à face sur une plaine devant des montagnes en feu", "La bataille de Dagorlad."),
+                "L'Alliance entre au Mordor et assiège Barad-dûr, la tour de Sauron. Le siège dure sept ans. Anárion, fils d'Élendil, y est tué par une pierre lancée de la tour.",
+                ("img", "alliance-siege", "Un camp militaire et des machines de siège devant une tour noire", "Le siège de Barad-dûr."),
+            ]),
+            ("Le duel", [
+                "En 3441, Sauron sort lui-même combattre sur les pentes de la Montagne du Destin. Il tue Gil-galad et Élendil, dont l'épée Narsil se brise sous lui. Mais Sauron est vaincu à son tour, et Isildur, avec le tronçon de l'épée de son père, lui tranche le doigt qui porte l'Anneau.",
+                ("img", "alliance-duel", "Deux rois combattent un géant en armure noire sur un volcan", "Gil-galad et Élendil face à Sauron."),
+                ("img", "alliance-isildur", "Isildur agenouillé près du corps de son père, l'Anneau dans la main", "Isildur prend l'Anneau."),
+            ]),
+            ("Le refus et les Champs aux Iris", [
+                "Elrond et Círdan, présents à ses côtés, le pressent de jeter l'Anneau dans le feu tout proche. Isildur refuse : il le garde en compensation de la mort de son père et de son frère. Sauron n'est pas détruit, seulement privé de son corps et de sa puissance.",
+                ("img", "alliance-refus", "Un seigneur elfe tend la main vers Isildur qui serre l'Anneau contre lui", "Isildur refuse de détruire l'Anneau."),
+                "Deux ans plus tard, en l'an 2 du Troisième Âge, Isildur et ses fils tombent dans une embuscade d'Orques aux Champs aux Iris. Il passe l'Anneau, devient invisible et plonge dans l'Anduin. L'Anneau glisse de son doigt, et les Orques le tuent. L'Anneau reste au fond du fleuve près de deux mille cinq cents ans, jusqu'à ce que Déagol le trouve. La suite est dans <a href=\"/histoires/gollum/\">notre récit de Gollum</a>.",
+                ("img", "alliance-iris", "Isildur blessé dans le fleuve, l'Anneau s'éloignant de sa main", "Les Champs aux Iris."),
+            ]),
+        ],
+        "faq": [
+            ("Qu'est-ce que la Dernière Alliance ?", "L'union des Elfes de Gil-galad et des Hommes d'Élendil contre Sauron, à la fin du Second Âge. C'est la dernière fois que les Elfes et les Hommes combattent ensemble avec une telle force."),
+            ("Qui tue Sauron à la fin du Second Âge ?", "Gil-galad et Élendil le vainquent au prix de leur vie, et Isildur lui coupe l'Anneau du doigt. Sauron perd son corps, mais il n'est pas détruit, puisque l'Anneau existe toujours."),
+            ("Pourquoi Isildur n'a-t-il pas détruit l'Anneau ?", "Il l'a gardé comme réparation de la mort de son père et de son frère, et parce que l'Anneau l'avait déjà séduit. Elrond, témoin de la scène, le raconte au Conseil d'Elrond."),
+            ("Combien de temps a duré le siège de Barad-dûr ?", "Sept ans, de 3434 à 3441 du Second Âge."),
+        ],
+        "books": [("Le Silmarillion", "le+silmarillion+tolkien", "« Les Anneaux de Pouvoir et le Troisième Âge »."),
+                  ("Contes et légendes inachevés", "contes+et+legendes+inacheves+tolkien", "« Le désastre des Champs aux Iris ».")],
+        "sources": "Le Silmarillion, « Les Anneaux de Pouvoir et le Troisième Âge » ; Le Seigneur des Anneaux, « Le Conseil d'Elrond » et appendice B ; Contes et légendes inachevés, « Le désastre des Champs aux Iris ».",
+        "related": ["sauron", "anneaux-de-pouvoir", "numenor"],
+    },
+]
+
+# Sous-titres de H1 des premières fiches
+for _f in FICHES:
+    _f.setdefault("h1_sub", {
+        "morgoth": "le premier Seigneur des Ténèbres",
+        "feanor": "le créateur des Silmarils",
+        "silmarils": "les joyaux de Fëanor et leur destin",
+        "anneaux-de-pouvoir": "combien, qui les a forgés, qui les porte",
+        "numenor": "l'île engloutie du Second Âge",
+    }.get(_f["slug"], ""))
+
+GLOSSAIRE += [
+    ("Gandalf", "Olórin, un Maia, l'un des cinq Istari, porteur de Narya, l'Anneau de Feu.", "/glossaire/gandalf/", "gandalf-miniature"),
+    ("Saroumane", "Le chef des Istari, seigneur d'Orthanc, qui trahit pour s'emparer de l'Anneau.", "/glossaire/saroumane/", "saroumane-miniature"),
+    ("Dernière Alliance", "L'union des Elfes de Gil-galad et des Hommes d'Élendil qui vainquit Sauron en 3441 du Second Âge.", "/glossaire/derniere-alliance/", "alliance-pacte"),
+    ("Isildur", "Fils d'Élendil, qui coupa l'Anneau de la main de Sauron et refusa de le détruire.", "/glossaire/derniere-alliance/", "alliance-isildur"),
+    ("Roi-Sorcier", "Le chef des Nazgûl, ancien roi d'Angmar, tué par Éowyn et Merry devant Minas Tirith.", "/glossaire/nazgul/", "nazgul-angmar"),
+    ("Orthanc", "La tour noire de l'Isengard, où vit Saroumane.", "/glossaire/saroumane/", "saroumane-orthanc"),
+    ("Palantír", "Une pierre de vision des anciens rois. Saroumane et Denethor sont trompés par celles que Sauron contrôle.", "/glossaire/saroumane/", "saroumane-palantir"),
+]
+# liens mis à jour
+GLOSSAIRE[:] = [(t, d, ("/glossaire/nazgul/" if t == "Nazgûl" else ("/glossaire/gandalf/" if t == "Istari" else u)), im) for t, d, u, im in GLOSSAIRE]

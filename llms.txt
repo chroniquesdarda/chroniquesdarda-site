@@ -17,6 +17,10 @@ Chaque récit commence par un résumé « L'essentiel », puis suit l'histoire c
 - [Les Silmarils](https://chroniquesdarda.fr/glossaire/silmarils/): Que sont les Silmarils de Tolkien : les trois joyaux de Fëanor qui enferment la lumière des Deux Arbres, leur vol par Morgoth, et le destin de chacun : le ciel, la terre et la mer.
 - [Les Anneaux de Pouvoir](https://chroniquesdarda.fr/glossaire/anneaux-de-pouvoir/): Les Anneaux de Pouvoir selon Tolkien : les Trois des Elfes, les Sept des Nains, les Neuf des Hommes et l'Anneau Unique. Qui les a forgés, qui les porte et ce qu'ils deviennent.
 - [Númenor](https://chroniquesdarda.fr/glossaire/numenor/): L'histoire de Númenor selon Tolkien : l'île offerte aux Hommes, ses rois, l'interdit des Valar, Sauron conseiller d'Ar-Pharazôn et l'engloutissement. D'où viennent Aragorn et le Gondor.
+- [Les Nazgûl](https://chroniquesdarda.fr/glossaire/nazgul/): Qui sont les Nazgûl selon Tolkien : neuf rois des Hommes asservis par les anneaux de Sauron, le Roi-Sorcier d'Angmar, Minas Morgul, la traque de Frodon et leur fin.
+- [Gandalf](https://chroniquesdarda.fr/glossaire/gandalf/): Qui est Gandalf selon Tolkien : Olórin le Maia, l'un des cinq Istari, porteur de Narya, l'Anneau de Feu, son combat contre Sauron, sa mort dans la Moria et son retour en Gandalf le Blanc.
+- [Saroumane](https://chroniquesdarda.fr/glossaire/saroumane/): L'histoire de Saroumane selon Tolkien : chef des Istari et du Conseil Blanc, seigneur d'Orthanc, piégé par le palantír, traître à Gandalf, vaincu par les Ents, et sa fin misérable dans la Comté.
+- [La Dernière Alliance](https://chroniquesdarda.fr/glossaire/derniere-alliance/): La Dernière Alliance selon Tolkien : Gil-galad et Élendil contre Sauron, la bataille de Dagorlad, le siège de Barad-dûr, le duel final, Isildur et l'Anneau, et le désastre des Champs aux Iris.
 
 ## Guides
 - [Par où commencer Tolkien ? L'ordre de lecture conseillé](https://chroniquesdarda.fr/guides/par-ou-commencer-tolkien/): quel livre de Tolkien lire en premier, l'ordre conseillé et les traductions françaises.

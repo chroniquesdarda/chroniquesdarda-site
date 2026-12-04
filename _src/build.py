@@ -223,6 +223,8 @@ STORIES = [
 
 # Carte du voyage de Túrin : coordonnées dans l'espace 1902 px de la carte peinte,
 # recadrée sur x 660-1400, y 60-440.
+H1_SUB = {'les-enfants-de-hurin': 'le résumé complet de la légende', 'beren-et-luthien': 'le résumé complet de la légende', 'sauron': "toute son histoire, de Mairon à l'Œil", 'galadriel': "toute son histoire, de Valinor à l'Anneau", 'gollum': 'toute son histoire, de Sméagol à la Montagne du Destin'}
+
 MAPS = {
     "turin": {
         "img": "/assets/img/hurin/carte-turin.webp",
@@ -511,7 +513,7 @@ def article(story):
     <img class="story-bg" src="{hero}-1600.webp" srcset="{hero}-800.webp 800w, {hero}-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="{html.escape(story['hero_alt'])}" fetchpriority="high">
     <div class="story-title">
       <p class="kicker">{html.escape(story['kicker'])}</p>
-      <h1>{html.escape(story['title'])}</h1>
+      <h1>{html.escape(story['title'])}<span class="h1-sub">{html.escape(H1_SUB.get(story['slug'], ''))}</span></h1>
       <p class="lede">{html.escape(story['lede'])}</p>
     </div>
   </header>
@@ -567,7 +569,7 @@ def home():
 <section class="hero">
   <img class="hero-map" src="/assets/img/site/beleriand-2400.webp" srcset="/assets/img/site/beleriand-1200.webp 1200w, /assets/img/site/beleriand-2400.webp 2400w" sizes="100vw" width="2400" height="1043" alt="Carte peinte du Beleriand : la mer à l'ouest, les montagnes et le volcan d'Angband au nord" fetchpriority="high">
   <div class="hero-text">
-    <h1>Les Chroniques d'Arda</h1>
+    <h1>Les Chroniques d'Arda<span class="h1-sub">les légendes de Tolkien racontées en entier</span></h1>
     <p>Les grandes légendes de Tolkien, racontées en entier et suivies sur la carte, du Premier Âge à la Guerre de l'Anneau.</p>
     <p class="cta"><a class="btn" href="#recits">Lire les récits</a> <a class="btn ghost" href="{YT}" rel="noopener">La chaîne YouTube</a></p>
   </div>
@@ -779,7 +781,7 @@ def fiche(f):
     <img class="story-bg" src="{hero}-1600.webp" srcset="{hero}-800.webp 800w, {hero}-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="{html.escape(f['hero_alt'])}" fetchpriority="high">
     <div class="story-title">
       <p class="kicker"><a href="/glossaire/">Glossaire</a>, {html.escape(f['kicker'])}</p>
-      <h1>{html.escape(f['name'])}</h1>
+      <h1>{html.escape(f['name'])}<span class="h1-sub">{html.escape(f['h1_sub'])}</span></h1>
       <p class="lede">{html.escape(f['lede'])}</p>
     </div>
   </header>
@@ -825,7 +827,7 @@ def glossaire():
     page = head(title + " | Les Chroniques d'Arda", desc, path, LORE_DIR + "morgoth-silmarils-1600.webp", extra)
     page += f"""<main id="contenu" class="guide">
 <div class="plain">
-  <h1>Glossaire de Tolkien</h1>
+  <h1>Glossaire de Tolkien<span class="h1-sub">les noms du Silmarillion et du Seigneur des Anneaux</span></h1>
   <p class="lede-plain">Les noms qui reviennent sans cesse dans <i>Le Silmarillion</i> et <i>Le Seigneur des Anneaux</i>, expliqués en deux phrases. Les plus importants ont leur fiche illustrée.</p>
   <h2>Les fiches illustrées</h2>
   <div class="minis">{feats}</div>
@@ -857,7 +859,7 @@ def chrono():
 <header class="guide-head">
   <img class="guide-bg" src="/assets/img/site/beleriand-1200.webp" width="1200" height="522" alt="" fetchpriority="high">
   <div class="guide-title">
-    <h1>La chronologie des Âges</h1>
+    <h1>La chronologie des Âges<span class="h1-sub">de la Terre du Milieu, des Arbres à l'Anneau</span></h1>
     <p class="lede">L'histoire de la Terre du Milieu tient en quatre grandes époques : les Années des Arbres, puis trois Âges qui durent en tout plus de sept mille ans. <i>Le Seigneur des Anneaux</i> n'en raconte que les deux dernières années.</p>
   </div>
 </header>
