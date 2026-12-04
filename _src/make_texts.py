@@ -1,0 +1,45 @@
+import sys; sys.path.insert(0, '_src')
+from subs2md import convert
+S='/home/claude/subs/'
+sauron = convert(S+'sauron.txt',
+  chapters={29:"ch1 | Mairon, l'Admirable",85:"ch2 | Le lieutenant de Morgoth",135:"ch3 | Annatar et les Anneaux de Pouvoir",247:"ch4 | La chute de Númenor",339:"ch5 | La Dernière Alliance",389:"ch6 | Le Nécromancien de Dol Guldur",435:"ch7 | La fin de l'Œil",509:"epilogue | Celle qui l'avait percé à jour"},
+  drop={23,25,27},
+  replace={21:"Voici toute l'histoire de Sauron, du premier chant du monde jusqu'à la dernière seconde, sur les pentes de la Montagne du Destin.",
+           101:"Cette histoire est racontée en entier dans notre récit de [Beren et Lúthien](/histoires/beren-et-luthien/).",
+           515:"Et son histoire est racontée dans [la chronique de Galadriel](/histoires/galadriel/)."},
+  images={59:"mairon|Mairon, jeune esprit du feu aux cheveux cuivrés, à la forge d'Aulë|Mairon, l'Admirable, au service d'Aulë.",
+          89:"angband|Les portes de fer d'Angband sous un ciel rouge|Angband, la forteresse de Morgoth, dont Sauron commande les armées.",
+          153:"annatar|Annatar, être lumineux en robe d'or, accueilli par les forgerons elfes|Annatar, le Seigneur des Dons, accueilli en Eregion.",
+          175:"forges-eregion|Elfes et Annatar forgeant des anneaux dans une grande forge|Les forges d'Eregion, où naissent les Anneaux de Pouvoir.",
+          211:"trahison|Des forgerons elfes retirent leurs anneaux, effrayés|Les Elfes comprennent la trahison et retirent leurs anneaux.",
+          245:"neuf-rois|Un seigneur encapuchonné remet neuf anneaux à des rois des Hommes|Les Neuf, offerts aux rois des Hommes.",
+          281:"reddition|Sauron agenouillé devant Ar-Pharazôn et son armée|Sauron se rend à Ar-Pharazôn.",
+          297:"conseiller|Sauron murmure à l'oreille du roi de Númenor|Le prisonnier devenu conseiller.",
+          327:"engloutissement|Une vague géante engloutit la cité de Númenor|La chute de Númenor.",
+          359:"duel|Gil-galad et Élendil affrontent Sauron sur les pentes de la Montagne du Destin|Le dernier duel de la Dernière Alliance.",
+          365:"isildur|Isildur tient l'Anneau près des fragments de l'épée de son père|Isildur prend l'Anneau.",
+          387:"champs-aux-iris|Isildur dans le fleuve, l'Anneau glissant de son doigt|Aux Champs aux Iris, l'Anneau disparaît dans le fleuve.",
+          411:"dol-guldur|Gandalf entre dans la forteresse en ruine de Dol Guldur|Gandalf à Dol Guldur.",
+          473:"montagne-du-destin|Gollum au bord de la Crevasse du Destin, l'Anneau à la main|La Montagne du Destin."})
+gal = convert(S+'galadriel.txt',
+  chapters={23:"ch1 | La lumière des Deux Arbres",61:"ch2 | La révolte des Noldor",107:"ch3 | L'exil en Terre du Milieu",139:"ch4 | Les Anneaux et la Lothlórien",183:"ch5 | La Communauté en Lórien",201:"ch6 | L'épreuve du Miroir",259:"ch7 | Le dernier navire"},
+  drop={19,21,285,287},
+  replace={17:"Voici toute l'histoire de Galadriel, la Dame de la Lumière, des jardins de Valinor jusqu'au dernier navire vers l'Ouest.",
+           63:"Morgoth, le premier Seigneur des Ténèbres, frappe les Deux Arbres avec l'aide de l'araignée géante Ungoliant, qui en boit toute la lumière.",
+           121:"Son frère Finrod, roi de Nargothrond, meurt dans les cachots de Sauron en protégeant Beren, le héros de [Beren et Lúthien](/histoires/beren-et-luthien/).",
+           283:"La chronique suivante raconte l'histoire la plus sombre de Tolkien, celle d'un héros maudit par Morgoth lui-même : [Les Enfants de Húrin](/histoires/les-enfants-de-hurin/)."},
+  images={53:"silmarils|Trois joyaux lumineux éclairant des visages d'elfes|Les Silmarils de Fëanor, qui contiennent la lumière des Arbres.",
+          71:"serment|Fëanor et ses fils jurent leur serment, épées levées, à la lueur des torches|Le serment de Fëanor.",
+          85:"alqualonde|Des elfes armés s'emparent des navires-cygnes d'Alqualondë|Alqualondë, le premier meurtre entre Elfes.",
+          97:"losgar|Navires en flammes sur un rivage nordique|Fëanor brûle les navires et abandonne les autres sur la rive.",
+          151:"annatar|Annatar accueilli par les forgerons d'Eregion|Annatar, que Galadriel perce à jour.",
+          181:"dol-guldur|Un magicien entre dans la forteresse sombre de Dol Guldur|Dol Guldur, de l'autre côté du fleuve.",
+          275:"havres-gris|Un navire blanc aux Havres Gris au crépuscule|Le départ des Havres Gris."})
+beren = convert(S+'beren.txt',
+  chapters={29:"ch1 | Le monde du Premier Âge",81:"ch2 | Barahir et l'anneau de Finrod",139:"ch3 | Tinúviel",183:"ch4 | Le prix d'un Silmaril",223:"ch5 | Finrod et l'Île des Loups-Garous",295:"ch6 | Lúthien et Huan",367:"ch7 | Dans la salle du trône de Morgoth",451:"ch8 | La main et le loup",505:"ch9 | La chasse au loup Carcharoth",543:"ch10 | Le chant devant Mandos",585:"epilogue | L'héritage de Beren et Lúthien"},
+  drop={27},
+  replace={25:"Voici, du début à la fin, la plus belle légende de la Terre du Milieu."},
+  images={49:"silmarils|Morgoth tient les trois Silmarils, les mains brûlées|Les Silmarils, que Morgoth porte sur sa couronne de fer.",
+          87:"flamme-soudaine|Des fleuves de feu dévalent une plaine dans la nuit|La Bataille de la Flamme Soudaine."})
+for n,t in [('sauron.md',sauron),('galadriel.md',gal),('beren.md',beren)]:
+    open('_src/'+n,'w').write(t); print(n, len(t.split()), t.count('## '), t.count('[[img'))

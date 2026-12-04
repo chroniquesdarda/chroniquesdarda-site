@@ -6,6 +6,9 @@ Chaque récit commence par un résumé « L'essentiel », puis suit l'histoire c
 
 ## Récits
 - [Les Enfants de Húrin](https://chroniquesdarda.fr/histoires/les-enfants-de-hurin/): Résumé complet des Enfants de Húrin de Tolkien : la malédiction de Morgoth, Beleg, Nargothrond, le dragon Glaurung et Nienor, avec la carte du voyage de Túrin.
+- [Beren et Lúthien](https://chroniquesdarda.fr/histoires/beren-et-luthien/): Résumé complet de Beren et Lúthien, la plus belle légende de Tolkien : l'anneau de Finrod, Huan, Sauron vaincu, le Silmaril arraché à Morgoth et le choix de Lúthien.
+- [Sauron](https://chroniquesdarda.fr/histoires/sauron/): L'histoire complète de Sauron selon Tolkien : Mairon serviteur d'Aulë, lieutenant de Morgoth, Annatar et les Anneaux de Pouvoir, la chute de Númenor, la Dernière Alliance et sa fin.
+- [Galadriel](https://chroniquesdarda.fr/histoires/galadriel/): L'histoire complète de Galadriel selon Tolkien : la lumière des Deux Arbres, la révolte des Noldor, Nenya et la Lothlórien, l'épreuve de l'Anneau et le dernier navire.
 
 ## Guides
 - [Par où commencer Tolkien ? L'ordre de lecture conseillé](https://chroniquesdarda.fr/guides/par-ou-commencer-tolkien/): quel livre de Tolkien lire en premier, l'ordre conseillé et les traductions françaises.

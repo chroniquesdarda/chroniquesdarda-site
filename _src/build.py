@@ -67,12 +67,119 @@ STORIES = [
         ],
         "sources": "Les Enfants de Húrin (J.R.R. Tolkien, éd. Christopher Tolkien, 2007) ; Le Silmarillion, chapitre 21, « De Túrin Turambar ». Dates selon la chronologie du Silmarillion.",
     },
-    {"slug": None, "title": "Beren et Lúthien", "kicker": "Premier Âge", "card": "/assets/img/site/carte-beren.webp",
-     "card_pitch": "Un mortel et une elfe arrachent un Silmaril à la couronne de Morgoth.", "youtube": "Z1C6b5-nqlo"},
-    {"slug": None, "title": "Sauron", "kicker": "Les trois Âges", "card": "/assets/img/site/carte-sauron.webp",
-     "card_pitch": "De Mairon, l'artisan admiré, à l'Œil de Mordor.", "youtube": "PbWE4yIYC0g"},
-    {"slug": None, "title": "Galadriel", "kicker": "Les trois Âges", "card": "/assets/img/site/carte-galadriel.webp",
-     "card_pitch": "Plus vieille que le soleil et la lune, de Valinor au dernier navire.", "youtube": "INv3MWFLKsg"},
+    {
+        "slug": "beren-et-luthien", "title": "Beren et Lúthien", "kicker": "Premier Âge",
+        "seo_title": "Beren et Lúthien : l'histoire complète (résumé du Silmarillion)",
+        "description": "Résumé complet de Beren et Lúthien, la plus belle légende de Tolkien : l'anneau de Finrod, Huan, Sauron vaincu, le Silmaril arraché à Morgoth et le choix de Lúthien.",
+        "lede": "Un homme mortel a marché jusqu'au trône du Seigneur des Ténèbres et en est revenu avec un Silmaril. Il l'a payé de sa main. Voici la légende que Tolkien a fait graver sur sa propre tombe.",
+        "card": "/assets/img/site/carte-beren.webp", "card_pitch": "Un mortel et une elfe arrachent un Silmaril à la couronne de Morgoth.",
+        "youtube": "Z1C6b5-nqlo", "duration": "PT17M37S", "minutes": 18, "upload": "2026-11-22T09:00:25-08:00",
+        "src": "beren.md", "img_dir": "/assets/img/beren/", "hero": "hero", "hero_alt": "Les portes de fer d'Angband sous un ciel rouge",
+        "books": [("Beren et Lúthien", "beren+et+luthien+tolkien", "Les versions successives du conte, réunies par Christopher Tolkien (2017)."),
+                  ("Le Silmarillion", "le+silmarillion+tolkien", "Chapitre 19, « De Beren et de Lúthien », dans tout le contexte du Premier Âge.")],
+        "essentiel": [
+            "Légende centrale du Premier Âge, racontée au chapitre 19 du <i>Silmarillion</i> et dans <i>Beren et Lúthien</i> (2017).",
+            "Beren, homme mortel dont le père Barahir a sauvé le roi elfe Finrod, rencontre Lúthien, fille du roi Thingol et de la Maia Melian, dans les bois de Doriath.",
+            "Pour l'épouser, Thingol exige un Silmaril arraché à la couronne de Morgoth. Avec l'aide de Finrod puis du chien Huan, ils vainquent Sauron, entrent à Angband et Lúthien endort Morgoth par son chant.",
+            "Beren arrache un Silmaril, perd sa main dans la gueule du loup Carcharoth et meurt en le chassant. Lúthien émeut Mandos : ils reviennent à la vie, au prix de son immortalité.",
+        ],
+        "personnages": [
+            ("Beren", "Homme mortel, fils de Barahir. Surnommé Erchamion, « le Manchot », et Camlost, « Main-Vide »."),
+            ("Lúthien Tinúviel", "Fille de Thingol et de Melian, la plus belle des Enfants d'Ilúvatar."),
+            ("Thingol", "Roi elfe de Doriath, père de Lúthien."),
+            ("Melian", "Reine de Doriath, une Maia, qui protège le royaume par sa Ceinture."),
+            ("Barahir", "Père de Beren, qui sauva la vie du roi Finrod."),
+            ("Finrod Felagund", "Roi de Nargothrond, qui tient sa promesse et meurt pour Beren."),
+            ("Huan", "Lévrier de Valinor, qui ne parle que trois fois dans sa vie."),
+            ("Celegorm et Curufin", "Fils de Fëanor, qui retiennent Lúthien prisonnière."),
+            ("Sauron", "Lieutenant de Morgoth, maître de l'Île des Loups-Garous."),
+            ("Carcharoth", "Le plus grand loup jamais né, nourri par Morgoth pour tuer Huan."),
+        ],
+        "faq": [
+            ("Pourquoi Beren et Lúthien sont-ils gravés sur la tombe de Tolkien ?", "Tolkien voyait dans cette histoire un écho de son amour pour sa femme Edith. À sa mort, il fit graver « Lúthien » sous son nom ; quand il la rejoignit deux ans plus tard, on ajouta « Beren » sous le sien."),
+            ("Qu'est-ce qu'un Silmaril ?", "L'un des trois joyaux forgés par Fëanor, qui contiennent la lumière des Deux Arbres de Valinor. Morgoth les a volés et les porte sur sa couronne de fer."),
+            ("Comment Beren perd-il sa main ?", "En fuyant Angband, il brandit le Silmaril devant le loup Carcharoth, croyant l'effrayer. Le loup lui tranche la main d'un coup de mâchoire et avale la main avec le joyau."),
+            ("Quel est le lien entre Lúthien et Arwen ?", "Arwen est une descendante de Lúthien : Elrond, son père, est l'arrière-petit-fils de Beren et Lúthien. Comme Lúthien, Arwen renonce à son immortalité par amour pour un homme, Aragorn."),
+            ("Que devient le Silmaril de Beren ?", "Il passe à leur fils Dior, puis à sa petite-fille Elwing. Son époux Eärendil le porte dans le ciel, où il brille comme l'étoile du soir."),
+            ("Où lire l'histoire de Beren et Lúthien ?", "Au chapitre 19 du <i>Silmarillion</i>, et dans <i>Beren et Lúthien</i> (2017), qui réunit les différentes versions écrites par Tolkien. Aragorn en chante aussi un passage dans <i>Le Seigneur des Anneaux</i>, au pied du Mont Venteux."),
+        ],
+        "sources": "Le Silmarillion, chapitre 19, « De Beren et de Lúthien » ; Beren et Lúthien (éd. Christopher Tolkien, 2017) ; Le Seigneur des Anneaux, « Un couteau dans le noir ».",
+    },
+    {
+        "slug": "sauron", "title": "Sauron", "kicker": "Les trois Âges",
+        "seo_title": "Sauron : toute son histoire, de Mairon à l'Œil (Tolkien)",
+        "description": "L'histoire complète de Sauron selon Tolkien : Mairon serviteur d'Aulë, lieutenant de Morgoth, Annatar et les Anneaux de Pouvoir, la chute de Númenor, la Dernière Alliance et sa fin.",
+        "lede": "Avant d'être un Œil de feu au sommet d'une tour, il était un artisan admiré. Voici comment Mairon, l'esprit né pour bâtir le monde, est devenu celui qui voulait l'asservir.",
+        "card": "/assets/img/site/carte-sauron.webp", "card_pitch": "De Mairon, l'artisan admiré, à l'Œil de Mordor.",
+        "youtube": "PbWE4yIYC0g", "duration": "PT13M17S", "minutes": 13, "upload": "2026-11-26T09:00:05-08:00",
+        "src": "sauron.md", "img_dir": "/assets/img/sauron/", "hero": "hero", "hero_alt": "Sauron lève l'Anneau Unique dans le feu de la Montagne du Destin",
+        "books": [("Le Silmarillion", "le+silmarillion+tolkien", "« Akallabêth » (Númenor) et « Les Anneaux de Pouvoir et le Troisième Âge »."),
+                  ("Le Seigneur des Anneaux", "le+seigneur+des+anneaux+tolkien+livre", "La fin de Sauron, et ses appendices sur les Âges précédents."),
+                  ("Contes et légendes inachevés", "contes+et+legendes+inacheves+tolkien", "Le Second Âge, Galadriel et l'histoire des Anneaux.")],
+        "essentiel": [
+            "Sauron est d'abord Mairon, « l'Admirable », un Maia au service d'Aulë le forgeron. Séduit par Melkor (Morgoth), il devient son lieutenant au Premier Âge.",
+            "Au Second Âge, sous le nom d'Annatar, il aide les forgerons d'Eregion à créer les Anneaux de Pouvoir, puis forge en secret l'Anneau Unique dans la Montagne du Destin.",
+            "Captif volontaire à Númenor, il en devient le conseiller et pousse le roi Ar-Pharazôn à attaquer les Valar : l'île est engloutie et Sauron perd sa belle apparence.",
+            "Vaincu par la Dernière Alliance, il perd l'Anneau qu'Isildur lui prend. Il revient au Troisième Âge comme le Nécromancien, puis l'Œil de Mordor, et disparaît quand l'Anneau est détruit.",
+        ],
+        "personnages": [
+            ("Sauron", "Aussi appelé Mairon, Annatar, le Nécromancien, l'Œil. Maia devenu Seigneur des Ténèbres."),
+            ("Morgoth", "Melkor, le premier Seigneur des Ténèbres, maître de Sauron."),
+            ("Aulë", "Le Vala forgeron, premier maître de Mairon."),
+            ("Celebrimbor", "Seigneur des forgerons d'Eregion, petit-fils de Fëanor, créateur des Trois Anneaux."),
+            ("Ar-Pharazôn", "Dernier roi de Númenor, qui ramène Sauron captif dans son île."),
+            ("Élendil et Gil-galad", "Rois des Hommes et des Elfes, chefs de la Dernière Alliance."),
+            ("Isildur", "Fils d'Élendil, qui prend l'Anneau et refuse de le détruire."),
+            ("Gandalf", "L'un des cinq Istari, qui découvre le retour de Sauron à Dol Guldur."),
+            ("Frodon et Gollum", "Le porteur de l'Anneau, et celui qui le fait tomber dans le feu."),
+        ],
+        "faq": [
+            ("Qui était Sauron avant de devenir le Seigneur des Ténèbres ?", "Un Maia, un esprit de la création, nommé Mairon, « l'Admirable ». Il servait Aulë, le forgeron des Valar, avant d'être séduit par Melkor."),
+            ("Sauron et Morgoth sont-ils la même personne ?", "Non. Morgoth (Melkor) est le premier Seigneur des Ténèbres, l'un des Valar. Sauron n'est que son lieutenant au Premier Âge ; il ne devient le grand ennemi qu'après la chute de Morgoth, au Second Âge."),
+            ("Qui a forgé les Anneaux de Pouvoir ?", "Les forgerons elfes d'Eregion, menés par Celebrimbor, avec l'aide d'Annatar, c'est-à-dire Sauron. Celebrimbor forge seul les Trois Anneaux des Elfes. Sauron forge seul l'Anneau Unique, en Mordor."),
+            ("Pourquoi Sauron est-il représenté comme un Œil ?", "Depuis la chute de Númenor, il ne peut plus prendre de belle apparence. Dans <i>Le Seigneur des Anneaux</i>, on ne le voit jamais : il est perçu comme un Œil sans paupière, l'image de son regard qui fouille le monde à la recherche de l'Anneau."),
+            ("Comment Sauron est-il vaincu ?", "Deux fois. À la fin du Second Âge, Isildur lui tranche le doigt qui porte l'Anneau. À la fin du Troisième Âge, l'Anneau est détruit dans la Montagne du Destin, et Sauron disparaît pour toujours."),
+            ("Où lire l'histoire de Sauron ?", "Dans <i>Le Silmarillion</i> (« Akallabêth » et « Les Anneaux de Pouvoir et le Troisième Âge »), dans <i>Le Seigneur des Anneaux</i> et ses appendices, et dans <i>Contes et légendes inachevés</i>."),
+        ],
+        "sources": "Le Silmarillion (Valaquenta, « Akallabêth », « Les Anneaux de Pouvoir et le Troisième Âge ») ; Le Seigneur des Anneaux et ses appendices ; Contes et légendes inachevés.",
+    },
+    {
+        "slug": "galadriel", "title": "Galadriel", "kicker": "Les trois Âges",
+        "seo_title": "Galadriel : toute son histoire, de Valinor à l'Anneau (Tolkien)",
+        "description": "L'histoire complète de Galadriel selon Tolkien : la lumière des Deux Arbres, la révolte des Noldor, Nenya et la Lothlórien, l'épreuve de l'Anneau et le dernier navire.",
+        "lede": "Plus vieille que le soleil et la lune, elle a combattu Sauron pendant des milliers d'années. Un jour, on lui a tendu l'Anneau Unique, et elle a été tentée. Voici toute l'histoire de Galadriel.",
+        "card": "/assets/img/site/carte-galadriel.webp", "card_pitch": "Plus vieille que le soleil et la lune, de Valinor au dernier navire.",
+        "youtube": "INv3MWFLKsg", "duration": "PT9M5S", "minutes": 9, "upload": "2026-11-29T09:00:05-08:00",
+        "src": "galadriel.md", "img_dir": "/assets/img/galadriel/", "hero": "hero", "hero_alt": "Un forgeron elfe tient trois anneaux brillants",
+        "books": [("Le Seigneur des Anneaux", "le+seigneur+des+anneaux+tolkien+livre", "Les chapitres de la Lothlórien et le Miroir de Galadriel."),
+                  ("Contes et légendes inachevés", "contes+et+legendes+inacheves+tolkien", "« Histoire de Galadriel et de Celeborn »."),
+                  ("Le Silmarillion", "le+silmarillion+tolkien", "La révolte des Noldor et le Premier Âge.")],
+        "essentiel": [
+            "Galadriel est une princesse des Noldor, fille de Finarfin, née à Valinor à la lumière des Deux Arbres, avant le Soleil et la Lune.",
+            "Elle quitte Valinor avec la révolte de Fëanor, sans prêter son serment, traverse la glace du Helcaraxë, puis vit à Doriath auprès de la reine Melian, où elle épouse Celeborn.",
+            "Au Second Âge, elle se méfie d'Annatar (Sauron) et reçoit Nenya, l'un des Trois Anneaux des Elfes, grâce auquel elle protège la Lothlórien.",
+            "Quand Frodon lui offre l'Anneau Unique, elle refuse : elle « passe l'épreuve ». À la fin du Troisième Âge, elle reprend la mer vers l'Ouest depuis les Havres Gris.",
+        ],
+        "personnages": [
+            ("Galadriel", "Princesse des Noldor, la Dame de la Lórien. Porteuse de Nenya."),
+            ("Celeborn", "Elfe de Doriath, son époux."),
+            ("Finarfin", "Son père, fils du roi Finwë."),
+            ("Fëanor", "Son oncle, créateur des Silmarils, meneur de la révolte des Noldor."),
+            ("Finrod", "Son frère, roi de Nargothrond, mort pour sauver Beren."),
+            ("Melian", "Reine de Doriath, une Maia, qui l'instruit."),
+            ("Celebrimbor", "Forgeron d'Eregion, qui lui confie Nenya."),
+            ("Frodon et Gimli", "Le porteur de l'Anneau qu'elle refuse, et le nain à qui elle offre trois cheveux."),
+        ],
+        "faq": [
+            ("Quel âge a Galadriel ?", "Elle est née à Valinor au temps des Deux Arbres, avant que le Soleil et la Lune n'existent. Au moment du <i>Seigneur des Anneaux</i>, elle a plusieurs milliers d'années : elle est l'une des plus anciennes Elfes encore présentes en Terre du Milieu."),
+            ("Pourquoi Galadriel a-t-elle quitté Valinor ?", "Par désir de voir les terres de l'Est et d'y régner sur un royaume à elle. Elle part avec la révolte de Fëanor, mais sans prêter son serment."),
+            ("Quel anneau porte Galadriel ?", "Nenya, l'Anneau de Diamant, aussi appelé l'Anneau de l'Eau. C'est l'un des Trois Anneaux des Elfes, forgés par Celebrimbor sans l'intervention de Sauron."),
+            ("Pourquoi Galadriel refuse-t-elle l'Anneau Unique ?", "Elle sait qu'avec lui elle deviendrait une reine adorée et crainte, aussi terrible que Sauron. Elle refuse en sachant ce qu'elle perd : si l'Anneau est détruit, Nenya perd son pouvoir et la Lothlórien s'efface."),
+            ("Pourquoi Galadriel donne-t-elle trois cheveux à Gimli ?", "Gimli n'ose lui demander qu'un seul cheveu ; touchée par sa courtoisie, elle lui en donne trois. Selon certains récits, elle avait autrefois refusé une mèche à Fëanor lui-même."),
+            ("Où lire l'histoire de Galadriel ?", "Dans <i>Le Seigneur des Anneaux</i> (la Lothlórien), dans <i>Le Silmarillion</i> et surtout dans <i>Contes et légendes inachevés</i>, qui contient une « Histoire de Galadriel et de Celeborn »."),
+        ],
+        "sources": "Le Seigneur des Anneaux (livre II, chapitres 6 à 8) ; Le Silmarillion ; Contes et légendes inachevés, « Histoire de Galadriel et de Celeborn ».",
+    },
     {"slug": None, "title": "S'endormir en Terre du Milieu", "kicker": "42 minutes, voix douce", "card": "/assets/img/site/carte-sommeil.webp",
      "card_pitch": "Trois légendes racontées lentement, sur une carte qui dérive dans la nuit.", "youtube": "mdtmrv7_mqY"},
 ]
@@ -205,6 +312,12 @@ def para(t):
 def fig(story, spec, first=False):
     name, alt, cap = spec.split("|")
     d = story["img_dir"]
+    from PIL import Image as _I
+    w0, h0 = _I.open(os.path.join(ROOT, d.strip("/"), f"{name}-1600.webp")).size
+    if h0 > w0:
+        return (f'<figure class="tall"><img src="{d}{name}-1600.webp" srcset="{d}{name}-800.webp 800w, {d}{name}-1600.webp {w0}w" '
+                f'sizes="(max-width: 700px) 100vw, 34rem" width="{w0}" height="{h0}" alt="{html.escape(alt)}" loading="lazy" decoding="async">'
+                f'<figcaption>{html.escape(cap)}</figcaption></figure>')
     lazy = "" if first else ' loading="lazy" decoding="async"'
     return (f'<figure class="wide"><img src="{d}{name}-1600.webp" srcset="{d}{name}-800.webp 800w, {d}{name}-1600.webp 1600w" '
             f'sizes="(max-width: 900px) 100vw, 1100px" width="1600" height="900" alt="{html.escape(alt)}"{lazy}>'

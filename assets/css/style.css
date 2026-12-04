@@ -184,3 +184,6 @@ figcaption{font-size:1rem;font-style:italic;color:var(--mist);padding-top:.5rem;
 .book-link{font-family:var(--display);font-weight:600;font-size:.95rem}
 .lede-plain{font-size:1.35rem;line-height:1.55}
 .guide .faq{margin-bottom:1rem}
+
+figure.tall{max-width:34rem;margin-inline:auto}
+figure.tall img{width:100%;height:auto}
