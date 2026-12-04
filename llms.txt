@@ -1,0 +1,18 @@
+# Les Chroniques d'Arda
+
+> Site et chaîne YouTube francophones qui racontent en entier les légendes de J.R.R. Tolkien (Le Silmarillion, Les Enfants de Húrin, Beren et Lúthien, Sauron, Galadriel…), avec des cartes des voyages et les dates de la chronologie. Sources : les livres de Tolkien, pas les films.
+
+Chaque récit commence par un résumé « L'essentiel », puis suit l'histoire chapitre par chapitre, avec une liste des personnages, une FAQ et les sources. Contenu en français.
+
+## Récits
+- [Les Enfants de Húrin](https://chroniquesdarda.fr/histoires/les-enfants-de-hurin/): Résumé complet des Enfants de Húrin de Tolkien : la malédiction de Morgoth, Beleg, Nargothrond, le dragon Glaurung et Nienor, avec la carte du voyage de Túrin.
+
+## Guides
+- [Par où commencer Tolkien ? L'ordre de lecture conseillé](https://chroniquesdarda.fr/guides/par-ou-commencer-tolkien/): quel livre de Tolkien lire en premier, l'ordre conseillé et les traductions françaises.
+
+## Vidéos
+- [Chaîne YouTube Les Chroniques d'Arda](https://www.youtube.com/@LesChroniquesdArda): les mêmes légendes racontées en vidéo, carte à l'appui.
+
+## À propos
+- [À propos](https://chroniquesdarda.fr/a-propos/): méthode, sources et usage de l'IA (voix et illustrations générées par IA, textes vérifiés contre les livres).
+- Contact : contact@chroniquesdarda.fr

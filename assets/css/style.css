@@ -146,3 +146,41 @@ figcaption{font-size:1rem;font-style:italic;color:var(--mist);padding-top:.5rem;
 .foot{background:var(--abyss);margin-top:4rem;border-top:1px solid rgba(217,178,106,.25)}
 .foot-in{max-width:72rem;margin:0 auto;padding:2.5rem clamp(1.25rem,4vw,3rem);font-size:1.05rem;line-height:1.6}
 .foot-brand{font-family:var(--display);font-weight:600;color:var(--gold);font-size:1.2rem;margin-top:0}
+
+/* L'essentiel : le passage que l'on cite */
+.essentiel{max-width:var(--measure);margin:2.2rem auto 0;padding:1.4rem 1.25rem 1.2rem;border:1px solid rgba(217,178,106,.45);border-radius:3px;background:rgba(6,25,42,.55)}
+.essentiel h2{font-size:1.25rem;margin:0 0 .6rem;color:var(--gold)}
+.essentiel ul{margin:0;padding-left:1.2rem;font-size:1.12rem;line-height:1.55}
+.essentiel li{margin-bottom:.5rem}
+@media (min-width:60rem){.essentiel{margin-left:auto;margin-right:auto}}
+
+/* personnages */
+.cast,.faq{max-width:var(--measure);margin:2.5rem auto 0;padding:0 1.25rem}
+.cast h2,.faq h2{font-size:clamp(1.5rem,3vw,2rem);color:var(--gold);margin:0 0 1rem}
+.cast dl{margin:0;display:grid;grid-template-columns:minmax(9rem,max-content) 1fr;gap:.5rem 1.2rem;font-size:1.1rem;line-height:1.5}
+.cast dt{font-family:var(--display);font-weight:600;font-size:1rem;color:var(--parch);padding-top:.15rem}
+.cast dd{margin:0;color:var(--mist)}
+@media (max-width:560px){.cast dl{grid-template-columns:1fr;gap:.1rem}.cast dd{margin-bottom:.7rem}}
+
+/* FAQ */
+.qa{border-top:1px solid rgba(217,178,106,.25);padding:1rem 0 .3rem}
+.qa h3{font-family:var(--text);font-weight:600;font-size:1.25rem;margin:0 0 .4rem;color:var(--parch)}
+.qa p{margin:0 0 .6rem;color:var(--parch)}
+.sources{margin-top:1rem}
+
+/* guide */
+.guide-head{position:relative;min-height:min(70vh,40rem);display:flex;align-items:flex-end;overflow:hidden;background:var(--abyss)}
+.guide-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.guide-head::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--sea) 4%,rgba(11,36,54,.82) 45%,rgba(11,36,54,.35) 100%)}
+.guide-title{position:relative;z-index:1;max-width:46rem;margin:0 auto;width:100%;padding:0 1.25rem 2.5rem}
+.guide-title h1{font-size:clamp(2.3rem,6vw,4.2rem);margin:0 0 1rem;color:var(--gold)}
+.reading{list-style:none;counter-reset:b;padding:0;margin:1.5rem 0}
+.book{counter-increment:b;position:relative;padding:1.1rem 0 .6rem 3.4rem;border-top:1px solid rgba(217,178,106,.25)}
+.book::before{content:counter(b);position:absolute;left:0;top:1.15rem;width:2.3rem;height:2.3rem;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;font-family:var(--display);font-weight:700;color:var(--gold);font-size:1rem}
+.book-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .9rem}
+.book h3{font-size:1.3rem;margin:0;color:var(--parch)}
+.book-meta{font-style:italic;color:var(--gold);font-size:1.05rem}
+.book p{margin:.5rem 0}
+.book-link{font-family:var(--display);font-weight:600;font-size:.95rem}
+.lede-plain{font-size:1.35rem;line-height:1.55}
+.guide .faq{margin-bottom:1rem}

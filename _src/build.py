@@ -39,6 +39,33 @@ STORIES = [
             ("Le Silmarillion", "le+silmarillion+tolkien", "Chapitre 21, « De Túrin Turambar », et tout le Premier Âge."),
         ],
         "map": "turin",
+        "essentiel": [
+            "Récit du Premier Âge, raconté en entier dans <i>Les Enfants de Húrin</i> (2007, édité par Christopher Tolkien) et résumé au chapitre 21 du <i>Silmarillion</i>.",
+            "Húrin défie Morgoth à la Bataille des Larmes Innombrables (an 472). Capturé, il refuse de révéler où se cache Gondolin : Morgoth maudit toute sa famille et l'enchaîne au sommet du Thangorodrim pour qu'il voie tout.",
+            "Son fils Túrin grandit en exil à Doriath, tue par erreur son meilleur ami Beleg, devient l'Épée Noire de Nargothrond, puis assiste impuissant à la chute de la cité face au dragon Glaurung (an 495).",
+            "Privée de mémoire par Glaurung, sa sœur Nienor l'épouse sans le savoir. Túrin tue le dragon à Cabed-en-Aras ; en apprenant la vérité, Nienor se jette dans le ravin, et Túrin se donne la mort sur son épée.",
+        ],
+        "personnages": [
+            ("Húrin", "Seigneur de Dor-lómin, de la Maison de Hador. Prisonnier de Morgoth pendant 28 ans."),
+            ("Morwen Eledhwen", "Épouse de Húrin, mère de Túrin et de Nienor."),
+            ("Túrin Turambar", "Fils de Húrin. Aussi appelé Neithan, Agarwaen, Mormegil (l'Épée Noire) et Turambar, « Maître du Destin »."),
+            ("Nienor Níniel", "Sœur de Túrin, née après son départ. Glaurung lui retire la mémoire."),
+            ("Beleg Cuthalion", "Le plus grand archer de Doriath, maître et ami de Túrin."),
+            ("Gwindor", "Elfe de Nargothrond échappé des mines de Morgoth ; il conduit Túrin à Nargothrond."),
+            ("Finduilas", "Fille du roi Orodreth de Nargothrond, amoureuse de Túrin."),
+            ("Mîm", "Petit-Nain d'Amon Rûdh, qui trahit le repaire de Túrin aux orques."),
+            ("Glaurung", "Le Père des Dragons, dragon sans ailes au service de Morgoth."),
+            ("Brandir", "Chef boiteux des Hommes de Brethil, qui aime Níniel."),
+        ],
+        "faq": [
+            ("Túrin a-t-il vraiment épousé sa sœur ?", "Oui, sans le savoir. Nienor, que Túrin n'avait jamais vue, perd la mémoire sous le regard de Glaurung. Túrin la recueille en Brethil, la nomme Níniel et l'épouse. Glaurung leur révèle la vérité en mourant."),
+            ("Pourquoi Túrin tue-t-il Beleg ?", "Par erreur. Beleg vient de le délivrer des orques dans la forêt de Taur-nu-Fuin. En coupant ses liens avec l'épée noire Anglachel, il blesse Túrin, qui se réveille en pleine nuit, croit à une attaque d'orques et frappe."),
+            ("Comment Túrin tue-t-il le dragon Glaurung ?", "Il l'attend accroché à la paroi du ravin de Cabed-en-Aras, sur la rivière Teiglin. Quand le dragon franchit le gouffre au-dessus de lui, Túrin lui plonge son épée Gurthang dans le ventre."),
+            ("Que signifie le nom Turambar ?", "« Maître du Destin ». Túrin prend ce nom en Brethil, quand il veut tourner le dos à son passé et échapper à la malédiction de Morgoth."),
+            ("Combien de temps Húrin reste-t-il prisonnier de Morgoth ?", "Vingt-huit ans. Morgoth le libère seulement après la mort de ses deux enfants, pour qu'il sème le malheur à son tour."),
+            ("Dans quel livre lire l'histoire de Túrin ?", "Le récit complet se trouve dans <i>Les Enfants de Húrin</i> (2007), reconstitué par Christopher Tolkien à partir des textes de son père. <i>Le Silmarillion</i> en donne une version plus courte au chapitre 21."),
+        ],
+        "sources": "Les Enfants de Húrin (J.R.R. Tolkien, éd. Christopher Tolkien, 2007) ; Le Silmarillion, chapitre 21, « De Túrin Turambar ». Dates selon la chronologie du Silmarillion.",
     },
     {"slug": None, "title": "Beren et Lúthien", "kicker": "Premier Âge", "card": "/assets/img/site/carte-beren.webp",
      "card_pitch": "Un mortel et une elfe arrachent un Silmaril à la couronne de Morgoth.", "youtube": "Z1C6b5-nqlo"},
@@ -78,7 +105,23 @@ FONTS = """<link rel="preload" href="/assets/fonts/ebgaramond.woff2" as="font" t
 <link rel="preload" href="/assets/fonts/cinzel.woff2" as="font" type="font/woff2" crossorigin>"""
 
 
+ORG = {"@context": "https://schema.org", "@type": "Organization", "@id": SITE + "/#org", "name": "Les Chroniques d'Arda",
+       "url": SITE + "/", "logo": SITE + "/assets/img/site/logo-512.png", "email": "contact@chroniquesdarda.fr",
+       "description": "Chaîne YouTube et site francophones qui racontent en entier les légendes de J.R.R. Tolkien, avec des cartes des voyages.",
+       "sameAs": [YT, "https://www.tiktok.com/@chroniquesdarda", "https://www.instagram.com/leschroniquesdarda/"]}
+
+
+def ld(obj):
+    return f'<script type="application/ld+json">{json.dumps(obj, ensure_ascii=False)}</script>'
+
+
+def crumbs(items):
+    return ld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + u} for i, (n, u) in enumerate(items)]})
+
+
 def head(title, desc, path, image, extra=""):
+    extra = ld(ORG) + extra
     url = SITE + path
     return f"""<!doctype html>
 <html lang="fr">
@@ -110,7 +153,8 @@ def head(title, desc, path, image, extra=""):
   <a class="brand" href="/"><img src="/assets/img/site/logo-512.png" alt="" width="36" height="36"><span>Les Chroniques d'Arda</span></a>
   <nav aria-label="Navigation principale">
     <a href="/#recits">Les récits</a>
-    <a href="{YT}" rel="noopener">La chaîne YouTube</a>
+    <a href="/guides/par-ou-commencer-tolkien/">Par où commencer</a>
+    <a href="{YT}" rel="noopener">YouTube</a>
   </nav>
 </header>
 """
@@ -125,7 +169,7 @@ FOOT = f"""<footer class="foot">
     <p>Contact : <a href="mailto:contact@chroniquesdarda.fr">contact@chroniquesdarda.fr</a></p>
     <p class="small">Site de passionné, non affilié au Tolkien Estate ni à Middle-earth Enterprises. Illustrations générées par IA,
     cartes et textes originaux. Les liens vers Amazon sont des liens affiliés : la chaîne touche une petite commission sur les achats éligibles, sans surcoût pour vous.
-    <a href="/mentions-legales/">Mentions légales</a></p>
+    <a href="/a-propos/">À propos</a> · <a href="/guides/par-ou-commencer-tolkien/">Par où commencer Tolkien</a> · <a href="/mentions-legales/">Mentions légales</a></p>
   </div>
 </footer>
 <script src="/assets/js/site.js" defer></script>
@@ -230,25 +274,53 @@ def render_body(story):
     return "\n".join(out), toc
 
 
+def strip_tags(t):
+    return re.sub(r"<[^>]+>", "", t)
+
+
+def faq_html(items, hid="faq"):
+    qa = "".join(f'<div class="qa"><h3>{html.escape(q)}</h3><p>{r}</p></div>' for q, r in items)
+    return f'<section class="faq" aria-labelledby="{hid}"><h2 id="{hid}">Questions fréquentes</h2>{qa}</section>'
+
+
+def faq_ld(items):
+    return ld({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip_tags(r)}} for q, r in items]})
+
+
 def article(story):
     body, toc = render_body(story)
     path = f"/histoires/{story['slug']}/"
     hero = story["img_dir"] + story["hero"]
     yt = story["youtube"]
-    ld = [
+    lds = [
         {"@context": "https://schema.org", "@type": "Article", "headline": story["seo_title"], "description": story["description"],
          "image": SITE + hero + "-1600.webp", "inLanguage": "fr", "datePublished": DATE_BUILD, "dateModified": DATE_BUILD,
-         "author": {"@type": "Organization", "name": "Les Chroniques d'Arda", "url": SITE},
-         "publisher": {"@type": "Organization", "name": "Les Chroniques d'Arda", "logo": {"@type": "ImageObject", "url": SITE + "/assets/img/site/logo-512.png"}},
-         "mainEntityOfPage": SITE + path},
+         "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": SITE + path,
+         "about": [{"@type": "Book", "name": n, "author": {"@type": "Person", "name": "J.R.R. Tolkien"}} for n, _, _ in story["books"]]},
         {"@context": "https://schema.org", "@type": "VideoObject", "name": story["title"] + " : l'histoire complète", "description": story["description"],
          "thumbnailUrl": SITE + story["img_dir"] + "video-poster.webp", "uploadDate": story["upload"], "duration": story["duration"],
          "embedUrl": f"https://www.youtube-nocookie.com/embed/{yt}", "contentUrl": f"https://www.youtube.com/watch?v={yt}"},
     ]
-    extra = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
+    extra = "".join(ld(x) for x in lds) + crumbs([("Accueil", "/"), ("Les récits", "/#recits"), (story["title"], path)])
+    if story.get("faq"):
+        extra += faq_ld(story["faq"])
     toc_html = "".join(f'<li><a href="#{i}">{html.escape(t)}</a></li>' for i, t in toc)
+    if story.get("personnages"):
+        toc_html += '<li><a href="#personnages">Les personnages</a></li>'
+    if story.get("faq"):
+        toc_html += '<li><a href="#faq">Questions fréquentes</a></li>'
     books = "".join(f'<li><a href="{amazon(q)}" rel="sponsored noopener">{html.escape(n)}</a><span>{html.escape(w)}</span></li>' for n, q, w in story["books"])
     others = "".join(card(s) for s in STORIES if s.get("slug") != story["slug"])
+    ess = ""
+    if story.get("essentiel"):
+        ess = '<aside class="essentiel" aria-labelledby="ess-t"><h2 id="ess-t">L\'essentiel</h2><ul>' + "".join(f"<li>{x}</li>" for x in story["essentiel"]) + "</ul></aside>"
+    pers = ""
+    if story.get("personnages"):
+        pers = '<section class="cast" aria-labelledby="personnages"><h2 id="personnages">Les personnages</h2><dl>' + "".join(
+            f"<dt>{html.escape(n)}</dt><dd>{html.escape(d)}</dd>" for n, d in story["personnages"]) + "</dl></section>"
+    faq = faq_html(story["faq"]) if story.get("faq") else ""
+    src = f'<p class="sources small">Sources : {html.escape(story["sources"])}</p>' if story.get("sources") else ""
     page = head(story["seo_title"] + " | Les Chroniques d'Arda", story["description"], path, hero + "-1600.webp", extra)
     page += f"""<main id="contenu">
 <article class="story">
@@ -261,6 +333,8 @@ def article(story):
     </div>
   </header>
 
+  {ess}
+
   <div class="watch">
     <button class="yt" type="button" data-yt="{yt}" aria-label="Lire la vidéo {html.escape(story['title'])} ({story['minutes']} minutes)">
       <img src="{story['img_dir']}video-poster.webp" width="1280" height="720" alt="" loading="lazy">
@@ -269,16 +343,20 @@ def article(story):
     </button>
   </div>
 
-  <nav class="toc" aria-label="Chapitres"><p>Chapitres</p><ol>{toc_html}</ol></nav>
+  <nav class="toc" aria-label="Sommaire"><p>Sommaire</p><ol>{toc_html}</ol></nav>
 
   <div class="prose">
 {body}
   </div>
 
+  {pers}
+  {faq}
+
   <aside class="books" aria-labelledby="books-t">
     <h2 id="books-t">Lire la légende</h2>
     <ul>{books}</ul>
-    <p class="small">Liens affiliés Amazon : la chaîne touche une petite commission, sans surcoût pour vous. Choisissez l'édition qui vous plaît, poche, illustrée ou coffret.</p>
+    <p class="small">Liens affiliés Amazon : la chaîne touche une petite commission, sans surcoût pour vous. Choisissez l'édition qui vous plaît, poche, illustrée ou coffret. Pas sûr de l'ordre ? Voir <a href="/guides/par-ou-commencer-tolkien/">par où commencer Tolkien</a>.</p>
+    {src}
   </aside>
 </article>
 {newsletter(story['slug'])}
@@ -303,11 +381,11 @@ def card(s):
 
 def home():
     cards = "".join(card(s) for s in STORIES)
-    ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "Les Chroniques d'Arda", "url": SITE + "/", "inLanguage": "fr",
+    site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "Les Chroniques d'Arda", "url": SITE + "/", "inLanguage": "fr",
           "sameAs": [YT, "https://www.tiktok.com/@chroniquesdarda", "https://www.instagram.com/leschroniquesdarda/"]}
     page = head("Les Chroniques d'Arda : les légendes de Tolkien racontées carte à l'appui",
                 "Les grandes histoires de Tolkien racontées en entier, en vidéo et à lire : Les Enfants de Húrin, Beren et Lúthien, Sauron, Galadriel… avec des cartes du Beleriand et de la Terre du Milieu.",
-                "/", "/assets/img/site/beleriand-1200.webp", f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>')
+                "/", "/assets/img/site/beleriand-1200.webp", ld(site_ld))
     page += f"""<main id="contenu">
 <section class="hero">
   <img class="hero-map" src="/assets/img/site/beleriand-2400.webp" srcset="/assets/img/site/beleriand-1200.webp 1200w, /assets/img/site/beleriand-2400.webp 2400w" sizes="100vw" width="2400" height="1043" alt="Carte peinte du Beleriand : la mer à l'ouest, les montagnes et le volcan d'Angband au nord" fetchpriority="high">
@@ -337,6 +415,110 @@ def simple(path, title, inner, desc):
     write(path, page)
 
 
+# ---------------------------------------------------------------- guide de lecture
+READING = [
+    ("Le Hobbit", "1937", "Facile", "le+hobbit+tolkien",
+     "La porte d'entrée idéale : un conte d'aventure court et vif, où l'on rencontre Bilbon, Gandalf, Gollum et l'Anneau. Deux traductions françaises existent : <i>Le Hobbit</i> (Daniel Lauzon, 2012) et l'ancienne <i>Bilbo le Hobbit</i> (Francis Ledoux)."),
+    ("Le Seigneur des Anneaux", "1954-1955", "Accessible", "le+seigneur+des+anneaux+tolkien+livre",
+     "Le cœur de l'œuvre. Lisez aussi les appendices à la fin : chronologies, généalogies, histoire de Númenor et des rois. Traduction récente de Daniel Lauzon (2014-2016), ou traduction classique de Francis Ledoux."),
+    ("Les Enfants de Húrin", "2007", "Accessible", "les+enfants+de+hurin+tolkien",
+     "Le meilleur pont vers le Premier Âge : un vrai roman, complet et sombre, qui se lit sans connaître <i>Le Silmarillion</i>. Notre <a href=\"/histoires/les-enfants-de-hurin/\">récit illustré avec la carte</a> vous en donne un avant-goût."),
+    ("Le Silmarillion", "1977", "Dense", "le+silmarillion+tolkien",
+     "La mythologie de la Terre du Milieu : la création du monde, les Silmarils, la guerre contre Morgoth, la chute de Númenor et l'origine des Anneaux. Il se lit comme une chronique plus que comme un roman ; l'index des noms en fin de volume aide beaucoup."),
+    ("Beren et Lúthien et La Chute de Gondolin", "2017 et 2018", "Accessible", "beren+et+luthien+tolkien",
+     "Deux des trois « grands contes » du Premier Âge, avec les versions successives écrites par Tolkien au fil des années. Idéal après <i>Le Silmarillion</i>, pour revivre ces histoires en détail."),
+    ("Contes et légendes inachevés", "1980", "Pour curieux", "contes+et+legendes+inacheves+tolkien",
+     "Des récits complets ou presque sur Númenor, Galadriel, les Istari (les magiciens) et la traque de l'Anneau par les Cavaliers Noirs, avec le rôle de Gollum. C'est là que l'on comprend le mieux le Second Âge."),
+    ("Histoire de la Terre du Milieu", "1983-1996", "Pour passionnés", "histoire+de+la+terre+du+milieu+tolkien",
+     "Les brouillons et versions successives publiés par Christopher Tolkien en douze volumes (en partie traduits en français). Passionnant pour voir l'œuvre se construire, mais à réserver aux lecteurs déjà conquis."),
+]
+
+GUIDE_FAQ = [
+    ("Faut-il lire Le Silmarillion avant Le Seigneur des Anneaux ?", "Non. Même si son histoire se passe avant, <i>Le Silmarillion</i> est plus dense et se savoure mieux quand on connaît déjà la Terre du Milieu. Commencez par <i>Le Hobbit</i> et <i>Le Seigneur des Anneaux</i>, dans l'ordre de publication."),
+    ("Quelle traduction du Seigneur des Anneaux choisir ?", "Les deux sont disponibles. La traduction de Daniel Lauzon (2014-2016) est plus proche du texte anglais et de la terminologie de Tolkien ; celle de Francis Ledoux est la version historique, que beaucoup de lecteurs ont découverte. Pour une première lecture, l'une comme l'autre fonctionne."),
+    ("Le Hobbit est-il un livre pour enfants ?", "Tolkien l'a d'abord écrit pour ses enfants, et son ton est plus léger que celui du <i>Seigneur des Anneaux</i>. Mais il se lit à tout âge, et c'est la meilleure introduction pour un adulte comme pour un enfant à qui on le lit à voix haute."),
+    ("Quel livre lire pour comprendre la série Les Anneaux de Pouvoir ?", "La série s'inspire du Second Âge. Les appendices du <i>Seigneur des Anneaux</i> en donnent le cadre ; <i>Le Silmarillion</i> (« Akallabêth » et « Les Anneaux de Pouvoir et le Troisième Âge ») et <i>Contes et légendes inachevés</i> racontent Númenor, Galadriel et la forge des Anneaux."),
+    ("Que lire avant le film La Chasse à Gollum ?", "Le chapitre « L'Ombre du passé » du <i>Seigneur des Anneaux</i>, où Gandalf raconte la capture de Gollum, et, dans <i>Contes et légendes inachevés</i>, le récit de la traque de l'Anneau, qui raconte notamment ce que Gollum a révélé sous la torture au Mordor."),
+]
+
+
+def guide():
+    path = "/guides/par-ou-commencer-tolkien/"
+    title = "Par où commencer Tolkien ? L'ordre de lecture conseillé"
+    desc = "Dans quel ordre lire Tolkien : Le Hobbit, Le Seigneur des Anneaux, Les Enfants de Húrin, Le Silmarillion… Le parcours conseillé, livre par livre, avec les traductions françaises."
+    items = "".join(f"""<li class="book">
+  <div class="book-head"><h3>{html.escape(t)}</h3><span class="book-meta">{y}, {lvl.lower()}</span></div>
+  <p>{why}</p>
+  <p><a class="book-link" href="{amazon(q)}" rel="sponsored noopener">Voir les éditions</a></p>
+</li>""" for t, y, lvl, q, why in READING)
+    lds = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "inLanguage": "fr",
+           "datePublished": DATE_BUILD, "dateModified": DATE_BUILD, "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"},
+           "mainEntityOfPage": SITE + path, "image": SITE + "/assets/img/site/beleriand-1200.webp"}
+    itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": "Ordre de lecture conseillé des livres de Tolkien",
+                "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {"@type": "Book", "name": t, "author": {"@type": "Person", "name": "J.R.R. Tolkien"}}} for i, (t, *_ ) in enumerate(READING)]}
+    extra = ld(lds) + ld(itemlist) + faq_ld(GUIDE_FAQ) + crumbs([("Accueil", "/"), ("Par où commencer Tolkien", path)])
+    page = head(title + " | Les Chroniques d'Arda", desc, path, "/assets/img/site/beleriand-1200.webp", extra)
+    page += f"""<main id="contenu" class="guide">
+<header class="guide-head">
+  <img class="guide-bg" src="/assets/img/site/beleriand-1200.webp" width="1200" height="522" alt="" fetchpriority="high">
+  <div class="guide-title">
+    <h1>Par où commencer Tolkien&nbsp;?</h1>
+    <p class="lede">Commencez par <i>Le Hobbit</i>, puis <i>Le Seigneur des Anneaux</i>. Pour les grandes légendes des temps anciens, passez ensuite par <i>Les Enfants de Húrin</i>, plus facile d'accès, avant d'ouvrir <i>Le Silmarillion</i>.</p>
+  </div>
+</header>
+<div class="prose">
+  <p>Tolkien n'a pas écrit ses livres dans l'ordre de l'histoire de son monde. <i>Le Hobbit</i> et <i>Le Seigneur des Anneaux</i>, parus de son vivant, se déroulent à la fin du Troisième Âge ; les récits plus anciens, ceux du <i>Silmarillion</i>, ont été publiés après sa mort par son fils Christopher. D'où la question que se posent tous les nouveaux lecteurs. Voici le parcours que nous conseillons, du plus accessible au plus exigeant.</p>
+  <h2 id="ordre">L'ordre de lecture conseillé</h2>
+  <ol class="reading">{items}</ol>
+  <p class="small">Les liens « Voir les éditions » mènent à Amazon et sont des liens affiliés : la chaîne touche une petite commission, sans surcoût pour vous. Tous ces livres sont publiés en français chez Christian Bourgois, souvent aussi en poche.</p>
+  <h2 id="chronologique">Ordre de publication ou ordre chronologique&nbsp;?</h2>
+  <p>On peut lire Tolkien dans l'ordre des événements, en commençant par la création du monde dans <i>Le Silmarillion</i>. C'est tentant, mais c'est le livre le plus dense : beaucoup de lecteurs s'y découragent. L'ordre de publication fait l'inverse. Il part d'une aventure simple et ouvre peu à peu sur un passé immense, exactement comme les personnages découvrent les légendes au fil du <i>Seigneur des Anneaux</i>.</p>
+  <h2 id="decouvrir">Découvrir les légendes avant de lire</h2>
+  <p>Si une histoire du Premier Âge vous intimide, nos chroniques la racontent en entier en un quart d'heure, carte à l'appui : <a href="/histoires/les-enfants-de-hurin/">Les Enfants de Húrin</a>, et en vidéo <a href="https://www.youtube.com/watch?v=Z1C6b5-nqlo" rel="noopener">Beren et Lúthien</a>, <a href="https://www.youtube.com/watch?v=PbWE4yIYC0g" rel="noopener">Sauron</a> et <a href="https://www.youtube.com/watch?v=INv3MWFLKsg" rel="noopener">Galadriel</a>. De quoi reconnaître les noms et les lieux quand vous ouvrirez le livre.</p>
+</div>
+{faq_html(GUIDE_FAQ)}
+{newsletter('guide')}
+</main>
+"""
+    page += FOOT
+    write(path, page)
+
+
+def about():
+    body = f"""
+<p class="lede-plain">Les Chroniques d'Arda racontent en entier les grandes légendes de J.R.R. Tolkien, en français, en suivant les personnages sur la carte. Une vidéo et un récit écrit par légende.</p>
+<h2>Ce que nous faisons</h2>
+<p>Chaque chronique reprend une histoire complète, souvent tirée du <i>Silmarillion</i> ou des <i>Contes et légendes inachevés</i>, que beaucoup de lecteurs du <i>Seigneur des Anneaux</i> n'ont jamais ouverts : Beren et Lúthien, Túrin, la chute de Gondolin, l'histoire de Sauron ou de Galadriel. Le récit suit les déplacements sur une carte, avec les noms des lieux et les dates de la chronologie.</p>
+<h2>Notre méthode</h2>
+<p>Nos sources sont les livres de Tolkien, jamais les films ni les séries. Les noms suivent les traductions françaises publiées chez Christian Bourgois. Chaque article indique ses sources en bas de page.</p>
+<h2>Ce qui est fait avec l'intelligence artificielle</h2>
+<p>Nous le disons clairement : la voix des vidéos et les illustrations sont générées par IA, et les textes sont écrits avec l'aide d'outils d'IA, puis vérifiés contre les livres. Les cartes sont dessinées pour la chaîne. Aucune image des films, de la série ou d'illustrateurs connus n'est utilisée.</p>
+<h2>Ce que nous ne sommes pas</h2>
+<p>Un site de passionné, indépendant : nous ne sommes affiliés ni au Tolkien Estate, ni à Middle-earth Enterprises, ni aux éditeurs. Les liens vers Amazon sont des liens affiliés, signalés comme tels.</p>
+<h2>Nous suivre et nous écrire</h2>
+<p>Les vidéos sont sur <a href="{YT}" rel="noopener">YouTube</a>, les extraits sur <a href="https://www.tiktok.com/@chroniquesdarda" rel="noopener">TikTok</a> et <a href="https://www.instagram.com/leschroniquesdarda/" rel="noopener">Instagram</a>. Une erreur dans un récit, une légende à proposer : <a href="mailto:contact@chroniquesdarda.fr">contact@chroniquesdarda.fr</a>.</p>
+"""
+    page = head("À propos des Chroniques d'Arda", "Qui sont Les Chroniques d'Arda, d'où viennent nos récits de Tolkien, et ce qui est fait avec l'IA.", "/a-propos/",
+                "/assets/img/site/beleriand-1200.webp", ld({"@context": "https://schema.org", "@type": "AboutPage", "url": SITE + "/a-propos/", "about": {"@id": SITE + "/#org"}}))
+    page += f'<main id="contenu" class="plain"><h1>À propos</h1>{body}</main>' + FOOT
+    write("/a-propos/", page)
+
+
+def llms():
+    lines = ["# Les Chroniques d'Arda", "",
+             "> Site et chaîne YouTube francophones qui racontent en entier les légendes de J.R.R. Tolkien (Le Silmarillion, Les Enfants de Húrin, Beren et Lúthien, Sauron, Galadriel…), avec des cartes des voyages et les dates de la chronologie. Sources : les livres de Tolkien, pas les films.", "",
+             "Chaque récit commence par un résumé « L'essentiel », puis suit l'histoire chapitre par chapitre, avec une liste des personnages, une FAQ et les sources. Contenu en français.", "",
+             "## Récits"]
+    for st in STORIES:
+        if st.get("slug"):
+            lines.append(f"- [{st['title']}]({SITE}/histoires/{st['slug']}/): {st['description']}")
+    lines += ["", "## Guides", f"- [Par où commencer Tolkien ? L'ordre de lecture conseillé]({SITE}/guides/par-ou-commencer-tolkien/): quel livre de Tolkien lire en premier, l'ordre conseillé et les traductions françaises.",
+              "", "## Vidéos", f"- [Chaîne YouTube Les Chroniques d'Arda]({YT}): les mêmes légendes racontées en vidéo, carte à l'appui.",
+              "", "## À propos", f"- [À propos]({SITE}/a-propos/): méthode, sources et usage de l'IA (voix et illustrations générées par IA, textes vérifiés contre les livres).",
+              f"- Contact : contact@chroniquesdarda.fr", ""]
+    open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(lines))
+
+
 def write(path, content):
     p = os.path.join(ROOT, path.strip("/"), "index.html") if path != "/" else os.path.join(ROOT, "index.html")
     os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -344,11 +526,15 @@ def write(path, content):
 
 
 def sitemap():
-    urls = ["/"] + [f"/histoires/{s['slug']}/" for s in STORIES if s.get("slug")] + ["/mentions-legales/"]
+    urls = ["/", "/guides/par-ou-commencer-tolkien/"] + [f"/histoires/{s['slug']}/" for s in STORIES if s.get("slug")] + ["/a-propos/", "/mentions-legales/"]
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     xml += "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{DATE_BUILD}</lastmod></url>\n" for u in urls) + "</urlset>\n"
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(xml)
-    open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
+    bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User",
+            "Google-Extended", "Applebot-Extended", "Bingbot", "Googlebot", "MistralAI-User"]
+    rob = "# Robots des moteurs de recherche et des assistants IA : bienvenue.\n" + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots)
+    rob += "User-agent: *\nAllow: /\nDisallow: /merci/\n\nSitemap: " + SITE + "/sitemap.xml\n"
+    open(os.path.join(ROOT, "robots.txt"), "w").write(rob)
 
 
 if __name__ == "__main__":
@@ -366,5 +552,8 @@ if __name__ == "__main__":
 <h2>Liens affiliés</h2><p>En tant que Partenaire Amazon, le site perçoit une commission sur les achats éligibles réalisés via les liens vers Amazon.fr, sans surcoût pour l'acheteur.</p>
 <h2>Données personnelles</h2><p>Le site n'utilise ni cookie publicitaire ni outil de mesure d'audience. Les vidéos YouTube ne sont chargées qu'après un clic sur le bouton de lecture. L'adresse e-mail laissée dans le formulaire d'inscription sert uniquement à envoyer les nouvelles chroniques ; elle n'est ni vendue ni partagée. Pour la faire supprimer, écrivez à contact@chroniquesdarda.fr.</p>
 """, "Mentions légales du site Les Chroniques d'Arda.")
+    guide()
+    about()
+    llms()
     sitemap()
     print("ok")
