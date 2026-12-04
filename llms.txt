@@ -9,9 +9,19 @@ Chaque récit commence par un résumé « L'essentiel », puis suit l'histoire c
 - [Beren et Lúthien](https://chroniquesdarda.fr/histoires/beren-et-luthien/): Résumé complet de Beren et Lúthien, la plus belle légende de Tolkien : l'anneau de Finrod, Huan, Sauron vaincu, le Silmaril arraché à Morgoth et le choix de Lúthien.
 - [Sauron](https://chroniquesdarda.fr/histoires/sauron/): L'histoire complète de Sauron selon Tolkien : Mairon serviteur d'Aulë, lieutenant de Morgoth, Annatar et les Anneaux de Pouvoir, la chute de Númenor, la Dernière Alliance et sa fin.
 - [Galadriel](https://chroniquesdarda.fr/histoires/galadriel/): L'histoire complète de Galadriel selon Tolkien : la lumière des Deux Arbres, la révolte des Noldor, Nenya et la Lothlórien, l'épreuve de l'Anneau et le dernier navire.
+- [Gollum](https://chroniquesdarda.fr/histoires/gollum/): L'histoire complète de Gollum selon Tolkien : Sméagol et Déagol, le meurtre, cinq siècles sous les Monts Brumeux, Bilbon, la traque, Frodon et la Montagne du Destin. Avant le film The Hunt for Gollum.
+
+## Fiches du glossaire
+- [Morgoth](https://chroniquesdarda.fr/glossaire/morgoth/): Qui est Morgoth, ou Melkor, dans l'œuvre de Tolkien : la discorde dans la Musique des Ainur, la destruction des Deux Arbres, le vol des Silmarils, Angband et sa chute à la fin du Premier Âge.
+- [Fëanor](https://chroniquesdarda.fr/glossaire/feanor/): Qui est Fëanor dans Le Silmarillion de Tolkien : le créateur des Silmarils, son serment, le massacre d'Alqualondë, les navires brûlés de Losgar et sa mort au Beleriand.
+- [Les Silmarils](https://chroniquesdarda.fr/glossaire/silmarils/): Que sont les Silmarils de Tolkien : les trois joyaux de Fëanor qui enferment la lumière des Deux Arbres, leur vol par Morgoth, et le destin de chacun : le ciel, la terre et la mer.
+- [Les Anneaux de Pouvoir](https://chroniquesdarda.fr/glossaire/anneaux-de-pouvoir/): Les Anneaux de Pouvoir selon Tolkien : les Trois des Elfes, les Sept des Nains, les Neuf des Hommes et l'Anneau Unique. Qui les a forgés, qui les porte et ce qu'ils deviennent.
+- [Númenor](https://chroniquesdarda.fr/glossaire/numenor/): L'histoire de Númenor selon Tolkien : l'île offerte aux Hommes, ses rois, l'interdit des Valar, Sauron conseiller d'Ar-Pharazôn et l'engloutissement. D'où viennent Aragorn et le Gondor.
 
 ## Guides
 - [Par où commencer Tolkien ? L'ordre de lecture conseillé](https://chroniquesdarda.fr/guides/par-ou-commencer-tolkien/): quel livre de Tolkien lire en premier, l'ordre conseillé et les traductions françaises.
+- [Chronologie des Âges](https://chroniquesdarda.fr/chronologie-des-ages/): les dates clés des Années des Arbres au Troisième Âge.
+- [Glossaire de Tolkien](https://chroniquesdarda.fr/glossaire/): définitions courtes des noms de l'univers de Tolkien (Valar, Noldor, Silmarils, Nazgûl…).
 
 ## Vidéos
 - [Chaîne YouTube Les Chroniques d'Arda](https://www.youtube.com/@LesChroniquesdArda): les mêmes légendes racontées en vidéo, carte à l'appui.

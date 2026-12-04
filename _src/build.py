@@ -180,6 +180,43 @@ STORIES = [
         ],
         "sources": "Le Seigneur des Anneaux (livre II, chapitres 6 à 8) ; Le Silmarillion ; Contes et légendes inachevés, « Histoire de Galadriel et de Celeborn ».",
     },
+    {
+        "slug": "gollum", "title": "Gollum", "kicker": "Troisième Âge",
+        "seo_title": "Gollum : toute son histoire, de Sméagol à la Montagne du Destin (Tolkien)",
+        "description": "L'histoire complète de Gollum selon Tolkien : Sméagol et Déagol, le meurtre, cinq siècles sous les Monts Brumeux, Bilbon, la traque, Frodon et la Montagne du Destin. Avant le film The Hunt for Gollum.",
+        "lede": "Avant d'être Gollum, il avait un nom, une famille et une rivière. Voici comment Sméagol est devenu la créature du lac souterrain, et pourquoi, sans lui, l'Anneau n'aurait jamais été détruit.",
+        "card": "/assets/img/site/carte-gollum.webp", "card_pitch": "De Sméagol, au bord du fleuve, au feu de la Montagne du Destin.",
+        "youtube": None, "minutes": 9,
+        "src": "gollum.md", "img_dir": "/assets/img/gollum/", "hero": "hero", "hero_alt": "Gollum, les yeux exorbités, serre l'Anneau d'or entre ses doigts",
+        "books": [("Le Hobbit", "le+hobbit+tolkien", "Le jeu des énigmes avec Bilbon, au chapitre 5."),
+                  ("Le Seigneur des Anneaux", "le+seigneur+des+anneaux+tolkien+livre", "« L'Ombre du passé », puis le voyage avec Frodon et Sam."),
+                  ("Contes et légendes inachevés", "contes+et+legendes+inacheves+tolkien", "« La traque de l'Anneau » : Gollum au Mordor.")],
+        "essentiel": [
+            "Gollum s'appelait Sméagol. Il appartenait aux Forts, un peuple apparenté aux Hobbits, qui vivait au bord de l'Anduin.",
+            "Vers 2463 du Troisième Âge, il tue son ami Déagol, qui vient de trouver l'Anneau Unique dans le fleuve, puis se réfugie sous les Monts Brumeux, où il vit près de cinq cents ans.",
+            "En 2941, Bilbon trouve l'Anneau et gagne le jeu des énigmes. Gollum part à sa recherche, est capturé au Mordor, où il révèle à Sauron le nom de « Sacquet », puis par Aragorn.",
+            "Il guide Frodon et Sam jusqu'au Mordor, puis, le 25 mars 3019, arrache l'Anneau au doigt de Frodon et tombe avec lui dans la Crevasse du Destin.",
+        ],
+        "personnages": [
+            ("Sméagol / Gollum", "Porteur de l'Anneau pendant près de cinq siècles."),
+            ("Déagol", "Son ami, qui trouve l'Anneau dans l'Anduin."),
+            ("Bilbon Sacquet", "Le hobbit qui trouve l'Anneau sous la montagne et épargne Gollum."),
+            ("Gandalf", "Le magicien qui reconstitue l'histoire de l'Anneau en interrogeant Gollum."),
+            ("Aragorn", "Le rôdeur qui traque et capture Gollum près des Marais Morts."),
+            ("Frodon et Sam", "Les hobbits que Gollum guide jusqu'au Mordor."),
+            ("Sauron", "Le Seigneur des Ténèbres, qui le fait torturer pour apprendre où est l'Anneau."),
+            ("Arachne", "L'araignée géante vers laquelle Gollum conduit les hobbits."),
+        ],
+        "faq": [
+            ("Gollum est-il un Hobbit ?", "Presque. Il appartenait aux Forts, l'une des trois branches dont descendent les Hobbits. Gandalf le dit lui-même à Frodon : son peuple était apparenté aux Hobbits."),
+            ("Pourquoi s'appelle-t-il Gollum ?", "À cause du bruit de gorge qu'il faisait sans cesse, « gollum ». Son vrai nom est Sméagol."),
+            ("Combien de temps Gollum a-t-il eu l'Anneau ?", "Près de cinq cents ans, de son meurtre de Déagol, vers 2463 du Troisième Âge, à sa rencontre avec Bilbon en 2941. L'Anneau prolonge sa vie bien au-delà de celle de son peuple."),
+            ("Que raconte le film The Hunt for Gollum ?", "Le film, annoncé en France pour le 15 décembre 2027, raconte la traque de Gollum avant le départ de Frodon. Dans les livres, c'est Aragorn qui le capture près des Marais Morts en 3017, pour que Gandalf puisse l'interroger."),
+            ("Gollum est-il un méchant ?", "Il est surtout la plus grande victime de l'Anneau. Il trahit Frodon, mais c'est grâce à lui que l'Anneau est détruit : Gandalf avait prédit qu'il avait encore un rôle à jouer."),
+            ("Où lire l'histoire de Gollum ?", "Dans <i>Le Hobbit</i> (chapitre 5), dans <i>Le Seigneur des Anneaux</i>, notamment « L'Ombre du passé » et les livres IV et VI, et dans <i>Contes et légendes inachevés</i> (« La traque de l'Anneau »)."),
+        ],
+        "sources": "Le Hobbit, chapitre 5 ; Le Seigneur des Anneaux (« L'Ombre du passé », livres IV et VI, appendice B) ; Contes et légendes inachevés, « La traque de l'Anneau ».",
+    },
     {"slug": None, "title": "S'endormir en Terre du Milieu", "kicker": "42 minutes, voix douce", "card": "/assets/img/site/carte-sommeil.webp",
      "card_pitch": "Trois légendes racontées lentement, sur une carte qui dérive dans la nuit.", "youtube": "mdtmrv7_mqY"},
 ]
@@ -260,24 +297,40 @@ def head(title, desc, path, image, extra=""):
   <a class="brand" href="/"><img src="/assets/img/site/logo-512.png" alt="" width="36" height="36"><span>Les Chroniques d'Arda</span></a>
   <nav aria-label="Navigation principale">
     <a href="/#recits">Les récits</a>
+    <a href="/glossaire/">Glossaire</a>
+    <a href="/chronologie-des-ages/">Chronologie</a>
     <a href="/guides/par-ou-commencer-tolkien/">Par où commencer</a>
-    <a href="{YT}" rel="noopener">YouTube</a>
   </nav>
 </header>
 """
 
 
-FOOT = f"""<footer class="foot">
+def foot():
+    rec = "".join(f'<li><a href="/histoires/{x["slug"]}/">{html.escape(x["title"])}</a></li>' for x in STORIES if x.get("slug"))
+    from lore_data import FICHES
+    fic = "".join(f'<li><a href="/glossaire/{f["slug"]}/">{html.escape(f["name"])}</a></li>' for f in FICHES)
+    return f"""<footer class="foot">
   <div class="foot-in">
-    <p class="foot-brand">Les Chroniques d'Arda</p>
-    <p>Les légendes de Tolkien racontées carte à l'appui, en vidéo sur <a href="{YT}" rel="noopener">YouTube</a>,
-    <a href="https://www.tiktok.com/@chroniquesdarda" rel="noopener">TikTok</a> et
-    <a href="https://www.instagram.com/leschroniquesdarda/" rel="noopener">Instagram</a>.</p>
-    <p>Contact : <a href="mailto:contact@chroniquesdarda.fr">contact@chroniquesdarda.fr</a></p>
-    <p class="small">Site de passionné, non affilié au Tolkien Estate ni à Middle-earth Enterprises. Illustrations générées par IA,
-    cartes et textes originaux. Les liens vers Amazon sont des liens affiliés : la chaîne touche une petite commission sur les achats éligibles, sans surcoût pour vous.
-    <a href="/a-propos/">À propos</a> · <a href="/guides/par-ou-commencer-tolkien/">Par où commencer Tolkien</a> · <a href="/mentions-legales/">Mentions légales</a></p>
+    <div class="foot-id">
+      <p class="foot-brand"><img src="/assets/img/site/logo-512.png" alt="" width="40" height="40" loading="lazy"> Les Chroniques d'Arda</p>
+      <p>Les légendes de Tolkien racontées en entier, carte à l'appui. Une vidéo et un récit écrit par légende, d'après les livres.</p>
+      <p><a class="btn" href="{YT}?sub_confirmation=1" rel="noopener">S'abonner sur YouTube</a></p>
+    </div>
+    <nav class="foot-col" aria-label="Les récits"><p class="foot-h">Les récits</p><ul>{rec}</ul></nav>
+    <nav class="foot-col" aria-label="Comprendre Tolkien"><p class="foot-h">Comprendre Tolkien</p><ul>
+      <li><a href="/guides/par-ou-commencer-tolkien/">Par où commencer Tolkien</a></li>
+      <li><a href="/chronologie-des-ages/">Chronologie des Âges</a></li>
+      <li><a href="/glossaire/">Glossaire</a></li>{fic}</ul></nav>
+    <nav class="foot-col" aria-label="La chaîne"><p class="foot-h">Nous suivre</p><ul>
+      <li><a href="{YT}" rel="noopener">YouTube</a></li>
+      <li><a href="https://www.tiktok.com/@chroniquesdarda" rel="noopener">TikTok</a></li>
+      <li><a href="https://www.instagram.com/leschroniquesdarda/" rel="noopener">Instagram</a></li>
+      <li><a href="mailto:contact@chroniquesdarda.fr">contact@chroniquesdarda.fr</a></li>
+      <li><a href="/a-propos/">À propos</a></li>
+      <li><a href="/mentions-legales/">Mentions légales</a></li></ul></nav>
   </div>
+  <p class="foot-legal small">Site de passionné, non affilié au Tolkien Estate ni à Middle-earth Enterprises. Illustrations générées par IA, cartes et textes originaux.
+  Les liens vers Amazon sont des liens affiliés : la chaîne touche une petite commission sur les achats éligibles, sans surcoût pour vous.</p>
 </footer>
 <script src="/assets/js/site.js" defer></script>
 </body>
@@ -411,10 +464,16 @@ def article(story):
          "image": SITE + hero + "-1600.webp", "inLanguage": "fr", "datePublished": DATE_BUILD, "dateModified": DATE_BUILD,
          "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": SITE + path,
          "about": [{"@type": "Book", "name": n, "author": {"@type": "Person", "name": "J.R.R. Tolkien"}} for n, _, _ in story["books"]]},
-        {"@context": "https://schema.org", "@type": "VideoObject", "name": story["title"] + " : l'histoire complète", "description": story["description"],
-         "thumbnailUrl": SITE + story["img_dir"] + "video-poster.webp", "uploadDate": story["upload"], "duration": story["duration"],
-         "embedUrl": f"https://www.youtube-nocookie.com/embed/{yt}", "contentUrl": f"https://www.youtube.com/watch?v={yt}"},
     ]
+    if yt:
+        lds.append({"@context": "https://schema.org", "@type": "VideoObject", "name": story["title"] + " : l'histoire complète", "description": story["description"],
+         "thumbnailUrl": SITE + story["img_dir"] + "video-poster.webp", "uploadDate": story["upload"], "duration": story["duration"],
+         "embedUrl": f"https://www.youtube-nocookie.com/embed/{yt}", "contentUrl": f"https://www.youtube.com/watch?v={yt}"})
+    srcmd = open(os.path.join(ROOT, "_src", story["src"]), encoding="utf-8").read()
+    imgs = [{"@type": "ImageObject", "url": SITE + hero + "-1600.webp", "caption": story["hero_alt"]}]
+    imgs += [{"@type": "ImageObject", "url": SITE + story["img_dir"] + n + "-1600.webp", "caption": c}
+             for n, a, c in re.findall(r"\[\[img:([^|]+)\|([^|]+)\|([^\]]+)\]\]", srcmd)]
+    lds[0]["image"] = imgs
     extra = "".join(ld(x) for x in lds) + crumbs([("Accueil", "/"), ("Les récits", "/#recits"), (story["title"], path)])
     if story.get("faq"):
         extra += faq_ld(story["faq"])
@@ -434,6 +493,17 @@ def article(story):
             f"<dt>{html.escape(n)}</dt><dd>{html.escape(d)}</dd>" for n, d in story["personnages"]) + "</dl></section>"
     faq = faq_html(story["faq"]) if story.get("faq") else ""
     src = f'<p class="sources small">Sources : {html.escape(story["sources"])}</p>' if story.get("sources") else ""
+    if yt:
+        watch = f"""<div class="watch">
+    <button class="yt" type="button" data-yt="{yt}" aria-label="Lire la vidéo {html.escape(story['title'])} ({story['minutes']} minutes)">
+      <img src="{story['img_dir']}video-poster.webp" width="1280" height="720" alt="" loading="lazy">
+      <span class="play" aria-hidden="true"></span>
+      <span class="yt-note">Le récit en vidéo, {story['minutes']} min. La lecture charge le lecteur YouTube.</span>
+    </button>
+    <p class="yt-alt small"><a href="https://www.youtube.com/watch?v={yt}" rel="noopener">Regarder sur YouTube</a> et s'abonner à la chaîne pour les prochaines légendes.</p>
+  </div>"""
+    else:
+        watch = f'<p class="soon">La version vidéo de ce récit arrive bientôt sur <a href="{YT}" rel="noopener">la chaîne YouTube</a>. Inscrivez-vous plus bas pour être prévenu.</p>'
     page = head(story["seo_title"] + " | Les Chroniques d'Arda", story["description"], path, hero + "-1600.webp", extra)
     page += f"""<main id="contenu">
 <article class="story">
@@ -448,13 +518,7 @@ def article(story):
 
   {ess}
 
-  <div class="watch">
-    <button class="yt" type="button" data-yt="{yt}" aria-label="Lire la vidéo {html.escape(story['title'])} ({story['minutes']} minutes)">
-      <img src="{story['img_dir']}video-poster.webp" width="1280" height="720" alt="" loading="lazy">
-      <span class="play" aria-hidden="true"></span>
-      <span class="yt-note">Le récit en vidéo, {story['minutes']} min. La lecture charge le lecteur YouTube.</span>
-    </button>
-  </div>
+  {watch}
 
   <nav class="toc" aria-label="Sommaire"><p>Sommaire</p><ol>{toc_html}</ol></nav>
 
@@ -479,7 +543,7 @@ def article(story):
 </section>
 </main>
 """
-    page += FOOT
+    page += foot()
     write(path, page)
 
 
@@ -518,13 +582,13 @@ def home():
 {newsletter('accueil')}
 </main>
 """
-    page += FOOT
+    page += foot()
     write("/", page)
 
 
 def simple(path, title, inner, desc):
     page = head(title + " | Les Chroniques d'Arda", desc, path, "/assets/img/site/beleriand-1200.webp", '<meta name="robots" content="noindex">' if path == "/merci/" else "")
-    page += f'<main id="contenu" class="plain"><h1>{html.escape(title)}</h1>{inner}</main>' + FOOT
+    page += f'<main id="contenu" class="plain"><h1>{html.escape(title)}</h1>{inner}</main>' + foot()
     write(path, page)
 
 
@@ -551,7 +615,7 @@ GUIDE_FAQ = [
     ("Quelle traduction du Seigneur des Anneaux choisir ?", "Les deux sont disponibles. La traduction de Daniel Lauzon (2014-2016) est plus proche du texte anglais et de la terminologie de Tolkien ; celle de Francis Ledoux est la version historique, que beaucoup de lecteurs ont découverte. Pour une première lecture, l'une comme l'autre fonctionne."),
     ("Le Hobbit est-il un livre pour enfants ?", "Tolkien l'a d'abord écrit pour ses enfants, et son ton est plus léger que celui du <i>Seigneur des Anneaux</i>. Mais il se lit à tout âge, et c'est la meilleure introduction pour un adulte comme pour un enfant à qui on le lit à voix haute."),
     ("Quel livre lire pour comprendre la série Les Anneaux de Pouvoir ?", "La série s'inspire du Second Âge. Les appendices du <i>Seigneur des Anneaux</i> en donnent le cadre ; <i>Le Silmarillion</i> (« Akallabêth » et « Les Anneaux de Pouvoir et le Troisième Âge ») et <i>Contes et légendes inachevés</i> racontent Númenor, Galadriel et la forge des Anneaux."),
-    ("Que lire avant le film La Chasse à Gollum ?", "Le chapitre « L'Ombre du passé » du <i>Seigneur des Anneaux</i>, où Gandalf raconte la capture de Gollum, et, dans <i>Contes et légendes inachevés</i>, le récit de la traque de l'Anneau, qui raconte notamment ce que Gollum a révélé sous la torture au Mordor."),
+    ("Que lire avant le film The Hunt for Gollum ?", "Notre <a href=\"/histoires/gollum/\">récit de toute l'histoire de Gollum</a>, puis le chapitre « L'Ombre du passé » du <i>Seigneur des Anneaux</i>, où Gandalf raconte la capture de Gollum, et, dans <i>Contes et légendes inachevés</i>, le récit de la traque de l'Anneau, qui raconte notamment ce que Gollum a révélé sous la torture au Mordor."),
 ]
 
 
@@ -587,13 +651,13 @@ def guide():
   <h2 id="chronologique">Ordre de publication ou ordre chronologique&nbsp;?</h2>
   <p>On peut lire Tolkien dans l'ordre des événements, en commençant par la création du monde dans <i>Le Silmarillion</i>. C'est tentant, mais c'est le livre le plus dense : beaucoup de lecteurs s'y découragent. L'ordre de publication fait l'inverse. Il part d'une aventure simple et ouvre peu à peu sur un passé immense, exactement comme les personnages découvrent les légendes au fil du <i>Seigneur des Anneaux</i>.</p>
   <h2 id="decouvrir">Découvrir les légendes avant de lire</h2>
-  <p>Si une histoire du Premier Âge vous intimide, nos chroniques la racontent en entier en un quart d'heure, carte à l'appui : <a href="/histoires/les-enfants-de-hurin/">Les Enfants de Húrin</a>, et en vidéo <a href="https://www.youtube.com/watch?v=Z1C6b5-nqlo" rel="noopener">Beren et Lúthien</a>, <a href="https://www.youtube.com/watch?v=PbWE4yIYC0g" rel="noopener">Sauron</a> et <a href="https://www.youtube.com/watch?v=INv3MWFLKsg" rel="noopener">Galadriel</a>. De quoi reconnaître les noms et les lieux quand vous ouvrirez le livre.</p>
+  <p>Si une histoire du Premier Âge vous intimide, nos chroniques la racontent en entier en un quart d'heure, carte à l'appui : <a href="/histoires/les-enfants-de-hurin/">Les Enfants de Húrin</a>, <a href="/histoires/beren-et-luthien/">Beren et Lúthien</a>, <a href="/histoires/sauron/">Sauron</a>, <a href="/histoires/galadriel/">Galadriel</a> et <a href="/histoires/gollum/">Gollum</a>. Pour vous repérer, gardez sous la main <a href="/chronologie-des-ages/">la chronologie des Âges</a> et <a href="/glossaire/">le glossaire</a>.</p>
 </div>
 {faq_html(GUIDE_FAQ)}
 {newsletter('guide')}
 </main>
 """
-    page += FOOT
+    page += foot()
     write(path, page)
 
 
@@ -613,7 +677,7 @@ def about():
 """
     page = head("À propos des Chroniques d'Arda", "Qui sont Les Chroniques d'Arda, d'où viennent nos récits de Tolkien, et ce qui est fait avec l'IA.", "/a-propos/",
                 "/assets/img/site/beleriand-1200.webp", ld({"@context": "https://schema.org", "@type": "AboutPage", "url": SITE + "/a-propos/", "about": {"@id": SITE + "/#org"}}))
-    page += f'<main id="contenu" class="plain"><h1>À propos</h1>{body}</main>' + FOOT
+    page += f'<main id="contenu" class="plain"><h1>À propos</h1>{body}</main>' + foot()
     write("/a-propos/", page)
 
 
@@ -625,7 +689,10 @@ def llms():
     for st in STORIES:
         if st.get("slug"):
             lines.append(f"- [{st['title']}]({SITE}/histoires/{st['slug']}/): {st['description']}")
+    lines += ["", "## Fiches du glossaire"] + [f"- [{f['name']}]({SITE}/glossaire/{f['slug']}/): {f['description']}" for f in FICHES]
     lines += ["", "## Guides", f"- [Par où commencer Tolkien ? L'ordre de lecture conseillé]({SITE}/guides/par-ou-commencer-tolkien/): quel livre de Tolkien lire en premier, l'ordre conseillé et les traductions françaises.",
+              f"- [Chronologie des Âges]({SITE}/chronologie-des-ages/): les dates clés des Années des Arbres au Troisième Âge.",
+              f"- [Glossaire de Tolkien]({SITE}/glossaire/): définitions courtes des noms de l'univers de Tolkien (Valar, Noldor, Silmarils, Nazgûl…).",
               "", "## Vidéos", f"- [Chaîne YouTube Les Chroniques d'Arda]({YT}): les mêmes légendes racontées en vidéo, carte à l'appui.",
               "", "## À propos", f"- [À propos]({SITE}/a-propos/): méthode, sources et usage de l'IA (voix et illustrations générées par IA, textes vérifiés contre les livres).",
               f"- Contact : contact@chroniquesdarda.fr", ""]
@@ -639,15 +706,171 @@ def write(path, content):
 
 
 def sitemap():
-    urls = ["/", "/guides/par-ou-commencer-tolkien/"] + [f"/histoires/{s['slug']}/" for s in STORIES if s.get("slug")] + ["/a-propos/", "/mentions-legales/"]
-    xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    xml += "".join(f"  <url><loc>{SITE}{u}</loc><lastmod>{DATE_BUILD}</lastmod></url>\n" for u in urls) + "</urlset>\n"
+    urls = (["/", "/guides/par-ou-commencer-tolkien/", "/chronologie-des-ages/", "/glossaire/"] + [f"/histoires/{s['slug']}/" for s in STORIES if s.get("slug")]
+            + [f"/glossaire/{f['slug']}/" for f in FICHES] + ["/a-propos/", "/mentions-legales/"])
+    xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
+    for u in urls:
+        p = os.path.join(ROOT, u.strip("/"), "index.html") if u != "/" else os.path.join(ROOT, "index.html")
+        imgs = []
+        for m in re.findall(r'<img[^>]+src="(/assets/img/(?:hurin|beren|sauron|galadriel|gollum|lore|site/beleriand)[^"]+?(?:-1600|-2400)?\.webp)"', open(p, encoding="utf-8").read()):
+            if m not in imgs and "-800" not in m:
+                imgs.append(m)
+        im = "".join(f"<image:image><image:loc>{SITE}{x}</image:loc></image:image>" for x in imgs)
+        xml += f"  <url><loc>{SITE}{u}</loc><lastmod>{DATE_BUILD}</lastmod>{im}</url>\n"
+    xml += "</urlset>\n"
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(xml)
     bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User",
             "Google-Extended", "Applebot-Extended", "Bingbot", "Googlebot", "MistralAI-User"]
     rob = "# Robots des moteurs de recherche et des assistants IA : bienvenue.\n" + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots)
     rob += "User-agent: *\nAllow: /\nDisallow: /merci/\n\nSitemap: " + SITE + "/sitemap.xml\n"
     open(os.path.join(ROOT, "robots.txt"), "w").write(rob)
+
+
+# ---------------------------------------------------------------- glossaire, fiches, chronologie
+from lore_data import FICHES, GLOSSAIRE, CHRONO, CHRONO_FAQ
+LORE_DIR = "/assets/img/lore/"
+
+
+def lore_fig(name, alt, cap):
+    return (f'<figure class="wide"><img src="{LORE_DIR}{name}-1600.webp" srcset="{LORE_DIR}{name}-800.webp 800w, {LORE_DIR}{name}-1600.webp 1600w" '
+            f'sizes="(max-width: 900px) 100vw, 1100px" width="1600" height="900" alt="{html.escape(alt)}" loading="lazy" decoding="async">'
+            f'<figcaption>{html.escape(cap)}</figcaption></figure>')
+
+
+def link_of(slug):
+    for f in FICHES:
+        if f["slug"] == slug:
+            return f"/glossaire/{slug}/", f["name"], LORE_DIR + f["hero"] + "-800.webp"
+    for st in STORIES:
+        if st.get("slug") == slug:
+            return f"/histoires/{slug}/", st["title"], st["card"]
+
+
+def fiche(f):
+    path = f"/glossaire/{f['slug']}/"
+    hero = LORE_DIR + f["hero"]
+    body, toc, imgs = [], [], [{"@type": "ImageObject", "url": SITE + hero + "-1600.webp", "caption": f["hero_alt"]}]
+    for i, (h, blocks) in enumerate(f["sections"]):
+        sid = f"s{i + 1}"
+        toc.append(f'<li><a href="#{sid}">{html.escape(h)}</a></li>')
+        body.append(f'<h2 id="{sid}">{html.escape(h)}</h2>')
+        for b in blocks:
+            if isinstance(b, tuple):
+                body.append(lore_fig(*b[1:]))
+                imgs.append({"@type": "ImageObject", "url": SITE + LORE_DIR + b[1] + "-1600.webp", "caption": b[3]})
+            else:
+                body.append(f"<p>{b}</p>")
+    toc.append('<li><a href="#faq">Questions fréquentes</a></li>')
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": f["seo_title"], "description": f["description"], "image": imgs,
+           "inLanguage": "fr", "datePublished": DATE_BUILD, "dateModified": DATE_BUILD, "author": {"@id": SITE + "/#org"},
+           "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": SITE + path,
+           "about": {"@type": "Thing", "name": f["name"], "description": strip_tags(f["essentiel"][0])}}
+    extra = ld(art) + faq_ld(f["faq"]) + crumbs([("Accueil", "/"), ("Glossaire", "/glossaire/"), (f["name"], path)])
+    ess = '<aside class="essentiel" aria-labelledby="ess-t"><h2 id="ess-t">L\'essentiel</h2><ul>' + "".join(f"<li>{x}</li>" for x in f["essentiel"]) + "</ul></aside>"
+    books = "".join(f'<li><a href="{amazon(q)}" rel="sponsored noopener">{html.escape(n)}</a><span>{html.escape(w)}</span></li>' for n, q, w in f["books"])
+    rel = []
+    for r in f["related"]:
+        u, n, im = link_of(r)
+        rel.append(f'<a class="mini" href="{u}"><img src="{im}" width="320" height="180" alt="" loading="lazy" decoding="async"><span>{html.escape(n)}</span></a>')
+    page = head(f["seo_title"] + " | Les Chroniques d'Arda", f["description"], path, hero + "-1600.webp", extra)
+    page += f"""<main id="contenu">
+<article class="story">
+  <header class="story-head">
+    <img class="story-bg" src="{hero}-1600.webp" srcset="{hero}-800.webp 800w, {hero}-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="{html.escape(f['hero_alt'])}" fetchpriority="high">
+    <div class="story-title">
+      <p class="kicker"><a href="/glossaire/">Glossaire</a>, {html.escape(f['kicker'])}</p>
+      <h1>{html.escape(f['name'])}</h1>
+      <p class="lede">{html.escape(f['lede'])}</p>
+    </div>
+  </header>
+  {ess}
+  <nav class="toc" aria-label="Sommaire"><p>Sommaire</p><ol>{''.join(toc)}</ol></nav>
+  <div class="prose">
+{chr(10).join(body)}
+  </div>
+  {faq_html(f["faq"])}
+  <aside class="books" aria-labelledby="books-t">
+    <h2 id="books-t">Lire la légende</h2>
+    <ul>{books}</ul>
+    <p class="small">Liens affiliés Amazon : la chaîne touche une petite commission, sans surcoût pour vous. Pas sûr de l'ordre ? Voir <a href="/guides/par-ou-commencer-tolkien/">par où commencer Tolkien</a>.</p>
+    <p class="sources small">Sources : {html.escape(f["sources"])}</p>
+  </aside>
+</article>
+<section class="more" aria-labelledby="more-t">
+  <h2 id="more-t">À lire ensuite</h2>
+  <div class="minis">{''.join(rel)}</div>
+</section>
+{newsletter(f['slug'])}
+</main>
+"""
+    page += foot()
+    write(path, page)
+
+
+def glossaire():
+    path = "/glossaire/"
+    title = "Glossaire de Tolkien : les noms du Silmarillion et du Seigneur des Anneaux"
+    desc = "Le glossaire des Chroniques d'Arda : Morgoth, Fëanor, les Silmarils, les Anneaux de Pouvoir, Númenor, les Valar, les Noldor… les noms de l'univers de Tolkien expliqués simplement, avec des fiches illustrées."
+    feats = "".join(f'<a class="mini big" href="/glossaire/{f["slug"]}/"><img src="{LORE_DIR}{f["hero"]}-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async">'
+                    f'<span>{html.escape(f["name"])}</span><small>{html.escape(f["kicker"])}</small></a>' for f in FICHES)
+    letters, rows = [], []
+    for term, d, url, im in sorted(GLOSSAIRE, key=lambda x: x[0].replace("Â", "A").replace("É", "E")):
+        anchor = re.sub(r"[^a-z0-9]+", "-", term.lower().translate(str.maketrans("âäàéèêëïîôöûüçú", "aaaeeeeiioouucu"))).strip("-")
+        more = f' <a class="more-l" href="{url}">En savoir plus sur {html.escape(term)}</a>' if url else ""
+        thumb = f'<img src="{LORE_DIR}{im}-800.webp" width="160" height="90" alt="" loading="lazy" decoding="async">' if im else ""
+        rows.append(f'<div class="term" id="{anchor}">{thumb}<dt>{html.escape(term)}</dt><dd>{d}{more}</dd></div>')
+    dts = {"@context": "https://schema.org", "@type": "DefinedTermSet", "name": "Glossaire de l'univers de Tolkien", "url": SITE + path, "inLanguage": "fr",
+           "hasDefinedTerm": [{"@type": "DefinedTerm", "name": t, "description": strip_tags(d), **({"url": SITE + u} if u else {})} for t, d, u, _ in GLOSSAIRE]}
+    extra = ld(dts) + crumbs([("Accueil", "/"), ("Glossaire", path)])
+    page = head(title + " | Les Chroniques d'Arda", desc, path, LORE_DIR + "morgoth-silmarils-1600.webp", extra)
+    page += f"""<main id="contenu" class="guide">
+<div class="plain">
+  <h1>Glossaire de Tolkien</h1>
+  <p class="lede-plain">Les noms qui reviennent sans cesse dans <i>Le Silmarillion</i> et <i>Le Seigneur des Anneaux</i>, expliqués en deux phrases. Les plus importants ont leur fiche illustrée.</p>
+  <h2>Les fiches illustrées</h2>
+  <div class="minis">{feats}</div>
+  <h2>De A à Z</h2>
+  <dl class="gloss">{''.join(rows)}</dl>
+  <p class="small">Les noms suivent les traductions françaises publiées chez Christian Bourgois. Pour situer les événements, voir <a href="/chronologie-des-ages/">la chronologie des Âges</a>.</p>
+</div>
+{newsletter('glossaire')}
+</main>
+"""
+    page += foot()
+    write(path, page)
+
+
+def chrono():
+    path = "/chronologie-des-ages/"
+    title = "Chronologie de Tolkien : les Âges de la Terre du Milieu, des Arbres à l'Anneau"
+    desc = "La chronologie de l'univers de Tolkien, Âge par Âge : les Années des Arbres, le Premier Âge et Morgoth, le Second Âge et Númenor, le Troisième Âge et la Guerre de l'Anneau. Dates clés et récits complets."
+    secs = []
+    for i, (name, sub, events) in enumerate(CHRONO):
+        lis = "".join(f'<li><span class="yr">{y}</span><span class="ev">{t}{f" <a href=\"{u}\">Lire</a>" if u else ""}</span></li>' for y, t, u in events)
+        secs.append(f'<section class="age" aria-labelledby="age{i}"><h2 id="age{i}">{html.escape(name)}</h2><p class="age-sub">{html.escape(sub)}</p><ol class="timeline">{lis}</ol></section>')
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "inLanguage": "fr",
+           "datePublished": DATE_BUILD, "dateModified": DATE_BUILD, "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"},
+           "mainEntityOfPage": SITE + path, "image": SITE + "/assets/img/site/beleriand-1200.webp"}
+    extra = ld(art) + faq_ld(CHRONO_FAQ) + crumbs([("Accueil", "/"), ("Chronologie des Âges", path)])
+    page = head(title + " | Les Chroniques d'Arda", desc, path, "/assets/img/site/beleriand-1200.webp", extra)
+    page += f"""<main id="contenu" class="guide">
+<header class="guide-head">
+  <img class="guide-bg" src="/assets/img/site/beleriand-1200.webp" width="1200" height="522" alt="" fetchpriority="high">
+  <div class="guide-title">
+    <h1>La chronologie des Âges</h1>
+    <p class="lede">L'histoire de la Terre du Milieu tient en quatre grandes époques : les Années des Arbres, puis trois Âges qui durent en tout plus de sept mille ans. <i>Le Seigneur des Anneaux</i> n'en raconte que les deux dernières années.</p>
+  </div>
+</header>
+<div class="prose">
+  <p>Les années sont comptées depuis le début de chaque Âge. Une date comme « 3019 » renvoie donc au Troisième Âge, celle du <i>Seigneur des Anneaux</i>. Les événements les plus anciens n'ont pas de date précise dans les livres publiés. Chaque lien mène au récit complet ou à la fiche du glossaire.</p>
+  {''.join(secs)}
+</div>
+{faq_html(CHRONO_FAQ)}
+{newsletter('chronologie')}
+</main>
+"""
+    page += foot()
+    write(path, page)
 
 
 if __name__ == "__main__":
@@ -666,6 +889,10 @@ if __name__ == "__main__":
 <h2>Données personnelles</h2><p>Le site n'utilise ni cookie publicitaire ni outil de mesure d'audience. Les vidéos YouTube ne sont chargées qu'après un clic sur le bouton de lecture. L'adresse e-mail laissée dans le formulaire d'inscription sert uniquement à envoyer les nouvelles chroniques ; elle n'est ni vendue ni partagée. Pour la faire supprimer, écrivez à contact@chroniquesdarda.fr.</p>
 """, "Mentions légales du site Les Chroniques d'Arda.")
     guide()
+    for f in FICHES:
+        fiche(f)
+    glossaire()
+    chrono()
     about()
     llms()
     sitemap()
