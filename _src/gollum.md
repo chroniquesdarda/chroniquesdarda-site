@@ -32,7 +32,11 @@ Pendant près de cinq siècles, il vit sur un îlot au milieu d'un lac souterrai
 
 En 2941, l'Anneau abandonne Gollum. Il glisse de son doigt dans un tunnel, et un hobbit perdu, Bilbon Sacquet, le ramasse à tâtons dans le noir. Bilbon arrive ensuite au bord du lac, où Gollum le trouve. Les deux jouent aux énigmes : si Bilbon perd, Gollum le mange ; s'il gagne, Gollum lui montre la sortie.
 
+[[img:enigmes|Un hobbit tient une petite épée lumineuse au bord d'un lac souterrain, face à deux yeux qui brillent dans le noir|Le jeu des énigmes, sous les Monts Brumeux.]]
+
 Bilbon gagne, en demandant : « Qu'est-ce que j'ai dans ma poche ? ». Gollum court chercher son précieux pour tuer l'intrus en invisible. Il ne le trouve pas. Il comprend, et pousse un cri que Bilbon n'oubliera jamais : « Voleur ! Sacquet ! Nous le haïssons pour toujours ! ». Bilbon, invisible, pourrait le tuer. Il a pitié, et saute par-dessus lui pour s'enfuir. Cette pitié va changer le destin du monde.
+
+[[img:voleur|Gollum hurle de rage dans un tunnel sombre, un petit hobbit s'enfuit vers la lumière|« Voleur ! » : Gollum découvre que son précieux a disparu.]]
 
 ## ch5 | La traque de Gollum, du Mordor à Aragorn
 
@@ -41,6 +45,12 @@ Quelques années plus tard, Gollum quitte enfin les montagnes pour retrouver le 
 [[img:mordor|Gollum enchaîné, traîné par des gardes devant une forteresse noire sous un ciel rouge|Capturé au Mordor, Gollum avoue tout sous la torture.]]
 
 Sauron le relâche, peut-être pour qu'il le mène à l'Anneau. Mais Gandalf aussi le cherche. Avec l'aide d'Aragorn, qui le traque pendant des mois et finit par le capturer près des Marais Morts en 3017, Gandalf l'interroge. C'est ainsi qu'il apprend l'histoire de Déagol et comprend que l'anneau de Bilbon est l'Anneau Unique. Gollum est confié aux Elfes de la Forêt Noire, qui le gardent prisonnier. En 3018, pendant une attaque d'Orques, il s'échappe.
+
+[[img:capture|Un rôdeur encapuchonné traîne une créature maigre au bout d'une corde dans un marais brumeux|Aragorn capture Gollum près des Marais Morts.]]
+
+[[img:halls-elfes|Un roi elfe sur son trône de bois dans une grande salle souterraine|Gollum, prisonnier du roi des Elfes de la Forêt Noire.]]
+
+[[img:evasion|Des orques attaquent de nuit un campement d'elfes dans la forêt, une petite silhouette s'enfuit dans un arbre|Gollum s'échappe pendant l'attaque des Orques.]]
 
 Cette chasse à travers les Terres Sauvages, racontée en partie dans Le Seigneur des Anneaux et dans Contes et légendes inachevés, est au cœur du film The Hunt for Gollum, annoncé en France pour le 15 décembre 2027.
 
@@ -51,6 +61,8 @@ Gollum retrouve la trace de l'Anneau dans les Mines de la Moria, où passe la Co
 [[img:emyn-muil|Gollum descend la tête en bas une falaise rocheuse sous la lune|Dans l'Emyn Muil, Gollum rattrape Frodon et Sam.]]
 
 Gollum jure sur le précieux de servir son maître. Pendant un temps, Sméagol semble revenir : il guide les hobbits à travers les Marais Morts, jusqu'à la Porte Noire, puis vers le passage secret de Cirith Ungol. Mais Gollum n'a pas disparu. Les deux voix se disputent en lui. Quand Faramir le capture au bassin interdit d'Henneth Annûn, il se sent trahi par son maître. Et à Cirith Ungol, il conduit les hobbits dans l'antre de l'araignée géante Arachne, en espérant récupérer l'Anneau sur leurs restes.
+
+[[img:marais|Une silhouette maigre guide des voyageurs à travers un marais brumeux où flottent des lueurs|À travers les Marais Morts, guidés par Gollum.]]
 
 ## ch7 | Le feu de la Montagne du Destin
 

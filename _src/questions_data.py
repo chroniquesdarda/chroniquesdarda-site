@@ -11,14 +11,14 @@ QUESTIONS = [
         "answer": "Parce que les Aigles ne sont pas des montures au service des peuples libres : ce sont des messagers de Manwë qui n'interviennent que rarement. Et un vol direct vers le Mordor aurait été repéré : Sauron surveillait le ciel avec ses Nazgûl ailés, et la seule chance de la quête était de passer inaperçue.",
         "sections": [
             ("Qui sont les Aigles ?", [
-                "Chez Tolkien, les grands Aigles ne sont pas de simples oiseaux géants. Ils servent Manwë, le roi des Valar, et veillent sur la Terre du Milieu depuis le Premier Âge. Leur roi Thorondor a emporté le corps de Fingolfin et griffé le visage de Morgoth : <a href=\"/glossaire/morgoth/\">voir la fiche Morgoth</a>. Ils agissent selon leur propre volonté et celle des Valar, pas sur commande.",
+                "Chez Tolkien, les grands Aigles ne sont pas de simples oiseaux géants. Ils servent Manwë, le roi des Valar, et veillent sur la Terre du Milieu depuis le Premier Âge. Leur roi Thorondor a emporté le corps de Fingolfin et griffé le visage de Morgoth : <a href=\"/glossaire/morgoth/\">voir la fiche Morgoth</a>. Ils agissent selon leur propre volonté et celle des Valar, pas sur commande.", ("img", "ainur-manwe", "Manwë sur sa montagne, un aigle à ses côtés", "Les Aigles sont les messagers de Manwë."), 
             ]),
             ("Pourquoi un vol vers le Mordor aurait échoué", [
                 "La stratégie du Conseil d'Elrond repose sur le secret : Sauron imagine que ses ennemis veulent utiliser l'Anneau, pas le détruire. Un aigle traversant le ciel du Mordor aurait attiré l'Œil aussitôt. Les Nazgûl, montés sur leurs bêtes ailées, contrôlent l'air au-dessus du Mordor pendant la Guerre de l'Anneau : <a href=\"/glossaire/nazgul/\">voir la fiche Nazgûl</a>.",
                 "Il y a aussi l'Anneau lui-même. Plus on approche de la Montagne du Destin, plus son pouvoir grandit. Celui qui le porte, ou l'aigle qui le transporte, pourrait être tenté de le garder. Seul un porteur humble, avançant à pied et caché, avait une chance.",
             ]),
             ("Et à la fin ?", [
-                "Les Aigles interviennent bien, mais une fois l'Anneau détruit : Gwaihir vient chercher Frodon et Sam sur les pentes de la Montagne du Destin. À ce moment-là, Sauron est tombé et le ciel est libre. Tolkien expliquait dans ses lettres que les Aigles sont un ressort dangereux pour un récit, et qu'il les utilisait avec parcimonie.",
+                "Les Aigles interviennent bien, mais une fois l'Anneau détruit : Gwaihir vient chercher Frodon et Sam sur les pentes de la Montagne du Destin. À ce moment-là, Sauron est tombé et le ciel est libre. Tolkien expliquait dans ses lettres que les Aigles sont un ressort dangereux pour un récit, et qu'il les utilisait avec parcimonie.", ("img", "nazgul-fin", "Des bêtes ailées en flammes tombent au-dessus d'un volcan", "Les Nazgûl ailés périssent quand l'Anneau est détruit."), 
             ]),
         ],
         "related": ["/glossaire/nazgul/", "/histoires/gollum/", "/glossaire/gandalf/"],
@@ -37,7 +37,7 @@ QUESTIONS = [
                 "Melkor est le plus doué des Ainur, les esprits qui ont chanté le monde. Il veut tout dominer et tout détruire : il abat les Lampes, empoisonne les Arbres de Valinor, vole les Silmarils. Toute l'histoire du <i>Silmarillion</i> est la guerre contre lui. Il est vaincu à la Guerre de la Colère et jeté dans le Vide. <a href=\"/glossaire/morgoth/\">Lire la fiche Morgoth</a>.",
             ]),
             ("Sauron, le serviteur devenu maître", [
-                "Sauron s'appelait Mairon, « l'Admirable », serviteur d'Aulë le forgeron. Séduit par Melkor, il devient son meilleur lieutenant. Après la chute de son maître, il reprend son œuvre à sa façon : moins de destruction pure, plus de domination organisée. C'est lui qui forge l'Anneau Unique au Second Âge. <a href=\"/histoires/sauron/\">Lire toute l'histoire de Sauron</a>.",
+                "Sauron s'appelait Mairon, « l'Admirable », serviteur d'Aulë le forgeron. Séduit par Melkor, il devient son meilleur lieutenant. Après la chute de son maître, il reprend son œuvre à sa façon : moins de destruction pure, plus de domination organisée. C'est lui qui forge l'Anneau Unique au Second Âge. <a href=\"/histoires/sauron/\">Lire toute l'histoire de Sauron</a>.", ("img", "anneau-unique", "Sauron lève l'Anneau Unique dans le feu de la Montagne du Destin", "Sauron forge l'Anneau Unique."), 
             ]),
             ("En résumé", [
                 "Morgoth veut abîmer le monde ; Sauron veut le gouverner. Morgoth est l'ennemi du <i>Silmarillion</i> ; Sauron est celui du <i>Seigneur des Anneaux</i>. Gandalf le rappelle lui-même : Sauron n'est qu'un serviteur, ou un émissaire, de l'ancien ennemi.",
@@ -75,17 +75,17 @@ QUESTIONS = [
         "q": "Les Balrogs ont-ils des ailes ?",
         "title": "Les Balrogs ont-ils des ailes ? La réponse des livres",
         "desc": "Le débat le plus célèbre des lecteurs de Tolkien. Ce que dit exactement le texte sur le Balrog de la Moria, et pourquoi la question n'est pas tranchée.",
-        "img": "/assets/img/lore/feanor-serment-1600.webp", "img_alt": "Des guerriers elfes à la lueur des torches",
+        "img": "/assets/img/lore/balrog-pont-1600.webp", "img_alt": "Un magicien lumineux face à un démon de feu sur un pont étroit",
         "answer": "Personne ne peut le dire avec certitude. Dans <i>Le Seigneur des Anneaux</i>, Tolkien décrit l'ombre du Balrog de la Moria qui s'étend « comme deux vastes ailes ». On ne sait pas si c'est une image ou une description réelle. Un détail joue contre les ailes : le Balrog tombe dans l'abîme du pont de Khazad-dûm sans voler.",
         "sections": [
             ("Qu'est-ce qu'un Balrog ?", [
-                "Les Balrogs sont des Maiar, des esprits de feu, passés au service de Morgoth dès l'origine. Armés de fouets de flammes, ils sont parmi ses guerriers les plus terribles. Fëanor meurt sous leurs coups, et Gothmog, leur seigneur, tue Fingon. <a href=\"/glossaire/feanor/\">Lire la fiche Fëanor</a>.",
+                "Les Balrogs sont des Maiar, des esprits de feu, passés au service de Morgoth dès l'origine. Armés de fouets de flammes, ils sont parmi ses guerriers les plus terribles. Fëanor meurt sous leurs coups, et Gothmog, leur seigneur, tue Fingon. <a href=\"/glossaire/balrogs/\">Lire la fiche des Balrogs</a>.", ("img", "balrog-maiar", "Un esprit de lumière dorée se transforme en démon de flammes", "Des Maiar de feu devenus Balrogs."), 
             ]),
             ("Les arguments du débat", [
                 "Pour les ailes : le texte parle deux fois d'ailes, au moment où le Balrog avance sur le pont. Contre : la phrase compare l'ombre à des ailes, et les Balrogs tombent souvent, au <i>Silmarillion</i>, sans jamais s'envoler pour se sauver. Tolkien a laissé l'image volontairement ouverte.",
             ]),
             ("Le Balrog de la Moria", [
-                "Réveillé par les Nains qui creusaient trop profond à la recherche du mithril, il chasse le peuple de Durin de la Moria. Gandalf l'affronte sur le pont de Khazad-dûm, tombe avec lui et le tue au sommet d'une montagne, au prix de sa vie. <a href=\"/glossaire/gandalf/\">Lire la fiche Gandalf</a>.",
+                "Réveillé par les Nains qui creusaient trop profond à la recherche du mithril, il chasse le peuple de Durin de la Moria. Gandalf l'affronte sur le pont de Khazad-dûm, tombe avec lui et le tue au sommet d'une montagne, au prix de sa vie. <a href=\"/glossaire/gandalf/\">Lire la fiche Gandalf</a>.", ("img", "balrog-sommet", "Un magicien et un démon de feu s'affrontent au sommet d'une montagne sous l'orage", "Le combat au sommet du Zirakzigil."), 
             ]),
         ],
         "related": ["/glossaire/gandalf/", "/glossaire/morgoth/", "/glossaire/feanor/"],
@@ -108,7 +108,7 @@ QUESTIONS = [
                 "Après la mort d'Aragorn, au Quatrième Âge, Arwen se retire en Lothlórien, désormais déserte, et y meurt sur la colline de Cerin Amroth, là où ils s'étaient promis l'un à l'autre.",
             ]),
             ("L'écho de Lúthien", [
-                "Arwen est appelée l'Étoile du Soir de son peuple et on dit d'elle que la beauté de Lúthien est revenue au monde. Comme Lúthien pour Beren, elle renonce à l'immortalité. <a href=\"/histoires/beren-et-luthien/\">Lire la légende de Beren et Lúthien</a>.",
+                "Arwen est appelée l'Étoile du Soir de son peuple et on dit d'elle que la beauté de Lúthien est revenue au monde. Comme Lúthien pour Beren, elle renonce à l'immortalité. <a href=\"/histoires/beren-et-luthien/\">Lire la légende de Beren et Lúthien</a>.", ("img", "earendil-ciel", "Des voyageurs contemplent un navire lumineux dans le ciel nocturne", "L'étoile d'Eärendil, l'ancêtre d'Arwen."), 
             ]),
         ],
         "related": ["/histoires/beren-et-luthien/", "/genealogie/elrond-et-aragorn/", "/glossaire/numenor/"],
@@ -124,13 +124,13 @@ QUESTIONS = [
         "answer": "Non. Gandalf est un Maia, un esprit créé par Ilúvatar avant le monde, de rang inférieur aux Valar. Il a été envoyé en Terre du Milieu sous l'apparence d'un vieil homme, avec l'interdiction de dominer les peuples par la force. Le seul dieu de l'univers de Tolkien est Eru Ilúvatar.",
         "sections": [
             ("La hiérarchie des êtres", [
-                "Au sommet, Eru Ilúvatar, le créateur. Puis les Ainur, les esprits qu'il a créés : les plus puissants sont les Valar, que les Hommes appellent parfois des dieux, et les autres sont les Maiar. Gandalf, Saroumane, Sauron, Melian et les Balrogs sont des Maiar. <a href=\"/questions/qui-sont-les-valar/\">Qui sont les Valar ?</a>",
+                "Au sommet, Eru Ilúvatar, le créateur. Puis les Ainur, les esprits qu'il a créés : les plus puissants sont les Valar, que les Hommes appellent parfois des dieux, et les autres sont les Maiar. Gandalf, Saroumane, Sauron, Melian et les Balrogs sont des Maiar. <a href=\"/questions/qui-sont-les-valar/\">Qui sont les Valar ?</a>", ("img", "ainur-iluvatar", "Une lumière dorée éclatante entourée de figures lumineuses", "Ilúvatar et les Ainur, avant le monde."), 
             ]),
             ("Un pouvoir volontairement limité", [
                 "Les Istari, les cinq magiciens, ont été envoyés « voilés » dans des corps humains, qui ont faim, froid et vieillissent. Leur mission est de conseiller et d'encourager ceux qui résistent à Sauron, pas de le combattre à leur place. C'est pourquoi Gandalf use si peu de magie spectaculaire. <a href=\"/glossaire/gandalf/\">Lire la fiche Gandalf</a>.",
             ]),
             ("Mort et retour", [
-                "Après sa mort face au Balrog, Gandalf est renvoyé par une puissance supérieure, avec plus d'autorité : il devient Gandalf le Blanc. Ce retour vient d'au-delà des Valar eux-mêmes, ce qui montre qu'il reste un serviteur, pas un dieu.",
+                "Après sa mort face au Balrog, Gandalf est renvoyé par une puissance supérieure, avec plus d'autorité : il devient Gandalf le Blanc. Ce retour vient d'au-delà des Valar eux-mêmes, ce qui montre qu'il reste un serviteur, pas un dieu.", ("img", "balrog-sommet", "Un magicien et un démon de feu au sommet d'une montagne sous l'orage", "Gandalf meurt en abattant le Balrog."), 
             ]),
         ],
         "related": ["/glossaire/gandalf/", "/glossaire/saroumane/", "/questions/qui-sont-les-valar/"],
@@ -142,14 +142,14 @@ QUESTIONS = [
         "q": "Qui sont les Valar ?",
         "title": "Qui sont les Valar ? Les « dieux » de Tolkien",
         "desc": "Les Valar sont les quatorze puissances qui gouvernent le monde de Tolkien : Manwë, Varda, Ulmo, Aulë, Yavanna, Mandos… Qui ils sont et ce qu'ils font.",
-        "img": "/assets/img/lore/morgoth-discorde-1600.webp", "img_alt": "Des courants de lumière dorée, la Musique des Ainur",
+        "img": "/assets/img/lore/ainur-manwe-1600.webp", "img_alt": "Manwë, seigneur en manteau bleu assis sur une montagne, un aigle à ses côtés",
         "answer": "Les Valar sont les plus puissants des Ainur, les esprits créés par Ilúvatar. Ils sont descendus dans le monde pour le façonner et le gouverner. Ils sont quatorze, sept seigneurs et sept reines, et vivent à Valinor, à l'extrême ouest. Melkor était l'un d'eux avant de devenir Morgoth.",
         "sections": [
             ("Les principaux Valar", [
-                "Manwë, roi des Valar, seigneur des vents et du ciel, et Varda, son épouse, qui a allumé les étoiles. Ulmo, seigneur des eaux. Aulë, le forgeron, maître de la matière, créateur des Nains. Yavanna, qui a fait pousser les plantes et les Deux Arbres. Mandos, gardien des morts et juge. Oromë, le chasseur, qui a découvert les Elfes. Nienna, qui pleure les malheurs du monde et a enseigné la pitié à Gandalf.",
+                "Manwë, roi des Valar, seigneur des vents et du ciel, et Varda, son épouse, qui a allumé les étoiles. Ulmo, seigneur des eaux. Aulë, le forgeron, maître de la matière, créateur des Nains. Yavanna, qui a fait pousser les plantes et les Deux Arbres. Mandos, gardien des morts et juge. Oromë, le chasseur, qui a découvert les Elfes. Nienna, qui pleure les malheurs du monde et a enseigné la pitié à Gandalf.", ("img", "ainur-varda", "Une dame vêtue de lumière allume les étoiles", "Varda allume les étoiles."), ("img", "ainur-ulmo", "Un seigneur immense surgit des vagues", "Ulmo, seigneur des eaux."), ("img", "ainur-aule", "Un forgeron barbu façonne de petites silhouettes de pierre", "Aulë crée les Nains."), 
             ]),
             ("Leur rôle dans les histoires", [
-                "Ils combattent Melkor à l'aube du monde, accueillent les Elfes à Valinor, puis se retirent. Ils ne reviennent en guerre qu'une fois, pour la Guerre de la Colère contre Morgoth. Au Troisième Âge, ils agissent de loin, en envoyant les Istari. <a href=\"/glossaire/morgoth/\">Lire la fiche Morgoth</a>.",
+                "Ils combattent Melkor à l'aube du monde, accueillent les Elfes à Valinor, puis se retirent. Ils ne reviennent en guerre qu'une fois, pour la Guerre de la Colère contre Morgoth. Au Troisième Âge, ils agissent de loin, en envoyant les Istari. <a href=\"/glossaire/musique-des-ainur/\">Lire la Musique des Ainur</a>.",
             ]),
             ("Des dieux ?", [
                 "Les Hommes les appellent parfois ainsi, mais Tolkien les présente comme des puissances créées, au service du seul vrai dieu, Eru Ilúvatar. Ils sont l'équivalent, dans sa mythologie, des anges plutôt que des dieux grecs. <a href=\"/questions/gandalf-est-il-un-dieu/\">Gandalf est-il un dieu ?</a>",
@@ -164,7 +164,7 @@ QUESTIONS = [
         "q": "Pourquoi les Elfes partent-ils vers l'Ouest ?",
         "title": "Pourquoi les Elfes quittent-ils la Terre du Milieu ?",
         "desc": "À la fin du Seigneur des Anneaux, les Elfes partent des Havres Gris vers Valinor. Le déclin de leur temps, l'appel de la mer et la fin des Trois Anneaux.",
-        "img": "/assets/img/lore/gandalf-havres-1600.webp", "img_alt": "Un navire blanc aux Havres Gris au coucher du soleil",
+        "img": "/assets/img/lore/earendil-rivage-1600.webp", "img_alt": "Un elfe vêtu de blanc sur une plage lumineuse de Valinor, un navire derrière lui",
         "answer": "Parce que leur temps en Terre du Milieu s'achève. Avec la destruction de l'Anneau Unique, les Trois Anneaux des Elfes perdent leur pouvoir, et ce qu'ils protégeaient, comme la Lothlórien, s'efface. Le Quatrième Âge est celui des Hommes. Les Elfes rejoignent Valinor, les Terres Immortelles, où ils sont chez eux.",
         "sections": [
             ("Un peuple qui s'efface", [
@@ -174,7 +174,7 @@ QUESTIONS = [
                 "Nenya, Vilya et Narya permettaient à Galadriel, Elrond et Gandalf de préserver leurs royaumes du passage du temps. Liés à l'Unique, ils perdent leur pouvoir quand il est détruit. Galadriel le savait en refusant l'Anneau. <a href=\"/glossaire/anneaux-de-pouvoir/\">Lire la fiche des Anneaux de Pouvoir</a>.",
             ]),
             ("L'appel de la mer", [
-                "Chez Tolkien, les Elfes qui entendent le cri des mouettes ne trouvent plus de repos : c'est le désir de la mer et de l'Ouest. Legolas le ressent à Pelargir. Les navires partent des Havres Gris, où Círdan le charpentier les construit. En 3021, Galadriel, Elrond, Gandalf, Bilbon et Frodon embarquent ensemble. <a href=\"/histoires/galadriel/\">Lire l'histoire de Galadriel</a>.",
+                "Chez Tolkien, les Elfes qui entendent le cri des mouettes ne trouvent plus de repos : c'est le désir de la mer et de l'Ouest. Legolas le ressent à Pelargir. Les navires partent des Havres Gris, où Círdan le charpentier les construit. En 3021, Galadriel, Elrond, Gandalf, Bilbon et Frodon embarquent ensemble. <a href=\"/histoires/galadriel/\">Lire l'histoire de Galadriel</a>.", ("img", "gandalf-havres", "Un magicien et des hobbits sur un quai devant un navire blanc", "Le départ des Havres Gris."), 
             ]),
         ],
         "related": ["/histoires/galadriel/", "/glossaire/anneaux-de-pouvoir/", "/chronologie-des-ages/"],
@@ -186,14 +186,14 @@ QUESTIONS = [
         "q": "Qui est Glorfindel ?",
         "title": "Qui est Glorfindel ? L'Elfe revenu de la mort",
         "desc": "Glorfindel meurt à la chute de Gondolin en tuant un Balrog, puis réapparaît à Fondcombe des milliers d'années plus tard. L'explication de Tolkien.",
-        "img": "/assets/img/lore/nazgul-fornost-1600.webp", "img_alt": "Un seigneur elfe sur un cheval blanc charge un cavalier noir",
+        "img": "/assets/img/lore/balrog-glorfindel-1600.webp", "img_alt": "Un elfe aux cheveux d'or combat un démon de feu au bord d'un précipice",
         "answer": "Glorfindel est un seigneur elfe de Gondolin, mort au Premier Âge en tuant un Balrog pour couvrir la fuite des survivants. Le Glorfindel de Fondcombe, dans <i>Le Seigneur des Anneaux</i>, est le même : selon Tolkien, il a été réincarné à Valinor puis renvoyé en Terre du Milieu, plus puissant encore.",
         "sections": [
             ("Le héros de Gondolin", [
-                "Lors de la chute de Gondolin, Glorfindel, seigneur de la maison de la Fleur d'Or, protège la fuite d'Idril, de Tuor et du petit Eärendil. Dans un col de montagne, il affronte un Balrog ; ils tombent tous deux dans l'abîme. L'aigle Thorondor ramène son corps, et on lui élève un tombeau.",
+                "Lors de la chute de Gondolin, Glorfindel, seigneur de la maison de la Fleur d'Or, protège la fuite d'Idril, de Tuor et du petit Eärendil. Dans un col de montagne, il affronte un Balrog ; ils tombent tous deux dans l'abîme. L'aigle Thorondor ramène son corps, et on lui élève un tombeau. <a href=\"/glossaire/gondolin/\">Lire l'histoire de Gondolin</a>.",
             ]),
             ("Le Glorfindel de Fondcombe", [
-                "Au Troisième Âge, Glorfindel combat le Roi-Sorcier à Fornost et prédit qu'il ne tombera pas de la main d'un homme. En 3018, il porte secours à Frodon blessé et l'emmène au Gué de Bruinen, où les Nazgûl ne peuvent rien contre lui. <a href=\"/glossaire/nazgul/\">Lire la fiche Nazgûl</a>.",
+                "Au Troisième Âge, Glorfindel combat le Roi-Sorcier à Fornost et prédit qu'il ne tombera pas de la main d'un homme. En 3018, il porte secours à Frodon blessé et l'emmène au Gué de Bruinen, où les Nazgûl ne peuvent rien contre lui. <a href=\"/glossaire/nazgul/\">Lire la fiche Nazgûl</a>.", ("img", "nazgul-fornost", "Un seigneur elfe sur un cheval blanc charge un cavalier noir", "Glorfindel à la bataille de Fornost."), 
             ]),
             ("Une erreur devenue réincarnation", [
                 "Tolkien avait d'abord réutilisé le nom sans y penser. Dans ses derniers écrits, il a décidé que c'était le même Elfe : après sa mort, son esprit a séjourné à Mandos, puis il a été renvoyé en Terre du Milieu, au Second Âge selon l'hypothèse que Tolkien privilégiait. C'est le seul Elfe dont Tolkien raconte clairement le retour.",
@@ -218,7 +218,7 @@ QUESTIONS = [
                 "Non, selon Tolkien. Frodon a porté l'Anneau aussi loin qu'il était possible, ce qu'aucun autre n'aurait fait. Au dernier moment, la tâche dépassait toute force. Tolkien parle d'une forme de grâce : le salut vient de ce que Frodon et Bilbon ont épargné Gollum quand ils auraient pu le tuer.",
             ]),
             ("La leçon de Gandalf", [
-                "Dès le début, Gandalf avait dit à Frodon que Gollum avait encore un rôle à jouer, en bien ou en mal, et qu'il ne fallait pas être trop pressé de juger qui mérite la mort. C'est la clé du livre : la pitié de Bilbon décide du sort du monde.",
+                "Dès le début, Gandalf avait dit à Frodon que Gollum avait encore un rôle à jouer, en bien ou en mal, et qu'il ne fallait pas être trop pressé de juger qui mérite la mort. C'est la clé du livre : la pitié de Bilbon décide du sort du monde.", ("img_g", "enigmes", "Un hobbit tient une petite épée lumineuse face à deux yeux qui brillent dans le noir", "Bilbon épargne Gollum sous la montagne."), 
             ]),
         ],
         "related": ["/histoires/gollum/", "/glossaire/anneaux-de-pouvoir/", "/histoires/sauron/"],

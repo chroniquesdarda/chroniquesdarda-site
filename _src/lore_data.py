@@ -29,6 +29,7 @@ FICHES = [
             ]),
             ("Angband et les guerres du Beleriand", [
                 "Morgoth règne depuis Angband, sous les trois pics volcaniques du Thangorodrim. Pendant six siècles, les Elfes exilés et leurs alliés humains l'assiègent. En 455 du Premier Âge, il brise le siège en une nuit : c'est la Bataille de la Flamme Soudaine, la Dagor Bragollach.",
+                ("img", "morgoth-bragollach", "Des fleuves de feu dévalent une plaine dans la nuit, des cavaliers fuient", "La Bataille de la Flamme Soudaine, en 455 du Premier Âge."),
                 ("img", "angband", "Les portes de fer d'Angband sous des montagnes de feu", "Angband, la forteresse de fer."),
                 "Désespéré, le grand roi Fingolfin chevauche seul jusqu'aux portes d'Angband et défie Morgoth en duel. Il le blesse sept fois avant de tomber. L'aigle Thorondor emporte son corps, et laisse au visage de Morgoth une balafre qui ne guérira jamais.",
                 ("img", "fingolfin", "Un roi elfe en armure d'argent affronte un géant noir armé d'une masse devant une forteresse", "Le duel de Fingolfin et de Morgoth."),
@@ -68,6 +69,7 @@ FICHES = [
         "sections": [
             ("L'esprit de feu", [
                 "Son nom signifie « esprit de feu ». Sa mère, Míriel, s'épuise en le mettant au monde et quitte la vie. Fëanor grandit fier, ardent, d'une habileté sans égale : on lui attribue l'écriture des Elfes, les premières gemmes faites de main d'Elfe et, selon la tradition, les palantíri, les pierres de vision.",
+                ("img", "feanor-forge", "Un forgeron elfe aux cheveux noirs lève un joyau lumineux dans sa forge", "Fëanor, le plus grand artisan des Elfes."),
                 "Son chef-d'œuvre, ce sont les Silmarils : trois joyaux d'une matière que lui seul connaît, qui enferment la lumière mêlée des Deux Arbres. Les Valar les bénissent, et ils brûlent toute main impure qui les touche.",
                 ("img", "feanor-silmarils", "Trois joyaux lumineux éclairant le visage d'un forgeron elfe", "Fëanor et les Silmarils."),
             ]),
@@ -84,6 +86,8 @@ FICHES = [
             ]),
             ("La mort de Fëanor", [
                 "À peine débarqué, Fëanor écrase une armée d'Orques lors de la Bataille sous les Étoiles. Emporté par sa fureur, il poursuit les fuyards jusqu'aux abords d'Angband, où les Balrogs l'encerclent. Ses fils le ramènent mortellement blessé. Il meurt en maudissant Morgoth, et son corps se consume en cendres, tant son esprit était ardent.",
+                ("img", "feanor-balrogs", "Un guerrier elfe encerclé par des démons de feu", "Fëanor face aux Balrogs."),
+                ("img", "feanor-cendres", "Des elfes en deuil autour de cendres incandescentes", "Le corps de Fëanor se consume en cendres."),
                 "Ses fils, liés par le serment, poursuivront les Silmarils jusqu'à la fin de l'Âge, quitte à attaquer d'autres Elfes. Le sort des trois joyaux est raconté dans <a href=\"/glossaire/silmarils/\">notre fiche sur les Silmarils</a>.",
             ]),
         ],
@@ -162,9 +166,11 @@ FICHES = [
                 ("img", "anneau-unique", "Un seigneur noir lève un anneau brûlant au milieu des flammes", "Sauron forge l'Anneau Unique."),
                 ("img", "trahison", "Des forgerons elfes retirent leurs anneaux, effrayés", "Les Elfes découvrent la trahison."),
                 "Sauron déclare la guerre pour reprendre les anneaux. L'Eregion est détruite, Celebrimbor torturé et tué. Mais les Trois ont été cachés à temps.",
+                ("img", "anneaux-guerre", "Un seigneur noir en armure face à un forgeron elfe captif dans une cité en flammes", "La guerre des Elfes et de Sauron, et la chute de l'Eregion."),
             ]),
             ("Les Sept, les Neuf et les Trois", [
                 "Les Sept sont donnés aux rois des Nains. Ils ne les asservissent pas, mais attisent leur soif d'or. Quatre sont détruits par des dragons, les autres repris par Sauron.",
+                ("img", "anneaux-sept-neuf", "Un seigneur encapuchonné tend des anneaux à des rois nains et humains", "Les Sept et les Neuf, offerts aux Nains et aux Hommes."),
                 "Les Neuf sont offerts à des rois et des sorciers des Hommes. Ils leur donnent une vie sans fin, puis les rendent invisibles et esclaves de l'Unique : ils deviennent les Nazgûl, les Spectres de l'Anneau.",
                 ("img", "neuf-rois", "Un seigneur encapuchonné remet neuf anneaux à des rois des Hommes", "Les Neuf, offerts aux rois des Hommes."),
                 "Les Trois restent aux Elfes : Narya, l'Anneau de Feu, donné par Círdan à Gandalf ; Nenya, l'Anneau de l'Eau, porté par Galadriel ; Vilya, l'Anneau de l'Air, porté par Elrond. Ils servent à préserver, pas à dominer.",
@@ -203,20 +209,29 @@ FICHES = [
             ("Le don des Valar", [
                 "Après la défaite de Morgoth, les Valar récompensent les Edain, les Hommes qui ont combattu à leurs côtés. Ils font surgir de la mer une île en forme d'étoile à cinq branches, à mi-chemin entre la Terre du Milieu et Valinor. Ils lui donnent le nom d'Andor, la Terre du Don ; on l'appelle Númenor, l'Ouistrenesse.",
                 "Son premier roi est Elros, fils d'Eärendil, qui a choisi d'être mortel quand son frère jumeau Elrond choisissait de rester Elfe. Les Númenóreens vivent trois fois plus longtemps que les autres Hommes, deviennent de grands marins et de grands bâtisseurs. Une seule règle : ne jamais naviguer vers l'ouest au point de perdre de vue les côtes de l'île.",
+                ("img", "numenor-ile-etoile", "Une île en forme d'étoile au milieu d'une mer étincelante, des navires au premier plan", "L'île en étoile de Númenor."),
+                ("img", "numenor-meneltarma", "Des pèlerins vêtus de blanc au sommet d'une montagne sacrée, face à la mer", "Le Meneltarma, la montagne sacrée au centre de l'île."),
+                ("img", "numenor-armenelos", "Une cité blanche aux tours dorées au bord d'un port", "Armenelos, la cité des rois."),
             ]),
             ("La peur de la mort", [
                 "Au fil des siècles, les rois se mettent à envier l'immortalité des Elfes et à contester l'interdit. Le peuple se divise entre les Hommes du Roi et les Fidèles, restés amis des Elfes. En Terre du Milieu, les Númenóreens deviennent des conquérants qui lèvent des tributs.",
+                ("img", "numenor-flotte-marins", "Des navires númenóréens en forme de cygne approchent d'une côte rocheuse", "Les grands marins de Númenor."),
+                ("img", "numenor-peur-mort", "Un vieux roi alité entouré de ses proches dans une salle sombre", "La peur de la mort gagne les rois."),
                 "En 3261, le roi Ar-Pharazôn le Doré, le plus puissant de tous, débarque en Terre du Milieu avec une armée si grande que les serviteurs de Sauron s'enfuient. Sauron vient lui-même s'humilier devant lui, et se laisse emmener captif à Númenor.",
                 ("img", "reddition", "Sauron agenouillé devant un roi entouré d'une immense armée", "Sauron se rend à Ar-Pharazôn."),
             ]),
             ("Le conseiller", [
                 "En peu d'années, le prisonnier devient le premier conseiller du roi. Sauron fait abattre l'Arbre Blanc, Nimloth, dont Isildur sauve un fruit au péril de sa vie. Il fait bâtir un temple à Melkor où l'on sacrifie des Fidèles. Et il souffle au roi vieillissant que la vie éternelle l'attend à l'Ouest, s'il ose la prendre.",
+                ("img", "numenor-arbre-blanc", "Un jeune homme cueille de nuit le fruit d'un arbre blanc lumineux", "Isildur sauve un fruit de l'Arbre Blanc."),
+                ("img", "numenor-temple", "Un immense temple à dôme noir d'où s'élève une fumée, une foule devant", "Le temple de Melkor."),
                 ("img", "conseiller", "Sauron murmure à l'oreille du roi de Númenor dans une salle sombre", "Sauron, conseiller d'Ar-Pharazôn."),
             ]),
             ("L'engloutissement", [
                 "En 3319, Ar-Pharazôn lance la plus grande flotte jamais vue vers les Terres Immortelles et débarque sur le rivage de Valinor. Les Valar renoncent à gouverner le monde et en appellent à Ilúvatar. La mer s'ouvre, la flotte est engloutie, et Númenor sombre sous une vague immense. Le monde devient rond, et le chemin vers l'Ouest se ferme aux Hommes.",
+                ("img", "numenor-grand-armement", "Une immense flotte de navires noirs sous un ciel rouge", "Le Grand Armement d'Ar-Pharazôn."),
                 ("img", "engloutissement", "Une vague géante engloutit une cité de tours blanches", "La chute de Númenor, l'Akallabêth."),
                 "Neuf navires de Fidèles échappent à la catastrophe, menés par Élendil et ses fils Isildur et Anárion. Ils fondent en Terre du Milieu les royaumes d'Arnor et de Gondor. Sauron perd dans le naufrage son apparence séduisante et rentre au Mordor. La suite est dans <a href=\"/histoires/sauron/\">la chronique de Sauron</a>.",
+                ("img", "numenor-neuf-navires", "Neuf navires ballottés par la tempête, un homme debout à la proue", "Les neuf navires d'Élendil."),
             ]),
         ],
         "faq": [
@@ -543,3 +558,194 @@ GLOSSAIRE += [
 ]
 # liens mis à jour
 GLOSSAIRE[:] = [(t, d, ("/glossaire/nazgul/" if t == "Nazgûl" else ("/glossaire/gandalf/" if t == "Istari" else u)), im) for t, d, u, im in GLOSSAIRE]
+
+FICHES += [
+    {
+        "slug": "balrogs", "name": "Les Balrogs", "kicker": "Les démons de feu de Morgoth", "h1_sub": "les démons de feu de Morgoth",
+        "seo_title": "Les Balrogs : qui sont les démons de feu de Tolkien ?",
+        "description": "Qui sont les Balrogs : des Maiar de feu passés à Morgoth, Gothmog, Ecthelion et Glorfindel, le Fléau de Durin dans la Moria, et le combat de Gandalf.",
+        "lede": "Des esprits de feu qui ont choisi l'ombre avant même la création du monde. Il en a fallu un seul pour vider la plus grande cité des Nains.",
+        "hero": "balrog-miniature", "hero_alt": "Un démon de feu aux cornes immenses brandit un fouet de flammes",
+        "essentiel": [
+            "Les Balrogs sont des Maiar, des esprits de feu, séduits par Melkor dès l'origine du monde. Ils deviennent ses guerriers les plus redoutés.",
+            "Armés de fouets de flammes et entourés d'ombre, ils tuent Fëanor et le roi Fingon au Premier Âge. Leur seigneur s'appelle Gothmog.",
+            "À la chute de Gondolin, Ecthelion tue Gothmog et Glorfindel tue un autre Balrog, chacun au prix de sa vie.",
+            "Un Balrog survivant, réveillé dans la Moria, devient le Fléau de Durin. Gandalf l'affronte sur le pont de Khazad-dûm et le tue au sommet d'une montagne.",
+        ],
+        "sections": [
+            ("Des Maiar de feu", [
+                "Au commencement, Melkor attire à lui des Maiar, des esprits de rang inférieur aux Valar. Les plus terribles sont des esprits de feu qu'il transforme en démons de terreur : les Valaraukar, que les Elfes appellent Balrogs. Ils sont peu nombreux, mais chacun vaut une armée.",
+                ("img", "balrog-maiar", "Un esprit de lumière dorée se transforme en démon de flammes et d'ombre", "Des Maiar de feu deviennent des Balrogs."),
+                "Quand Morgoth est attaqué par Ungoliant après la destruction des Arbres, ce sont ses Balrogs qui surgissent des profondeurs pour le sauver. <a href=\"/glossaire/morgoth/\">Lire la fiche Morgoth</a>.",
+            ]),
+            ("Les guerres du Premier Âge", [
+                "Fëanor, poursuivant seul les Orques jusqu'aux portes d'Angband, est encerclé par des Balrogs et mortellement blessé par Gothmog, leur seigneur. Gothmog tue aussi le Haut-Roi Fingon à la Bataille des Larmes Innombrables.",
+                ("img", "feanor-balrogs", "Un guerrier elfe encerclé par des démons de feu", "Fëanor face aux Balrogs."),
+                "À la chute de Gondolin, en 510, les Balrogs attaquent la cité avec les dragons de Morgoth. Ecthelion de la Fontaine affronte Gothmog et l'entraîne avec lui dans le bassin du roi, où ils se noient tous deux. Pendant la fuite, Glorfindel tue un autre Balrog dans un col de montagne et tombe avec lui. <a href=\"/questions/qui-est-glorfindel/\">Qui est Glorfindel ?</a>",
+                ("img", "balrog-ecthelion", "Un guerrier elfe en armure argentée affronte un démon de feu près d'une fontaine", "Ecthelion contre Gothmog, à Gondolin."),
+                ("img", "balrog-glorfindel", "Un elfe aux cheveux d'or combat un démon de feu au bord d'un précipice enneigé", "Glorfindel et le Balrog du col de Cirith Thoronath."),
+            ]),
+            ("Le Fléau de Durin", [
+                "La plupart des Balrogs périssent pendant la Guerre de la Colère. Quelques-uns se cachent au plus profond de la terre. Au Troisième Âge, les Nains de la Moria creusent trop profond à la recherche du mithril et réveillent l'un d'eux. Il tue le roi Durin, et les Nains fuient leur cité : on l'appelle le Fléau de Durin.",
+                ("img", "balrog-moria", "Des nains effrayés devant une immense silhouette de feu dans les profondeurs de la Moria", "Le Balrog se réveille dans la Moria."),
+                "En janvier 3019, la Communauté de l'Anneau traverse la Moria. Sur le pont étroit de Khazad-dûm, Gandalf se dresse face au Balrog pour couvrir la fuite des autres. Le pont se brise, le Balrog tombe et entraîne Gandalf avec lui. Ils combattent jusqu'au sommet du Zirakzigil, où Gandalf le jette à bas avant de mourir. <a href=\"/glossaire/gandalf/\">Lire la fiche Gandalf</a>.",
+                ("img", "balrog-pont", "Un magicien lumineux se dresse sur un pont étroit face à un démon de feu", "Gandalf sur le pont de Khazad-dûm."),
+                ("img", "balrog-sommet", "Un magicien et un démon de feu s'affrontent au sommet d'une montagne enneigée sous l'orage", "Le combat au sommet du Zirakzigil."),
+            ]),
+        ],
+        "faq": [
+            ("Qu'est-ce qu'un Balrog ?", "Un Maia de feu, un esprit de la création, passé au service de Morgoth. Les Balrogs sont ses guerriers les plus puissants, armés de fouets de flammes et enveloppés d'ombre."),
+            ("Combien y a-t-il de Balrogs ?", "Peu. Dans ses derniers écrits, Tolkien indique qu'ils n'étaient sans doute pas plus de sept, alors que ses premières versions en imaginaient des centaines."),
+            ("Les Balrogs ont-ils des ailes ?", "Le texte n'est pas tranché. Voir notre réponse détaillée : <a href=\"/questions/les-balrogs-ont-ils-des-ailes/\">Les Balrogs ont-ils des ailes ?</a>"),
+            ("Qui a tué un Balrog ?", "Ecthelion (Gothmog, à Gondolin), Glorfindel (pendant la fuite de Gondolin) et Gandalf (le Fléau de Durin). Tous trois sont morts dans le combat, et Glorfindel comme Gandalf sont revenus."),
+        ],
+        "books": [("Le Silmarillion", "le+silmarillion+tolkien", "Les Balrogs du Premier Âge."),
+                  ("La Chute de Gondolin", "la+chute+de+gondolin+tolkien", "Ecthelion et Glorfindel face aux Balrogs."),
+                  ("Le Seigneur des Anneaux", "le+seigneur+des+anneaux+tolkien+livre", "Le pont de Khazad-dûm.")],
+        "sources": "Le Silmarillion ; La Chute de Gondolin ; Le Seigneur des Anneaux (« Le pont de Khazad-dûm », « Le Cavalier blanc ») ; Morgoth's Ring.",
+        "related": ["gandalf", "morgoth", "gondolin"],
+    },
+    {
+        "slug": "gondolin", "name": "Gondolin", "kicker": "La cité cachée du Premier Âge", "h1_sub": "la cité cachée et sa chute",
+        "seo_title": "Gondolin : l'histoire de la cité cachée et de sa chute (Tolkien)",
+        "description": "L'histoire de Gondolin : la cité cachée de Turgon, l'arrivée de Tuor, la trahison de Maeglin, l'assaut des dragons et des Balrogs et la fuite d'Idril et d'Eärendil.",
+        "lede": "La plus belle cité des Elfes en Terre du Milieu, cachée pendant près de quatre siècles dans un cercle de montagnes. Il a suffi d'un traître pour que Morgoth la trouve.",
+        "hero": "gondolin-miniature", "hero_alt": "Un dragon de feu survole une cité blanche en flammes",
+        "essentiel": [
+            "Gondolin est la cité cachée du roi elfe Turgon, fils de Fingolfin, bâtie sur les conseils d'Ulmo dans une vallée entourée de montagnes.",
+            "Pendant près de quatre cents ans, Morgoth ignore où elle se trouve. Tuor, un Homme envoyé par Ulmo, y arrive et épouse Idril, la fille du roi. Leur fils est Eärendil.",
+            "Maeglin, neveu du roi, jaloux de Tuor, est capturé par Morgoth et lui révèle l'emplacement de la cité.",
+            "En 510 du Premier Âge, Gondolin tombe sous l'assaut des dragons et des Balrogs. Idril, Tuor et Eärendil s'échappent par un passage secret.",
+        ],
+        "sections": [
+            ("La cité cachée", [
+                "Le Vala Ulmo guide Turgon jusqu'à la vallée de Tumladen, encerclée de montagnes. Turgon y bâtit en secret une cité de pierre blanche, sur le modèle de Tirion, la ville des Elfes à Valinor. Personne ne peut y entrer, et personne n'a le droit d'en sortir.",
+                ("img", "gondolin-cite-cachee", "Une cité blanche aux tours élancées au milieu d'une vallée verte entourée de montagnes", "Gondolin, dans la vallée de Tumladen."),
+            ]),
+            ("Tuor et Idril", [
+                "Ulmo envoie à Gondolin un Homme, Tuor, cousin de Túrin, pour avertir Turgon que la cité est condamnée. Turgon refuse de partir, mais accueille Tuor, qui épouse sa fille Idril. Leur fils Eärendil naît dans la cité. <a href=\"/genealogie/elrond-et-aragorn/\">Voir l'arbre généalogique d'Eärendil</a>.",
+                ("img", "gondolin-tuor", "Deux voyageurs découvrent une cité lumineuse au bout d'un ravin", "Tuor arrive à Gondolin."),
+            ]),
+            ("La trahison de Maeglin", [
+                "Maeglin, fils d'Aredhel, la sœur du roi, aime Idril sans espoir et hait Tuor. Capturé par les Orques alors qu'il sort de la cité, il est conduit devant Morgoth et achète sa vie en révélant le chemin de Gondolin. Il rentre comme si de rien n'était.",
+                ("img", "gondolin-maeglin", "Un elfe sombre parle à voix basse devant une silhouette géante en armure noire", "Maeglin trahit Gondolin devant Morgoth."),
+            ]),
+            ("La chute", [
+                "En 510, une nuit de fête, Morgoth lance sur Gondolin des dragons de feu et des créatures de fer, menés par des Balrogs. La cité brûle. Ecthelion tue Gothmog, le seigneur des Balrogs, et meurt avec lui ; Turgon meurt dans sa tour. <a href=\"/glossaire/balrogs/\">Lire la fiche des Balrogs</a>.",
+                ("img", "gondolin-dragons-fer", "Un dragon crache le feu sur les murailles d'une cité blanche", "L'assaut des dragons de Morgoth."),
+                "Idril avait fait creuser en secret un passage sous la montagne. Avec Tuor et le petit Eärendil, elle mène les survivants hors de la cité. Dans le col de Cirith Thoronath, Glorfindel se sacrifie pour les protéger d'un Balrog. Les rescapés atteignent les bouches du Sirion.",
+                ("img", "gondolin-fuite", "Des réfugiés elfes s'échappent par un tunnel éclairé de lanternes", "La fuite par le passage secret d'Idril."),
+                ("img", "gondolin-idril-earendil", "Une femme elfe et un homme protègent un enfant dans la neige d'un col de montagne", "Idril, Tuor et le petit Eärendil."),
+            ]),
+        ],
+        "faq": [
+            ("Qui a fondé Gondolin ?", "Turgon, fils de Fingolfin, sur les conseils du Vala Ulmo, au début du Premier Âge."),
+            ("Pourquoi Gondolin est-elle tombée ?", "Parce que Maeglin, neveu du roi, a révélé à Morgoth le chemin de la cité pour sauver sa vie et dans l'espoir d'obtenir Idril."),
+            ("Quand Gondolin tombe-t-elle ?", "En 510 du Premier Âge, après près de quatre siècles de secret."),
+            ("Où lire l'histoire de Gondolin ?", "Au chapitre 23 du <i>Silmarillion</i>, dans <i>Contes et légendes inachevés</i> (« De Tuor et de sa venue à Gondolin ») et dans <i>La Chute de Gondolin</i> (2018), qui réunit toutes les versions."),
+        ],
+        "books": [("La Chute de Gondolin", "la+chute+de+gondolin+tolkien", "Toutes les versions de la légende, par Christopher Tolkien."),
+                  ("Le Silmarillion", "le+silmarillion+tolkien", "Chapitre 23, « De Tuor et de la chute de Gondolin ».")],
+        "sources": "Le Silmarillion, chapitres 15 et 23 ; Contes et légendes inachevés ; La Chute de Gondolin.",
+        "related": ["balrogs", "earendil", "morgoth"],
+    },
+    {
+        "slug": "earendil", "name": "Eärendil", "kicker": "Le Marin, l'étoile du soir", "h1_sub": "le marin devenu l'étoile du soir",
+        "seo_title": "Eärendil : le marin devenu étoile, l'histoire complète (Tolkien)",
+        "description": "L'histoire d'Eärendil : fils de Tuor et d'Idril, époux d'Elwing, il traverse la mer avec un Silmaril, obtient l'aide des Valar et devient l'étoile du soir.",
+        "lede": "Un demi-Elfe né à Gondolin, qui a fait ce que personne n'avait réussi : traverser la mer jusqu'aux Valar pour sauver la Terre du Milieu. Il navigue depuis dans le ciel.",
+        "hero": "earendil-miniature", "hero_alt": "Un navire blanc vogue dans le ciel nocturne, une étoile brillante à sa proue",
+        "essentiel": [
+            "Eärendil est le fils de Tuor, un Homme, et d'Idril, fille du roi de Gondolin. Il survit enfant à la chute de la cité.",
+            "Il épouse Elwing, qui garde le Silmaril de Beren et Lúthien. Ils ont deux fils, Elrond et Elros.",
+            "Avec le Silmaril, il traverse la mer jusqu'à Valinor et obtient que les Valar fassent la guerre à Morgoth.",
+            "Les Valar placent son navire dans le ciel : le Silmaril à son front, il devient l'étoile du soir. Il abat le dragon Ancalagon pendant la Guerre de la Colère.",
+        ],
+        "sections": [
+            ("Le marin", [
+                "Après la chute de Gondolin, Eärendil grandit aux bouches du Sirion, parmi les derniers Elfes libres. Il devient le plus grand marin de son temps. Avec l'aide de Círdan, il construit Vingilot, l'Écume-Fleur, et cherche la route de Valinor pour implorer l'aide des Valar.",
+                ("img", "earendil-navire", "Un marin construit un navire blanc à la proue en forme de cygne au bord de la mer", "Eärendil et Vingilot."),
+                "Il épouse Elwing, petite-fille de Beren et Lúthien, qui garde le Silmaril. Leurs fils sont les jumeaux Elrond et Elros. <a href=\"/genealogie/elrond-et-aragorn/\">Voir l'arbre généalogique</a>.",
+            ]),
+            ("Elwing et le Silmaril", [
+                "Pendant qu'Eärendil est en mer, les fils de Fëanor attaquent les Havres du Sirion pour reprendre le Silmaril. Plutôt que de le leur livrer, Elwing se jette à la mer avec le joyau. Ulmo la change en grand oiseau blanc, et elle rejoint son époux au large, le Silmaril sur la poitrine.",
+                ("img", "earendil-elwing", "Un grand oiseau blanc portant une lumière vole vers un navire dans la tempête", "Elwing, changée en oiseau, rejoint Eärendil."),
+            ]),
+            ("Devant les Valar", [
+                "Guidé par la lumière du Silmaril, Eärendil franchit enfin les mers enchantées et met le pied à Valinor, le premier des mortels. Il plaide pour les Elfes et pour les Hommes. Les Valar entendent sa prière : leur armée prend la mer vers la Terre du Milieu.",
+                ("img", "earendil-rivage", "Un homme vêtu de blanc marche sur une plage lumineuse, un navire derrière lui", "Eärendil débarque à Valinor."),
+                ("img", "earendil-ost", "Une flotte de navires blancs aux voiles ornées d'étoiles traverse la mer", "L'armée des Valar prend la mer."),
+            ]),
+            ("L'étoile du soir", [
+                "Les Valar ne permettent pas à Eärendil de revenir parmi les vivants. Ils consacrent son navire et le placent dans le ciel. Chaque soir, Eärendil le traverse, le Silmaril au front : c'est l'étoile du soir, que les Elfes appellent Gil-Estel, l'Étoile de l'Espérance. <a href=\"/glossaire/silmarils/\">Lire la fiche des Silmarils</a>.",
+                ("img", "earendil-ciel", "Des voyageurs contemplent un navire lumineux dans le ciel nocturne", "L'étoile de l'Espérance apparaît dans le ciel."),
+                "Pendant la Guerre de la Colère, Morgoth lâche ses dragons ailés. Eärendil, avec les Aigles, les combat toute une nuit dans le ciel et abat Ancalagon le Noir, dont la chute brise les tours du Thangorodrim. Le Beleriand, ravagé, s'enfonce ensuite sous la mer.",
+                ("img", "earendil-colere", "Une armée lumineuse combat sous un ciel en feu au pied de montagnes noires", "La Guerre de la Colère."),
+                ("img", "earendil-engloutissement", "Des vagues immenses submergent un pays de montagnes, un navire à l'horizon", "Le Beleriand englouti."),
+            ]),
+        ],
+        "faq": [
+            ("Qui est Eärendil ?", "Un demi-Elfe, fils de Tuor et d'Idril, le plus grand marin du Premier Âge. Il traverse la mer pour obtenir l'aide des Valar contre Morgoth, et devient l'étoile du soir."),
+            ("Quel est le lien entre Eärendil et Elrond ?", "Eärendil est le père d'Elrond et d'Elros, et donc l'ancêtre d'Arwen et d'Aragorn."),
+            ("Qu'est-ce que la fiole de Galadriel ?", "Une fiole qui contient la lumière de l'étoile d'Eärendil, donc du Silmaril. Galadriel l'offre à Frodon, et Sam s'en sert contre l'araignée Arachne."),
+            ("Pourquoi Tolkien a-t-il créé Eärendil ?", "Eärendil est l'un des premiers personnages de Tolkien : un poème de 1914, inspiré d'un vers anglo-saxon qui salue « Earendel » comme le plus brillant des anges."),
+        ],
+        "books": [("Le Silmarillion", "le+silmarillion+tolkien", "Chapitre 24, « Du voyage d'Eärendil et de la Guerre de la Colère »."),
+                  ("La Chute de Gondolin", "la+chute+de+gondolin+tolkien", "L'enfance d'Eärendil.")],
+        "sources": "Le Silmarillion, chapitre 24 ; Le Seigneur des Anneaux ; La Chute de Gondolin.",
+        "related": ["silmarils", "gondolin", "morgoth"],
+    },
+    {
+        "slug": "musique-des-ainur", "name": "La Musique des Ainur", "kicker": "La création du monde", "h1_sub": "comment Tolkien raconte la création du monde",
+        "seo_title": "La Musique des Ainur : la création du monde selon Tolkien",
+        "description": "L'Ainulindalë expliqué simplement : Ilúvatar, les Ainur et la Grande Musique, la discorde de Melkor, la Vision, puis les Valar Manwë, Varda, Ulmo et Aulë.",
+        "lede": "Chez Tolkien, le monde n'a pas été fabriqué : il a été chanté. Voici le premier récit du Silmarillion, celui qui explique tout le reste.",
+        "hero": "ainur-miniature", "hero_alt": "Un monde bleu et vert naît au milieu de courants de lumière dorée",
+        "essentiel": [
+            "Au commencement, Eru Ilúvatar crée les Ainur, des esprits, et leur propose des thèmes de musique.",
+            "De leur chant, la Grande Musique, naît le monde. Melkor y introduit sa propre discorde, qui est aussi la source du mal dans le monde.",
+            "Ilúvatar montre aux Ainur la Vision de ce qu'ils ont chanté, puis lui donne l'existence : c'est Eä, le monde qui est.",
+            "Certains Ainur descendent dans le monde pour le façonner : ce sont les Valar, comme Manwë, Varda, Ulmo et Aulë.",
+        ],
+        "sections": [
+            ("Ilúvatar et les Ainur", [
+                "Avant toute chose, il y a Eru, que les Elfes appellent Ilúvatar, le Père de Tout. Il crée d'abord, à partir de sa pensée, les Ainur, les Saints. Il leur propose des thèmes de musique, et chacun chante d'abord seul, puis ils chantent ensemble.",
+                ("img", "ainur-iluvatar", "Une lumière dorée éclatante au centre de courants de lumière, entourée de figures", "Ilúvatar et les Ainur."),
+                ("img", "ainur-chant", "Des esprits lumineux vêtus de blanc chantent au milieu de rubans de lumière", "La Grande Musique."),
+            ]),
+            ("La discorde de Melkor", [
+                "Melkor, le plus doué des Ainur, veut augmenter sa propre gloire. Il mêle à la Musique des pensées qui ne viennent que de lui, et la discorde gagne autour de lui. Par trois fois, Ilúvatar lance un nouveau thème ; par trois fois, Melkor tente de le couvrir. Ilúvatar arrête alors la Musique et déclare que tout ce que Melkor croit inventer contre lui servira au final une plus grande beauté. <a href=\"/glossaire/morgoth/\">Lire la fiche Morgoth</a>.",
+                ("img", "morgoth-discorde", "Des courants de lumière dorée traversés par une veine rouge sombre", "La discorde de Melkor."),
+            ]),
+            ("La Vision et le monde", [
+                "Ilúvatar montre aux Ainur la Vision de ce qu'ils ont chanté : un monde, au milieu du Vide, et son histoire. Ils y voient venir les Enfants d'Ilúvatar, les Elfes et les Hommes, auxquels ils n'ont pas pensé. Puis Ilúvatar dit « Eä », « Que cela soit », et le monde existe.",
+                ("img", "ainur-vision", "Des esprits lumineux contemplent un monde bleu et vert qui apparaît devant eux", "La Vision d'Arda."),
+            ]),
+            ("Les Valar descendent dans le monde", [
+                "Certains Ainur choisissent d'entrer dans le monde pour le préparer à l'arrivée des Enfants. Les plus puissants sont les Valar. Manwë, roi d'Arda, règne sur les vents. Ulmo règne sur toutes les eaux. Aulë façonne la terre et crée en secret les Nains. Varda allume les étoiles, sous lesquelles les Elfes s'éveilleront. <a href=\"/questions/qui-sont-les-valar/\">Qui sont les Valar ?</a>",
+                ("img", "ainur-manwe", "Un seigneur en manteau bleu assis sur une montagne, un aigle à ses côtés", "Manwë, roi des Valar."),
+                ("img", "ainur-ulmo", "Un seigneur immense surgit des vagues, une conque à la main", "Ulmo, seigneur des eaux."),
+                ("img", "ainur-aule", "Un forgeron barbu façonne de petites silhouettes de pierre", "Aulë crée les Nains."),
+                ("img", "ainur-varda", "Une dame vêtue de lumière allume les étoiles dans le ciel", "Varda allume les étoiles."),
+                ("img", "ainur-reveil", "Des elfes s'éveillent au bord d'un lac et lèvent les yeux vers les étoiles", "L'éveil des Elfes sous les étoiles."),
+            ]),
+        ],
+        "faq": [
+            ("Qu'est-ce que l'Ainulindalë ?", "La « Musique des Ainur », le premier texte du <i>Silmarillion</i>, qui raconte la création du monde par le chant des Ainur."),
+            ("Qui est Ilúvatar ?", "Eru Ilúvatar est le créateur, le Dieu unique de l'univers de Tolkien. Les Valar sont ses créatures, pas des dieux."),
+            ("D'où vient le mal chez Tolkien ?", "De la discorde de Melkor dans la Grande Musique : en voulant chanter pour sa propre gloire, il introduit dans le monde, dès son origine, ce qui le corrompt."),
+            ("Où lire la Musique des Ainur ?", "Au tout début du <i>Silmarillion</i>. Le texte fait une dizaine de pages et se lit très bien seul."),
+        ],
+        "books": [("Le Silmarillion", "le+silmarillion+tolkien", "L'« Ainulindalë » et la « Valaquenta », au début du livre.")],
+        "sources": "Le Silmarillion, « Ainulindalë » et « Valaquenta ».",
+        "related": ["morgoth", "gandalf", "silmarils"],
+    },
+]
+
+GLOSSAIRE += [
+    ("Gondolin", "La cité cachée du roi Turgon, détruite par Morgoth en 510 du Premier Âge.", "/glossaire/gondolin/", "gondolin-cite-cachee"),
+    ("Eärendil", "Le Marin, fils de Tuor et d'Idril, père d'Elrond, devenu l'étoile du soir.", "/glossaire/earendil/", "earendil-ciel"),
+    ("Ainulindalë", "La Musique des Ainur : le récit de la création du monde au début du <i>Silmarillion</i>.", "/glossaire/musique-des-ainur/", "ainur-vision"),
+]
+GLOSSAIRE[:] = [(t, d, ("/glossaire/balrogs/" if t == "Balrog" else ("/glossaire/musique-des-ainur/" if t in ("Ainur", "Eru Ilúvatar") else u)),
+                 ("balrog-miniature" if t == "Balrog" else ("ainur-iluvatar" if t == "Eru Ilúvatar" else im))) for t, d, u, im in GLOSSAIRE]
