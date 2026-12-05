@@ -277,3 +277,8 @@ figure.tall img{width:100%;height:auto}
 .people li{margin:.4rem 0}
 .cols{columns:2 14rem;padding-left:1.1rem}
 .cols li{margin:.3rem 0}
+.vtable{width:100%;border-collapse:collapse;margin:1rem 0 1.6rem;font-size:1.05rem}
+.vtable th,.vtable td{text-align:left;padding:.5rem .6rem;border-bottom:1px solid rgba(169,188,198,.18);vertical-align:top}
+.vtable th{font-family:var(--display);color:var(--gold);font-weight:600;font-size:.98rem}
+.vtable a{text-decoration:none}
+@media (max-width:560px){.vtable{font-size:.95rem}.vtable th,.vtable td{padding:.4rem .3rem}}

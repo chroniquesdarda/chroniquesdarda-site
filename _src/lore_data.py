@@ -770,3 +770,135 @@ GLOSSAIRE += [
     ("Elwing", "Fille de Dior, épouse d'Eärendil, mère d'Elrond et d'Elros.", "/personnages/elwing/", "earendil-elwing"),
     ("Elros", "Frère jumeau d'Elrond, premier roi de Númenor.", "/personnages/elros/", "numenor-ile-etoile"),
 ]
+
+_VALAR = [
+    # (id, nom, domaine, époux/épouse, texte, image)
+    ("manwe", "Manwë", "roi des Valar, les vents et le ciel", "Varda",
+     "Manwë Súlimo est le roi d'Arda, le plus noble des Valar et le plus proche de la pensée d'Ilúvatar. Dans l'esprit d'Ilúvatar, il est le frère de Melkor. Il règne sur les airs et les vents depuis son palais au sommet du Taniquetil, la plus haute montagne du monde. Les Aigles sont ses messagers : ce sont eux qui sauvent Maedhros, Beren, Gandalf et Frodon. Il ne comprend pas le mal, ce qui explique qu'il ait cru au repentir de Melkor.",
+     ("ainur-manwe", "Un seigneur en manteau bleu assis sur une montagne, un aigle à ses côtés", "Manwë sur le Taniquetil.")),
+    ("varda", "Varda", "la lumière et les étoiles", "Manwë",
+     "Varda Elentári, la Reine des Étoiles, est la plus aimée des Elfes, qui l'appellent Elbereth Gilthoniel. Elle allume les étoiles avant l'éveil des Elfes, et c'est sous ses étoiles qu'ils ouvrent les yeux. Melkor la craint plus que tout autre. Dans <i>Le Seigneur des Anneaux</i>, Frodon et Sam invoquent son nom, Elbereth, contre les Nazgûl et contre l'araignée Arachne.",
+     ("ainur-varda", "Une dame vêtue de lumière allume les étoiles", "Varda allume les étoiles.")),
+    ("ulmo", "Ulmo", "les eaux, les mers et les rivières", "aucun",
+     "Ulmo, le Seigneur des Eaux, vit seul dans l'Océan extérieur et parle à travers toutes les eaux du monde. Il est le Vala qui n'a jamais abandonné la Terre du Milieu : c'est lui qui guide Turgon jusqu'à la vallée de Gondolin, qui apparaît à Tuor sortant de la mer, et qui change Elwing en oiseau. Ses grandes conques, les Ulumúri, font entendre la voix de la mer. <a href=\"/glossaire/gondolin/\">Lire l'histoire de Gondolin</a>.",
+     ("ainur-ulmo", "Un seigneur immense surgit des vagues, une conque à la main", "Ulmo, seigneur des eaux.")),
+    ("aule", "Aulë", "la matière, la terre et l'artisanat", "Yavanna",
+     "Aulë le forgeron façonne les terres et les montagnes. Impatient de voir naître les Enfants d'Ilúvatar, il crée en secret les Nains ; Ilúvatar accepte de leur donner la vie, mais les fait dormir jusqu'après l'éveil des Elfes. Les Noldor, peuple d'artisans, sont ses élèves. Deux de ses Maiar tourneront mal : Sauron, autrefois appelé Mairon, et Saroumane. <a href=\"/histoires/sauron/\">Lire l'histoire de Sauron</a>.",
+     ("ainur-aule", "Un forgeron barbu façonne de petites silhouettes de pierre", "Aulë crée les Nains.")),
+    ("yavanna", "Yavanna", "tout ce qui pousse sur la terre", "Aulë",
+     "Yavanna Kementári, la Reine de la Terre, est à l'origine des plantes et des arbres. C'est son chant qui fait naître les Deux Arbres de Valinor, Telperion et Laurelin. Inquiète pour ses forêts face aux Nains d'Aulë, elle obtient d'Ilúvatar des gardiens pour les arbres : les Ents. Elle supplie Fëanor de briser les Silmarils pour rallumer les Arbres, et il refuse. <a href=\"/glossaire/silmarils/\">Lire la fiche des Silmarils</a>.",
+     ("morgoth-arbres", "Deux arbres immenses, l'un argenté et l'autre doré", "Les Deux Arbres, chantés par Yavanna.")),
+    ("mandos", "Mandos (Námo)", "le destin et les morts", "Vairë",
+     "Námo, que l'on appelle Mandos du nom de sa demeure, est le juge des Valar et le gardien des Cavernes des morts. Il connaît le destin du monde et ne parle que sur l'ordre de Manwë. C'est lui qui prononce la Malédiction des Noldor après Alqualondë, et que Lúthien émeut par son chant au point qu'il accorde à Beren de revenir à la vie, la seule fois où il fut ému. <a href=\"/histoires/beren-et-luthien/\">Lire Beren et Lúthien</a>.", None),
+    ("nienna", "Nienna", "le deuil, la pitié et l'espérance", "aucun",
+     "Nienna est la sœur de Mandos et d'Irmo. Elle pleure toutes les blessures que Melkor inflige au monde, mais ses larmes guérissent et donnent la sagesse. Ses larmes aident à faire renaître les Deux Arbres pour donner le Soleil et la Lune. Elle a enseigné la pitié à Olórin, le futur Gandalf. <a href=\"/glossaire/gandalf/\">Lire la fiche Gandalf</a>.",
+     ("gandalf-olorin", "Un jeune homme encapuchonné dans un jardin lumineux", "Olórin, l'élève de Nienna.")),
+    ("orome", "Oromë", "la chasse et les forêts", "Vána",
+     "Oromë, le grand chasseur, est le Vala qui aime le plus la Terre du Milieu. Chevauchant Nahar, son cheval blanc, il traque les créatures de Melkor dans les forêts obscures, au son de son cor, le Valaróma. C'est lui qui découvre les Elfes à leur éveil, au bord du lac de Cuiviénen, et les invite à Valinor. On dit que les Mearas, les chevaux du Rohan comme Gripoil, descendent de sa lignée.",
+     ("ainur-reveil", "Des elfes s'éveillent au bord d'un lac et lèvent les yeux vers les étoiles", "L'éveil des Elfes à Cuiviénen, où Oromë les découvre.")),
+    ("tulkas", "Tulkas", "la force et le combat", "Nessa",
+     "Tulkas l'Intrépide arrive le dernier dans Arda, pour aider les Valar dans la première guerre contre Melkor, qui s'enfuit devant sa force et son rire. Il est le plus fort des Valar et n'a besoin d'aucune arme. C'est lui qui lutte contre Melkor et l'enchaîne avec la chaîne Angainor.", None),
+    ("irmo", "Irmo (Lórien)", "les rêves et les visions", "Estë",
+     "Irmo, appelé Lórien du nom de ses jardins, est le maître des rêves et des visions. Ses jardins de Lórien, à Valinor, sont le plus beau lieu du monde ; les Valar eux-mêmes viennent s'y reposer. C'est dans ces jardins que vivait le Maia Olórin. La Lothlórien de Galadriel tient son nom de ces jardins.", None),
+    ("este", "Estë", "la guérison et le repos", "Irmo",
+     "Estë la Douce soigne les blessures et la fatigue. Elle dort le jour sur une île du lac de Lorellin, dans les jardins de Lórien, et c'est d'elle que viennent le repos et la guérison de ceux qui y séjournent.", None),
+    ("vaire", "Vairë", "la mémoire du monde", "Mandos",
+     "Vairë la Tisseuse tisse toutes les choses qui ont existé dans le Temps sur des tapisseries qui couvrent les murs des Cavernes de Mandos, et qui ne cessent de s'étendre.", None),
+    ("vana", "Vána", "la jeunesse et le printemps", "Oromë",
+     "Vána la Toujours-Jeune est la sœur cadette de Yavanna. Les fleurs s'ouvrent et les oiseaux chantent sur son passage.", None),
+    ("nessa", "Nessa", "la danse et la vitesse", "Tulkas",
+     "Nessa est la sœur d'Oromë. Agile et rapide, elle aime les cerfs, qui la suivent dans les forêts, et danse sur les gazons toujours verts de Valimar.", None),
+]
+
+
+def _valar_sections():
+    rows = "".join(f'<tr><td><a href="#{i}">{n}</a></td><td>{d}</td><td>{e}</td></tr>' for i, n, d, e, _, _ in _VALAR)
+    table = ('<table class="vtable"><thead><tr><th>Vala</th><th>Domaine</th><th>Époux ou épouse</th></tr></thead><tbody>'
+             + rows + "</tbody></table>")
+    secs = [("Les quatorze Valar en un coup d'œil", [
+        "Les Valar sont sept seigneurs et sept reines, les Valier. Les huit plus puissants sont appelés les Aratar : Manwë, Varda, Ulmo, Yavanna, Aulë, Mandos, Nienna et Oromë. Melkor, à l'origine le plus puissant de tous, n'est plus compté parmi eux. <a href=\"/glossaire/morgoth/\">Lire la fiche Morgoth</a>.",
+        ("html", table)])]
+    for i, n, d, e, txt, img in _VALAR:
+        blk = [txt]
+        if img:
+            blk.append(("img",) + img)
+        secs.append((n, blk))
+    return secs
+
+
+FICHES += [
+    {
+        "slug": "valar", "name": "Les Valar", "kicker": "Les puissances d'Arda", "h1_sub": "les quatorze puissances qui gouvernent le monde",
+        "ids": {n: i for i, n, *_ in _VALAR},
+        "seo_title": "Les Valar : les quatorze puissances d'Arda, une par une (Tolkien)",
+        "description": "Les quatorze Valar de Tolkien expliqués un par un : Manwë, Varda, Ulmo, Aulë, Yavanna, Mandos, Nienna, Oromë, Tulkas, Irmo, Estë, Vairë, Vána et Nessa.",
+        "lede": "Manwë, Varda, Ulmo, Aulë… Les quatorze Valar sont les esprits qui ont façonné le monde de Tolkien et qui le gouvernent depuis Valinor. Voici qui ils sont, un par un.",
+        "hero": "ainur-manwe", "hero_alt": "Manwë, seigneur en manteau bleu assis sur une montagne, un aigle à ses côtés",
+        "essentiel": [
+            "Les Valar sont les plus puissants des Ainur, les esprits créés par Ilúvatar avant le monde. Ils sont quatorze : sept seigneurs et sept reines.",
+            "Les huit plus puissants, les Aratar, sont Manwë, Varda, Ulmo, Yavanna, Aulë, Mandos, Nienna et Oromë.",
+            "Ils vivent à Valinor, à l'extrême ouest. Melkor, qui était l'un d'eux, est devenu Morgoth, l'ennemi du monde.",
+            "Chaque Vala a des Maiar à son service, des esprits moins puissants, comme Gandalf, Saroumane ou Sauron.",
+        ],
+        "sections": _valar_sections(),
+        "faq": [
+            ("Combien y a-t-il de Valar ?", "Quatorze : Manwë, Varda, Ulmo, Aulë, Yavanna, Mandos, Nienna, Oromë, Tulkas, Irmo, Estë, Vairë, Vána et Nessa. Melkor en faisait partie à l'origine."),
+            ("Qui est le roi des Valar ?", "Manwë, seigneur des vents et des airs, qui siège au sommet du Taniquetil avec son épouse Varda."),
+            ("Les Valar sont-ils des dieux ?", "Les Hommes les appellent parfois ainsi, mais ce sont des créatures d'Ilúvatar, le seul Dieu. Voir notre réponse : <a href=\"/questions/gandalf-est-il-un-dieu/\">Gandalf est-il un dieu ?</a>"),
+            ("Qui est Elbereth ?", "C'est le nom elfique de Varda, la Reine des Étoiles. Frodon et Sam l'invoquent contre les Nazgûl et contre Arachne."),
+            ("Quelle différence entre Valar et Maiar ?", "Les Valar sont les quatorze plus puissants des Ainur venus dans le monde. Les Maiar sont des esprits du même ordre, mais moins puissants, à leur service. <a href=\"/glossaire/maiar/\">Lire la fiche des Maiar</a>."),
+        ],
+        "books": [("Le Silmarillion", "le+silmarillion+tolkien", "La « Valaquenta » décrit chaque Vala et ses Maiar.")],
+        "sources": "Le Silmarillion, « Ainulindalë » et « Valaquenta » ; Le Seigneur des Anneaux.",
+        "related": ["musique-des-ainur", "maiar", "morgoth"],
+    },
+    {
+        "slug": "maiar", "name": "Les Maiar", "kicker": "Les esprits au service des Valar", "h1_sub": "de Gandalf à Sauron, les esprits au service des Valar",
+        "seo_title": "Les Maiar : Gandalf, Sauron, Melian et les autres (Tolkien)",
+        "description": "Qui sont les Maiar de Tolkien : des esprits au service des Valar. Eönwë, Ossë, Uinen, Melian, Arien, Tilion, les cinq magiciens, Sauron et les Balrogs.",
+        "lede": "Gandalf, Saroumane, Sauron, les Balrogs : tous sont des Maiar, des esprits de la création venus avec les Valar. Certains servent la lumière, d'autres ont choisi l'ombre.",
+        "hero": "ainur-chant", "hero_alt": "Des esprits lumineux vêtus de blanc chantent au milieu de rubans de lumière",
+        "essentiel": [
+            "Les Maiar sont des Ainur, des esprits créés par Ilúvatar, de même nature que les Valar mais moins puissants. Ils les servent et les assistent.",
+            "Parmi les plus connus : Eönwë, héraut de Manwë ; Ossë et Uinen, esprits de la mer ; Melian, reine de Doriath ; Arien et Tilion, qui guident le Soleil et la Lune.",
+            "Les cinq magiciens envoyés au Troisième Âge, dont Gandalf et Saroumane, sont des Maiar.",
+            "Certains Maiar ont suivi Melkor : Sauron et les Balrogs.",
+        ],
+        "sections": [
+            ("Les Maiar des Valar", [
+                "<b>Eönwë</b> est le héraut de Manwë et le plus puissant de ses serviteurs au combat. C'est lui qui mène l'armée des Valar pendant la Guerre de la Colère et qui reçoit la reddition de Sauron, avant que celui-ci ne s'enfuie. <b>Ilmarë</b> est la servante de Varda.",
+                ("img", "earendil-colere", "Une armée lumineuse combat sous un ciel en feu", "L'armée d'Eönwë pendant la Guerre de la Colère."),
+                "<b>Ossë</b> et <b>Uinen</b> servent Ulmo : Ossë règne sur les vagues des côtes, Uinen sur les eaux calmes. Les marins de Númenor vénéraient Uinen. Ossë a appris aux Elfes de la côte à construire des navires.",
+            ]),
+            ("Melian, reine de Doriath", [
+                "Melian est une Maia des jardins de Lórien. En Terre du Milieu, le roi elfe Thingol tombe amoureux d'elle dans la forêt de Nan Elmoth ; ils règnent ensemble sur Doriath, qu'elle protège par une barrière d'enchantement, la Ceinture de Melian. Leur fille est Lúthien : toute la lignée d'Elrond et d'Aragorn descend donc d'une Maia. <a href=\"/histoires/beren-et-luthien/\">Lire Beren et Lúthien</a>.",
+            ]),
+            ("Arien et Tilion", [
+                "Quand les Deux Arbres meurent, Yavanna obtient une dernière fleur et un dernier fruit. Les Valar en font la Lune et le Soleil. Tilion, chasseur au service d'Oromë, guide le vaisseau de la Lune ; Arien, une Maia de feu, guide celui du Soleil.",
+            ]),
+            ("Les cinq magiciens", [
+                "Au Troisième Âge, les Valar envoient cinq Maiar en Terre du Milieu sous l'apparence de vieillards : Curumo (Saroumane), serviteur d'Aulë ; Olórin (Gandalf), qui vivait à Lórien ; Aiwendil (Radagast), serviteur de Yavanna ; et les deux magiciens bleus, Alatar et Pallando, serviteurs d'Oromë. <a href=\"/glossaire/gandalf/\">Lire la fiche Gandalf</a>.",
+                ("img", "saroumane-arrivee", "Des magiciens en robes de couleurs débarquent sur un quai", "L'arrivée des magiciens aux Havres Gris."),
+            ]),
+            ("Les Maiar de l'ombre", [
+                "Dès l'origine, Melkor attire à lui des Maiar. Le plus grand est Mairon, serviteur d'Aulë, qui devient Sauron. D'autres, des esprits de feu, deviennent les Balrogs. <a href=\"/histoires/sauron/\">Lire l'histoire de Sauron</a> et <a href=\"/glossaire/balrogs/\">la fiche des Balrogs</a>.",
+                ("img", "balrog-maiar", "Un esprit de lumière dorée se transforme en démon de flammes", "Des Maiar passés à Melkor."),
+            ]),
+        ],
+        "faq": [
+            ("Gandalf est-il un Maia ?", "Oui. Gandalf s'appelait Olórin à Valinor : c'est un Maia envoyé en Terre du Milieu sous forme humaine."),
+            ("Sauron est-il un Maia ?", "Oui. Sauron était Mairon, un Maia serviteur d'Aulë, avant d'être séduit par Melkor."),
+            ("Combien y a-t-il de Maiar ?", "Tolkien ne donne pas de nombre. Il dit seulement qu'ils sont nombreux, et n'en nomme qu'une petite partie."),
+            ("Qui est Melian ?", "Une Maia, épouse du roi elfe Thingol et mère de Lúthien. Elle protège le royaume de Doriath par son enchantement."),
+        ],
+        "books": [("Le Silmarillion", "le+silmarillion+tolkien", "La « Valaquenta » présente les principaux Maiar."),
+                  ("Contes et légendes inachevés", "contes+et+legendes+inacheves+tolkien", "« Les Istari » : les cinq magiciens.")],
+        "sources": "Le Silmarillion, « Valaquenta » et chapitres 4, 11 et 24 ; Contes et légendes inachevés, « Les Istari ».",
+        "related": ["valar", "gandalf", "balrogs"],
+    },
+]
+
+GLOSSAIRE[:] = [(t, d, ("/glossaire/valar/" if t == "Valar" else ("/glossaire/maiar/" if t == "Maiar" else u)), im) for t, d, u, im in GLOSSAIRE]
+GLOSSAIRE += [(n.split(" (")[0], f"Vala : {d}.", f"/glossaire/valar/#{i}", None) for i, n, d, e, _, _ in _VALAR if i in ("manwe", "varda", "ulmo", "aule", "yavanna", "mandos", "nienna", "orome", "tulkas")]
+GLOSSAIRE += [("Melian", "Maia, reine de Doriath, épouse de Thingol et mère de Lúthien.", "/glossaire/maiar/", None),
+              ("Elbereth", "Nom elfique de Varda, la Reine des Étoiles.", "/glossaire/valar/#varda", "ainur-varda")]

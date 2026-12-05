@@ -146,7 +146,7 @@ QUESTIONS = [
         "answer": "Les Valar sont les plus puissants des Ainur, les esprits créés par Ilúvatar. Ils sont descendus dans le monde pour le façonner et le gouverner. Ils sont quatorze, sept seigneurs et sept reines, et vivent à Valinor, à l'extrême ouest. Melkor était l'un d'eux avant de devenir Morgoth.",
         "sections": [
             ("Les principaux Valar", [
-                "Manwë, roi des Valar, seigneur des vents et du ciel, et Varda, son épouse, qui a allumé les étoiles. Ulmo, seigneur des eaux. Aulë, le forgeron, maître de la matière, créateur des Nains. Yavanna, qui a fait pousser les plantes et les Deux Arbres. Mandos, gardien des morts et juge. Oromë, le chasseur, qui a découvert les Elfes. Nienna, qui pleure les malheurs du monde et a enseigné la pitié à Gandalf.", ("img", "ainur-varda", "Une dame vêtue de lumière allume les étoiles", "Varda allume les étoiles."), ("img", "ainur-ulmo", "Un seigneur immense surgit des vagues", "Ulmo, seigneur des eaux."), ("img", "ainur-aule", "Un forgeron barbu façonne de petites silhouettes de pierre", "Aulë crée les Nains."), 
+                "<a href=\"/glossaire/valar/\">Voir la fiche détaillée des quatorze Valar</a>. Manwë, roi des Valar, seigneur des vents et du ciel, et Varda, son épouse, qui a allumé les étoiles. Ulmo, seigneur des eaux. Aulë, le forgeron, maître de la matière, créateur des Nains. Yavanna, qui a fait pousser les plantes et les Deux Arbres. Mandos, gardien des morts et juge. Oromë, le chasseur, qui a découvert les Elfes. Nienna, qui pleure les malheurs du monde et a enseigné la pitié à Gandalf.", ("img", "ainur-varda", "Une dame vêtue de lumière allume les étoiles", "Varda allume les étoiles."), ("img", "ainur-ulmo", "Un seigneur immense surgit des vagues", "Ulmo, seigneur des eaux."), ("img", "ainur-aule", "Un forgeron barbu façonne de petites silhouettes de pierre", "Aulë crée les Nains."), 
             ]),
             ("Leur rôle dans les histoires", [
                 "Ils combattent Melkor à l'aube du monde, accueillent les Elfes à Valinor, puis se retirent. Ils ne reviennent en guerre qu'une fois, pour la Guerre de la Colère contre Morgoth. Au Troisième Âge, ils agissent de loin, en envoyant les Istari. <a href=\"/glossaire/musique-des-ainur/\">Lire la Musique des Ainur</a>.",
@@ -155,7 +155,7 @@ QUESTIONS = [
                 "Les Hommes les appellent parfois ainsi, mais Tolkien les présente comme des puissances créées, au service du seul vrai dieu, Eru Ilúvatar. Ils sont l'équivalent, dans sa mythologie, des anges plutôt que des dieux grecs. <a href=\"/questions/gandalf-est-il-un-dieu/\">Gandalf est-il un dieu ?</a>",
             ]),
         ],
-        "related": ["/glossaire/morgoth/", "/questions/gandalf-est-il-un-dieu/", "/chronologie-des-ages/"],
+        "related": ["/glossaire/valar/", "/glossaire/maiar/", "/questions/gandalf-est-il-un-dieu/"],
         "sources": "Le Silmarillion, « Ainulindalë » et « Valaquenta ».",
         "books": [("Le Silmarillion", "le+silmarillion+tolkien", "La « Valaquenta » décrit chaque Vala.")],
     },
