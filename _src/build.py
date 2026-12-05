@@ -349,6 +349,7 @@ def foot():
       <li><a href="/guides/par-ou-commencer-tolkien/">Par où commencer Tolkien</a></li>
       <li><a href="/chronologie-des-ages/">Chronologie des Âges</a></li>
       <li><a href="/glossaire/">Glossaire</a></li>
+      <li><a href="/guides/anneaux-de-pouvoir-saison-3-ce-que-disent-les-livres/">Anneaux de Pouvoir saison 3 : les livres</a></li>
       <li><a href="/questions/">Les questions sur Tolkien</a></li>
       <li><a href="/personnages/">Les personnages</a></li>
       <li><a href="/genealogie/maison-de-finwe/">Arbre de la maison de Finwë</a></li>
@@ -766,7 +767,7 @@ def llms():
             lines.append(f"- [{st['title']}]({SITE}/histoires/{st['slug']}/): {st['description']}")
     lines += ["", "## Fiches du glossaire"] + [f"- [{f['name']}]({SITE}/glossaire/{f['slug']}/): {f['description']}" for f in FICHES]
     from questions_data import QUESTIONS as _Q, TREES as _T
-    lines += ["", "## Questions fréquentes sur Tolkien"] + [f"- [{q['q']}]({SITE}/questions/{q['slug']}/): {q['desc']}" for q in _Q]
+    lines += ["", "## Questions fréquentes sur Tolkien"] + [f"- [{q['q']}]({SITE}{q.get('base', '/questions/')}{q['slug']}/): {q['desc']}" for q in _Q]
     from personnages_data import PERSONNAGES as _P
     lines += ["", "## Personnages"] + [f"- [Qui est {c['name']} ?]({SITE}/personnages/{c['slug']}/): {c['role']}." for c in _P]
     lines += ["", "## Arbres généalogiques"] + [f"- [{t['h1']}]({SITE}/genealogie/{t['slug']}/): {t['desc']}" for t in _T]
@@ -787,7 +788,7 @@ def write(path, content):
 
 def sitemap():
     urls = (["/", "/guides/par-ou-commencer-tolkien/", "/chronologie-des-ages/", "/glossaire/"] + [f"/histoires/{s['slug']}/" for s in STORIES if s.get("slug")]
-            + [f"/glossaire/{f['slug']}/" for f in FICHES] + ["/questions/"] + [f"/questions/{q['slug']}/" for q in QUESTIONS]
+            + [f"/glossaire/{f['slug']}/" for f in FICHES] + ["/questions/"] + [f"{q.get('base', '/questions/')}{q['slug']}/" for q in QUESTIONS]
             + [f"/genealogie/{t['slug']}/" for t in TREES] + ["/personnages/"] + [f"/personnages/{c['slug']}/" for c in PERSONNAGES] + ["/a-propos/", "/mentions-legales/"])
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
     for u in urls:
@@ -963,7 +964,7 @@ from questions_data import QUESTIONS, TREES
 
 def title_of(url):
     for q in QUESTIONS:
-        if url == f"/questions/{q['slug']}/":
+        if url == f"{q.get('base', '/questions/')}{q['slug']}/":
             return q["q"]
     for t in TREES:
         if url == f"/genealogie/{t['slug']}/":
@@ -977,11 +978,14 @@ def title_of(url):
     for st in STORIES:
         if st.get("slug") and url == f"/histoires/{st['slug']}/":
             return st["title"] + " : le récit complet"
+    for q in QUESTIONS:
+        if url == f"{q.get('base', '/questions/')}{q['slug']}/":
+            return q["q"]
     return {"/glossaire/": "Le glossaire de Tolkien", "/chronologie-des-ages/": "La chronologie des Âges", "/personnages/": "Tous les personnages"}.get(url, url)
 
 
 def question(q):
-    path = f"/questions/{q['slug']}/"
+    path = f"{q.get('base', '/questions/')}{q['slug']}/"
     secs = []
     for h, ps in q["sections"]:
         def blk(x):
@@ -1027,10 +1031,10 @@ def questions_hub():
     path = "/questions/"
     title = "Les questions sur Tolkien, réponses d'après les livres"
     desc = "Les questions que tout le monde se pose sur Tolkien, avec des réponses courtes et sourcées : les aigles, Tom Bombadil, les Balrogs, Arwen, Gandalf, les Valar…"
-    items = "".join(f'<li><a href="/questions/{q["slug"]}/">{html.escape(q["q"])}</a><p>{strip_tags(q["answer"]).split(". ")[0]}.</p></li>' for q in QUESTIONS)
+    items = "".join(f'<li><a href="{q.get("base", "/questions/")}{q["slug"]}/">{html.escape(q["q"])}</a><p>{strip_tags(q["answer"]).split(". ")[0]}.</p></li>' for q in QUESTIONS)
     trees = "".join(f'<li><a href="/genealogie/{t["slug"]}/">{html.escape(t["h1"])}</a><p>{html.escape(t["h1_sub"].capitalize())}.</p></li>' for t in TREES)
     lst = {"@context": "https://schema.org", "@type": "ItemList", "name": "Questions sur Tolkien",
-           "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/questions/{q['slug']}/", "name": q["q"]} for i, q in enumerate(QUESTIONS)]}
+           "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}{q.get('base', '/questions/')}{q['slug']}/", "name": q["q"]} for i, q in enumerate(QUESTIONS)]}
     extra = ld(lst) + crumbs([("Accueil", "/"), ("Questions", path)])
     META[path] = (title, desc)
     page = head(title, desc, path, "/assets/img/site/beleriand-1200.webp", extra)
@@ -1206,7 +1210,7 @@ def build_og():
     for f in FICHES:
         add(f"/glossaire/{f['slug']}/", LORE_DIR + f["hero"] + "-1600.webp", f["name"], f["h1_sub"])
     for q in QUESTIONS:
-        add(f"/questions/{q['slug']}/", q["img"], q["q"], "La réponse d'après les livres")
+        add(f"{q.get('base', '/questions/')}{q['slug']}/", q["img"], q["q"], "La réponse d'après les livres")
     for t in TREES:
         add(f"/genealogie/{t['slug']}/", LORE_DIR + t.get("og", "x") + "-1600.webp" if t.get("og") else "/assets/img/site/beleriand-2400.webp", t["h1"], t["h1_sub"])
     for c in PERSONNAGES:

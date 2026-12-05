@@ -63,7 +63,7 @@ PERSONNAGES = [
          "Il accueille Annatar, le Seigneur des Dons, et apprend de lui l'art des anneaux. Quand Sauron forge l'Unique, Celebrimbor perçoit la trahison et cache les Trois : Narya, Nenya et Vilya. <a href=\"/glossaire/anneaux-de-pouvoir/\">Lire la fiche des Anneaux de Pouvoir</a>.",
          "Pendant la guerre qui suit, Sauron prend l'Eregion, torture Celebrimbor pour savoir où sont les Trois, et le tue. <a href=\"/genealogie/maison-de-finwe/\">Voir sa place dans l'arbre de Finwë</a>.",
      ],
-     "related": ["/glossaire/anneaux-de-pouvoir/", "/histoires/sauron/", "/glossaire/feanor/"]},
+     "related": ["/questions/comment-meurt-celebrimbor/", "/guides/anneaux-de-pouvoir-saison-3-ce-que-disent-les-livres/", "/glossaire/anneaux-de-pouvoir/"]},
     {"slug": "idril", "name": "Idril", "role": "fille de Turgon, mère d'Eärendil", "img": "gondolin-idril-earendil",
      "img_alt": "Une femme elfe et un homme protègent un enfant dans la neige d'un col de montagne",
      "answer": "Idril Celebrindal, « Pieds d'Argent », est la fille unique de Turgon, roi de Gondolin. Elle épouse Tuor, un Homme, et leur fils est Eärendil. Pressentant la trahison, elle fait creuser un passage secret qui sauve les survivants à la chute de Gondolin.",

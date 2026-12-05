@@ -316,3 +316,138 @@ TREES = [
         "og": "aragorn-arwen", "imgs": [("elrond", "Elrond, fils d'Eärendil"), ("arwen", "Arwen, fille d'Elrond"), ("aragorn-rodeur", "Aragorn, héritier d'Isildur"), ("aragorn-roi", "Le couronnement d'Aragorn")],
     },
 ]
+
+QUESTIONS += [
+    {
+        "slug": "anneaux-de-pouvoir-saison-3-ce-que-disent-les-livres", "base": "/guides/",
+        "q": "Les Anneaux de Pouvoir saison 3 : ce que racontent vraiment les livres",
+        "title": "Anneaux de Pouvoir saison 3 : ce que disent les livres",
+        "desc": "La saison 3 des Anneaux de Pouvoir face aux livres de Tolkien : la guerre des Elfes et de Sauron, l'Anneau Unique, Celebrimbor, les Neuf, les Sept et Númenor.",
+        "img": "/assets/img/lore/anneau-unique-1600.webp", "img_alt": "Sauron lève l'Anneau Unique dans le feu de la Montagne du Destin",
+        "answer": "Dans les livres, la saison 3 correspond à la Guerre des Elfes et de Sauron, entre 1693 et 1701 du Second Âge. Sauron a forgé l'Anneau Unique vers 1600, seul, dans la Montagne du Destin. Il ravage l'Eregion, tue Celebrimbor, reprend les Neuf et les Sept, puis est chassé par la flotte de Númenor. La série condense en quelques années des événements qui, chez Tolkien, s'étalent sur des siècles.",
+        "sections": [
+            ("La chronologie dans les livres", [
+                "Vers 1200 du Second Âge, Sauron se présente aux Elfes sous le nom d'Annatar. Vers 1500, les forgerons d'Eregion commencent les Anneaux de Pouvoir ; vers 1590, Celebrimbor forge seul les Trois. Vers 1600, Sauron forge l'Unique. En 1693, la guerre commence ; en 1697, l'Eregion est détruite et Elrond fonde Fondcombe. En 1700, une flotte de Númenor débarque, et en 1701 Sauron est chassé d'Eriador. <a href=\"/chronologie-des-ages/\">Voir la chronologie complète</a>.",
+                ("img", "annatar", "Annatar accueilli par les forgerons d'Eregion", "Annatar en Eregion, vers 1200 du Second Âge."),
+            ]),
+            ("L'Anneau Unique", [
+                "Dans les livres, Celebrimbor ne touche jamais à l'Unique. Sauron le forge seul, en secret, dans le feu de la Montagne du Destin, en y versant une grande part de sa propre puissance. Au moment où il le passe à son doigt, les Elfes l'entendent, comprennent qu'ils ont été trompés et retirent leurs anneaux. C'est ce qui déclenche la guerre. <a href=\"/questions/qui-a-forge-l-anneau-unique/\">Qui a forgé l'Anneau Unique ?</a>",
+                ("img", "trahison", "Des forgerons elfes retirent leurs anneaux, effrayés", "Les Elfes découvrent la trahison."),
+            ]),
+            ("La chute de l'Eregion et la mort de Celebrimbor", [
+                "Sauron envahit l'Eregion pour reprendre tous les anneaux. Il s'empare de la maison des forgerons, prend les Neuf et les anneaux moindres, et fait torturer Celebrimbor, qui révèle où sont les Sept mais jamais où sont les Trois. Celebrimbor meurt, et son corps est porté comme une bannière par les Orques. <a href=\"/questions/comment-meurt-celebrimbor/\">Comment meurt Celebrimbor ?</a>",
+                ("img", "anneaux-guerre", "Un seigneur noir en armure face à un forgeron elfe captif dans une cité en flammes", "La chute de l'Eregion."),
+            ]),
+            ("Les Sept et les Neuf", [
+                "Sauron distribue ensuite les anneaux qu'il a repris : les Neuf aux Hommes, qui deviendront les Nazgûl, et les Sept aux Nains. Selon les Nains de la lignée de Durin, l'anneau de leur roi ne venait pas de Sauron, mais des forgerons elfes eux-mêmes. <a href=\"/questions/que-deviennent-les-sept-anneaux-des-nains/\">Que deviennent les Sept Anneaux des Nains ?</a> et <a href=\"/glossaire/nazgul/\">la fiche des Nazgûl</a>.",
+                ("img", "anneaux-sept-neuf", "Un seigneur encapuchonné tend des anneaux à des rois nains et humains", "Les Sept et les Neuf."),
+            ]),
+            ("Galadriel, Celeborn et Elrond", [
+                "Dans les livres, Galadriel et Celeborn sont mariés depuis le Premier Âge : ils se sont rencontrés à Doriath. Au Second Âge, ils vivent un temps en Eregion. Gil-galad envoie Elrond au secours de l'Eregion avec une armée ; il arrive trop tard, rassemble les survivants et fonde Fondcombe, qu'il tiendra jusqu'à la fin du Troisième Âge. <a href=\"/histoires/galadriel/\">Lire toute l'histoire de Galadriel</a> et <a href=\"/personnages/elrond/\">la fiche Elrond</a>.",
+            ]),
+            ("Númenor", [
+                "C'est la flotte du roi Tar-Minastir qui sauve les Elfes en 1700 : les Númenóreens écrasent l'armée de Sauron, qui doit fuir. C'est la première fois que Númenor affronte Sauron. La rupture entre les Hommes du Roi et les Fidèles s'installe ensuite sur des siècles. Isildur, lui, ne naît qu'en 3209 du Second Âge, plus de quinze siècles après la chute de l'Eregion. <a href=\"/glossaire/numenor/\">Lire l'histoire de Númenor</a>.",
+                ("img", "numenor-flotte-marins", "Des navires númenóréens approchent d'une côte rocheuse", "La flotte de Númenor."),
+            ]),
+            ("Ce que la série change", [
+                "La série resserre en quelques années près de deux mille ans d'histoire, et fait se croiser des personnages qui, dans les livres, ne vivent pas à la même époque, comme Isildur et Celebrimbor. Halbrand est une invention de la série. Dans les livres, Celebrimbor forge seul les Trois, sans Sauron, ce qui les préserve de sa souillure. Et les cinq magiciens, dont Gandalf, n'arrivent en Terre du Milieu qu'au Troisième Âge, vers l'an 1000. <a href=\"/glossaire/maiar/\">Lire la fiche des Maiar</a>.",
+            ]),
+        ],
+        "related": ["/glossaire/anneaux-de-pouvoir/", "/histoires/sauron/", "/personnages/celebrimbor/"],
+        "sources": "Le Silmarillion, « Les Anneaux de Pouvoir et le Troisième Âge » ; Contes et légendes inachevés, « Histoire de Galadriel et de Celeborn » ; Le Seigneur des Anneaux, appendices A et B.",
+        "books": [("Contes et légendes inachevés", "contes+et+legendes+inacheves+tolkien", "Le récit le plus détaillé de la guerre en Eregion."),
+                  ("Le Silmarillion", "le+silmarillion+tolkien", "« Les Anneaux de Pouvoir et le Troisième Âge »."),
+                  ("La Chute de Númenor", "la+chute+de+numenor+tolkien", "Tous les textes de Tolkien sur le Second Âge, réunis en un volume.")],
+    },
+    {
+        "slug": "comment-meurt-celebrimbor",
+        "q": "Comment meurt Celebrimbor ?",
+        "title": "Comment meurt Celebrimbor ? La réponse des livres",
+        "desc": "Celebrimbor meurt en 1697 du Second Âge : capturé par Sauron, torturé, il refuse de révéler où sont les Trois Anneaux. Ce que racontent les livres de Tolkien.",
+        "img": "/assets/img/lore/anneaux-guerre-1600.webp", "img_alt": "Un seigneur noir en armure face à un forgeron elfe captif dans une cité en flammes",
+        "answer": "Celebrimbor meurt en 1697 du Second Âge, pendant la chute de l'Eregion. Capturé par Sauron, il est torturé : il révèle où sont les Sept Anneaux, mais refuse jusqu'au bout de dire où sont les Trois. Sauron le fait tuer, et son corps, criblé de flèches, est porté comme une bannière par les Orques.",
+        "sections": [
+            ("Le contexte", [
+                "Celebrimbor, petit-fils de Fëanor, est le seigneur des forgerons d'Eregion. Trompé par Annatar, il a forgé avec lui les Anneaux de Pouvoir, puis seul les Trois. Quand Sauron forge l'Unique et que la trahison éclate, Celebrimbor cache les Trois et les confie à de grands Elfes. <a href=\"/personnages/celebrimbor/\">Lire la fiche Celebrimbor</a>.",
+            ]),
+            ("La fin", [
+                "Sauron, furieux, envahit l'Eregion pour reprendre les anneaux. Il prend d'assaut la maison des forgerons, s'empare des Neuf, et fait torturer Celebrimbor. Celui-ci livre l'emplacement des Sept, mais pas celui des Trois, qui échappent à Sauron. Le seigneur de l'Eregion meurt, et ses ennemis brandissent son corps percé de flèches au bout d'une perche pendant la bataille.",
+                ("img", "trois-anneaux", "Un forgeron elfe tient trois anneaux brillants", "Les Trois, que Celebrimbor n'a jamais livrés."),
+            ]),
+            ("Dans la série", [
+                "La série raconte la mort de Celebrimbor à la fin de sa deuxième saison. Les livres insistent surtout sur un point : en refusant de livrer les Trois, Celebrimbor a sauvé les anneaux de Galadriel, d'Elrond et de Gandalf. <a href=\"/guides/anneaux-de-pouvoir-saison-3-ce-que-disent-les-livres/\">Ce que racontent les livres sur la saison 3</a>.",
+            ]),
+        ],
+        "related": ["/personnages/celebrimbor/", "/glossaire/anneaux-de-pouvoir/", "/guides/anneaux-de-pouvoir-saison-3-ce-que-disent-les-livres/"],
+        "sources": "Contes et légendes inachevés, « Histoire de Galadriel et de Celeborn » ; Le Silmarillion.",
+        "books": [("Contes et légendes inachevés", "contes+et+legendes+inacheves+tolkien", "Le récit de la chute de l'Eregion.")],
+    },
+    {
+        "slug": "qui-a-forge-l-anneau-unique",
+        "q": "Qui a forgé l'Anneau Unique ?",
+        "title": "Qui a forgé l'Anneau Unique ? (Tolkien)",
+        "desc": "Sauron a forgé seul l'Anneau Unique, vers l'an 1600 du Second Âge, dans le feu de la Montagne du Destin. Pourquoi, comment, et ce qu'il contient.",
+        "img": "/assets/img/lore/anneau-unique-1600.webp", "img_alt": "Sauron lève l'Anneau Unique dans le feu de la Montagne du Destin",
+        "answer": "Sauron a forgé l'Anneau Unique seul, vers l'an 1600 du Second Âge, dans le feu de la Montagne du Destin, au Mordor. Il y a versé une grande partie de sa propre puissance pour dominer les autres Anneaux de Pouvoir. C'est pourquoi l'Anneau ne peut être détruit que dans le feu où il est né.",
+        "sections": [
+            ("Pourquoi Sauron l'a forgé", [
+                "Sous le nom d'Annatar, Sauron a appris aux forgerons d'Eregion l'art des anneaux. Son but : que tous les anneaux dépendent d'un seul, le sien, pour asservir ceux qui les porteraient. <a href=\"/glossaire/anneaux-de-pouvoir/\">Lire la fiche des Anneaux de Pouvoir</a>.",
+                ("img", "forges", "Des elfes et un être lumineux forgent des anneaux dans une grande forge", "Les forges d'Eregion."),
+            ]),
+            ("Ce que contient l'Anneau", [
+                "En le forgeant, Sauron y transfère une part de sa force. Tant que l'Anneau existe, Sauron ne peut pas être entièrement détruit ; quand il le porte, son pouvoir est immense. Sur l'Anneau est gravée une inscription en Noir Parler, la langue de Sauron, écrite en lettres elfiques, qui n'apparaît que dans le feu.",
+            ]),
+            ("Le destin de l'Anneau", [
+                "Isildur le prend à Sauron en 3441, refuse de le détruire et le perd dans l'Anduin. Il passe à Déagol, à Gollum, à Bilbon, puis à Frodon, et il est détruit le 25 mars 3019 du Troisième Âge. <a href=\"/glossaire/derniere-alliance/\">La Dernière Alliance</a> et <a href=\"/histoires/gollum/\">l'histoire de Gollum</a>.",
+            ]),
+        ],
+        "related": ["/histoires/sauron/", "/glossaire/anneaux-de-pouvoir/", "/questions/pourquoi-frodon-n-a-pas-jete-l-anneau/"],
+        "sources": "Le Silmarillion, « Les Anneaux de Pouvoir et le Troisième Âge » ; Le Seigneur des Anneaux, « L'Ombre du passé ».",
+        "books": [("Le Seigneur des Anneaux", "le+seigneur+des+anneaux+tolkien+livre", "Gandalf raconte l'histoire de l'Anneau dans « L'Ombre du passé ».")],
+    },
+    {
+        "slug": "que-deviennent-les-sept-anneaux-des-nains",
+        "q": "Que deviennent les Sept Anneaux des Nains ?",
+        "title": "Que deviennent les Sept Anneaux des Nains ?",
+        "desc": "Les Sept Anneaux des Nains n'ont pas asservi leurs porteurs : quatre ont été détruits par des dragons, trois repris par Sauron. L'histoire selon Tolkien.",
+        "img": "/assets/img/lore/anneaux-sept-neuf-1600.webp", "img_alt": "Un seigneur encapuchonné tend des anneaux à des rois nains et humains",
+        "answer": "Les Sept Anneaux ont été donnés aux rois des Nains au Second Âge. Ils ne les ont pas rendus esclaves de Sauron, mais ont attisé leur amour de l'or. Quatre ont été consumés par des dragons ; les trois autres ont été repris par Sauron, le dernier en 2845 du Troisième Âge, au roi nain Thráin, prisonnier de Dol Guldur.",
+        "sections": [
+            ("Pourquoi les Nains ont résisté", [
+                "Les Nains ont été façonnés par Aulë pour être durs et têtus. Les anneaux ne pouvaient pas les rendre invisibles ni les soumettre à la volonté de Sauron. Ils allumaient seulement en eux la soif de l'or et des trésors, et donc la colère et la jalousie. <a href=\"/glossaire/valar/#aule\">Aulë et la création des Nains</a>.",
+            ]),
+            ("Le destin des Sept", [
+                "On dit que chacun des sept trésors des rois nains avait commencé par un anneau d'or. Mais les dragons convoitaient ces trésors : quatre anneaux ont été détruits dans leur feu. Sauron a récupéré les trois autres au fil des siècles.",
+                "Le dernier est celui de la lignée de Durin. Thráin, père de Thorin Écu-de-Chêne, le porte quand il est capturé et emmené à Dol Guldur, où Sauron le lui prend. Gandalf le retrouve mourant, et Thráin lui confie la carte et la clé qui serviront à Thorin dans <i>Le Hobbit</i>. <a href=\"/glossaire/gandalf/\">Lire la fiche Gandalf</a>.",
+                ("img", "gandalf-dol-guldur", "Un magicien entre dans une forteresse en ruine baignée de lumière verte", "Dol Guldur, où Thráin perd le dernier des Sept."),
+            ]),
+        ],
+        "related": ["/glossaire/anneaux-de-pouvoir/", "/questions/qui-est-durin/", "/guides/anneaux-de-pouvoir-saison-3-ce-que-disent-les-livres/"],
+        "sources": "Le Silmarillion, « Les Anneaux de Pouvoir et le Troisième Âge » ; Le Seigneur des Anneaux, appendice A, « Le peuple de Durin ».",
+        "books": [("Le Seigneur des Anneaux", "le+seigneur+des+anneaux+tolkien+livre", "L'appendice A raconte l'histoire du peuple de Durin."),
+                  ("Le Hobbit", "le+hobbit+tolkien", "Thorin, héritier de Thráin.")],
+    },
+    {
+        "slug": "qui-est-durin",
+        "q": "Qui est Durin ?",
+        "title": "Qui est Durin ? Le roi des Nains de la Moria",
+        "desc": "Durin l'Immortel est le premier des Pères des Nains, fondateur de Khazad-dûm, la Moria. Ses héritiers portent son nom, jusqu'à Durin VI, tué par le Balrog.",
+        "img": "/assets/img/lore/balrog-moria-1600.webp", "img_alt": "Des nains effrayés devant une silhouette de feu dans les profondeurs de la Moria",
+        "answer": "Durin l'Immortel est le plus ancien des sept Pères des Nains créés par Aulë. Il fonde Khazad-dûm, la Moria. Les Nains croient qu'il renaît dans certains de ses descendants, qui portent son nom : on compte sept Durin. Durin III règne au Second Âge, au temps des Anneaux ; Durin VI est tué par le Balrog en 1980 du Troisième Âge.",
+        "sections": [
+            ("Le premier des Nains", [
+                "Aulë crée en secret les sept Pères des Nains ; Ilúvatar leur donne la vie mais les fait dormir jusqu'après l'éveil des Elfes. Durin s'éveille seul au mont Gundabad. Il marche jusqu'au lac du Miroir, y voit une couronne d'étoiles se refléter au-dessus de sa tête, et fonde à côté la cité de Khazad-dûm. Il vit si longtemps qu'on l'appelle l'Immortel.",
+            ]),
+            ("Durin au Second Âge", [
+                "Au temps de l'Eregion, Khazad-dûm et le royaume des forgerons elfes sont alliés : c'est Celebrimbor qui grave les portes ouest de la Moria avec le nain Narvi. Selon les Nains, Durin III reçoit son anneau des forgerons elfes eux-mêmes, et non de Sauron. Pendant la guerre, les Nains ferment leurs portes. <a href=\"/guides/anneaux-de-pouvoir-saison-3-ce-que-disent-les-livres/\">Ce que racontent les livres sur la saison 3</a>.",
+            ]),
+            ("Le Fléau de Durin", [
+                "En 1980 du Troisième Âge, les Nains creusent trop profond à la recherche du mithril et réveillent un Balrog. Il tue le roi Durin VI, puis son fils, et les Nains fuient la Moria. On appelle ce Balrog le Fléau de Durin ; Gandalf l'affronte sur le pont de Khazad-dûm. <a href=\"/glossaire/balrogs/\">Lire la fiche des Balrogs</a>.",
+                ("img", "balrog-pont", "Un magicien lumineux face à un démon de feu sur un pont étroit", "Gandalf face au Fléau de Durin."),
+            ]),
+        ],
+        "related": ["/glossaire/balrogs/", "/questions/que-deviennent-les-sept-anneaux-des-nains/", "/glossaire/valar/"],
+        "sources": "Le Seigneur des Anneaux (« Un voyage dans le noir », appendice A) ; Le Silmarillion, « Des Aulë et Yavanna ».",
+        "books": [("Le Seigneur des Anneaux", "le+seigneur+des+anneaux+tolkien+livre", "La Moria et l'appendice sur le peuple de Durin.")],
+    },
+]

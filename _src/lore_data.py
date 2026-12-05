@@ -177,7 +177,7 @@ FICHES = [
             ]),
             ("Le destin de l'Unique", [
                 "À la fin du Second Âge, Isildur coupe l'Anneau de la main de Sauron et refuse de le détruire. Il le perd dans l'Anduin, où il reste caché près de deux mille cinq cents ans. Déagol le retrouve, Sméagol le tue pour l'avoir, puis Bilbon le gagne sous la montagne. L'histoire est racontée dans <a href=\"/histoires/gollum/\">notre récit de Gollum</a> et dans <a href=\"/histoires/sauron/\">la chronique de Sauron</a>.",
-                "En mars 3019 du Troisième Âge, l'Anneau tombe dans la Crevasse du Destin. Sauron disparaît, les Nazgûl avec lui, et les Trois perdent leur pouvoir.",
+                "En mars 3019 du Troisième Âge, l'Anneau tombe dans la Crevasse du Destin. Sauron disparaît, les Nazgûl avec lui, et les Trois perdent leur pouvoir. Vous regardez la série ? <a href=\"/guides/anneaux-de-pouvoir-saison-3-ce-que-disent-les-livres/\">Ce que racontent les livres sur la saison 3</a>.",
             ]),
         ],
         "faq": [
