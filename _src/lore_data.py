@@ -749,3 +749,10 @@ GLOSSAIRE += [
 ]
 GLOSSAIRE[:] = [(t, d, ("/glossaire/balrogs/" if t == "Balrog" else ("/glossaire/musique-des-ainur/" if t in ("Ainur", "Eru Ilúvatar") else u)),
                  ("balrog-miniature" if t == "Balrog" else ("ainur-iluvatar" if t == "Eru Ilúvatar" else im))) for t, d, u, im in GLOSSAIRE]
+
+GLOSSAIRE += [
+    ("Aragorn", "Héritier d'Isildur, rôdeur du Nord devenu roi du Gondor et de l'Arnor, époux d'Arwen.", "/genealogie/elrond-et-aragorn/", "aragorn-rodeur"),
+    ("Arwen", "Fille d'Elrond, l'Étoile du Soir, qui choisit de devenir mortelle pour épouser Aragorn.", "/questions/pourquoi-arwen-devient-mortelle/", "arwen"),
+    ("Elrond", "Fils d'Eärendil, seigneur de Fondcombe, porteur de Vilya. Il choisit le destin des Elfes.", "/genealogie/elrond-et-aragorn/", "elrond"),
+    ("Tom Bombadil", "« Le Plus Ancien », maître de la Vieille Forêt, sur qui l'Anneau n'a aucun pouvoir.", "/questions/qui-est-tom-bombadil/", "bombadil-foret"),
+]

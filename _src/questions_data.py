@@ -52,11 +52,11 @@ QUESTIONS = [
         "q": "Qui est Tom Bombadil ?",
         "title": "Qui est Tom Bombadil ? Le mystère de Tolkien",
         "desc": "Tom Bombadil, « le Plus Ancien », sur qui l'Anneau n'a aucun pouvoir. Ce que disent les livres, les hypothèses des lecteurs et ce qu'en pensait Tolkien.",
-        "img": "/assets/img/site/beleriand-1200.webp", "img_alt": "Carte peinte d'un pays de forêts et de rivières",
+        "img": "/assets/img/lore/bombadil-foret-1600.webp", "img_alt": "Un homme jovial en veste bleue et bottes jaunes chante dans une vieille forêt",
         "answer": "Tom Bombadil est un être mystérieux qui vit dans la Vieille Forêt, près de la Comté, avec son épouse Baie d'Or. Il se dit « le Plus Ancien » : il était là avant les rivières et les arbres. L'Anneau Unique n'a aucun pouvoir sur lui. Tolkien a voulu qu'il reste une énigme, et n'a jamais dit précisément ce qu'il était.",
         "sections": [
             ("Ce que racontent les livres", [
-                "Dans <i>La Communauté de l'Anneau</i>, Tom sauve deux fois les hobbits : d'abord du Vieil Homme-Saule qui les a happés, puis des Spectres des Galgals dans les Hauts des Galgals. Il passe l'Anneau à son doigt sans disparaître, et le fait disparaître lui-même en riant. Il chante sans cesse, et rien de ce qui se passe hors de son pays ne semble l'atteindre.",
+                "Dans <i>La Communauté de l'Anneau</i>, Tom sauve deux fois les hobbits : d'abord du Vieil Homme-Saule qui les a happés, puis des Spectres des Galgals dans les Hauts des Galgals. Il passe l'Anneau à son doigt sans disparaître, et le fait disparaître lui-même en riant. Il chante sans cesse, et rien de ce qui se passe hors de son pays ne semble l'atteindre.", ("img", "bombadil-maison", "Une dame blonde près de bols de nénuphars, quatre hobbits à table et un homme jovial au coin du feu", "Les hobbits chez Tom Bombadil et Baie d'Or."), 
             ]),
             ("Pourquoi ne pas lui confier l'Anneau ?", [
                 "La question est posée au Conseil d'Elrond. Gandalf répond qu'il l'accepterait si on le lui demandait, mais qu'il l'oublierait ou le jetterait : l'Anneau n'a aucune importance pour lui. Et quand Sauron aurait conquis tout le reste, Tom tomberait le dernier.",
@@ -97,18 +97,18 @@ QUESTIONS = [
         "q": "Pourquoi Arwen devient-elle mortelle ?",
         "title": "Pourquoi Arwen devient-elle mortelle ? (Tolkien)",
         "desc": "Fille d'Elrond, Arwen a le choix entre le destin des Elfes et celui des Hommes. Par amour pour Aragorn, elle choisit d'être mortelle, comme Lúthien.",
-        "img": "/assets/img/lore/gandalf-havres-1600.webp", "img_alt": "Un navire blanc aux Havres Gris au coucher du soleil",
+        "img": "/assets/img/lore/aragorn-arwen-1600.webp", "img_alt": "Un rôdeur et une elfe aux cheveux noirs se tiennent les mains sur une colline fleurie",
         "answer": "Parce qu'Arwen est une demi-elfe, comme son père Elrond : les enfants d'Elrond peuvent choisir entre le destin des Elfes et celui des Hommes. Par amour pour Aragorn, elle choisit d'être mortelle et de rester en Terre du Milieu au lieu de partir vers l'Ouest. Elle répète ainsi le choix de son ancêtre Lúthien.",
         "sections": [
             ("Le choix des Peredhil", [
-                "Les descendants de Beren et Lúthien et de Tuor et Idril ont reçu des Valar un privilège unique : choisir à quel peuple ils appartiennent. Elrond a choisi les Elfes, son frère jumeau Elros les Hommes et il est devenu le premier roi de Númenor. Les enfants d'Elrond, Elladan, Elrohir et Arwen, ont le même choix. <a href=\"/genealogie/elrond-et-aragorn/\">Voir l'arbre de la lignée d'Elrond</a>.",
+                "Les descendants de Beren et Lúthien et de Tuor et Idril ont reçu des Valar un privilège unique : choisir à quel peuple ils appartiennent. Elrond a choisi les Elfes, son frère jumeau Elros les Hommes et il est devenu le premier roi de Númenor. Les enfants d'Elrond, Elladan, Elrohir et Arwen, ont le même choix. <a href=\"/genealogie/elrond-et-aragorn/\">Voir l'arbre de la lignée d'Elrond</a>.", ("img", "elrond", "Un seigneur elfe aux cheveux noirs sur une terrasse face à une vallée de cascades", "Elrond, le père d'Arwen, à Fondcombe."), 
             ]),
             ("Le prix", [
-                "Elrond accepte l'union à une condition : Aragorn devra être roi du Gondor et de l'Arnor réunis. En choisissant les Hommes, Arwen se sépare de son père pour toujours, au-delà même de la fin du monde. Elle épouse Aragorn après la Guerre de l'Anneau.",
+                "Elrond accepte l'union à une condition : Aragorn devra être roi du Gondor et de l'Arnor réunis. En choisissant les Hommes, Arwen se sépare de son père pour toujours, au-delà même de la fin du monde. Elle épouse Aragorn après la Guerre de l'Anneau.", ("img", "aragorn-roi", "Un homme agenouillé reçoit une couronne d'argent des mains d'un magicien blanc", "Le couronnement d'Aragorn, roi du Gondor et de l'Arnor."), 
                 "Après la mort d'Aragorn, au Quatrième Âge, Arwen se retire en Lothlórien, désormais déserte, et y meurt sur la colline de Cerin Amroth, là où ils s'étaient promis l'un à l'autre.",
             ]),
             ("L'écho de Lúthien", [
-                "Arwen est appelée l'Étoile du Soir de son peuple et on dit d'elle que la beauté de Lúthien est revenue au monde. Comme Lúthien pour Beren, elle renonce à l'immortalité. <a href=\"/histoires/beren-et-luthien/\">Lire la légende de Beren et Lúthien</a>.", ("img", "earendil-ciel", "Des voyageurs contemplent un navire lumineux dans le ciel nocturne", "L'étoile d'Eärendil, l'ancêtre d'Arwen."), 
+                "Arwen est appelée l'Étoile du Soir de son peuple et on dit d'elle que la beauté de Lúthien est revenue au monde. Comme Lúthien pour Beren, elle renonce à l'immortalité. <a href=\"/histoires/beren-et-luthien/\">Lire la légende de Beren et Lúthien</a>.", ("img", "arwen", "Une elfe aux cheveux noirs sur une colline fleurie au crépuscule, l'étoile du soir dans le ciel", "Arwen, l'Étoile du Soir de son peuple."), ("img", "earendil-ciel", "Des voyageurs contemplent un navire lumineux dans le ciel nocturne", "L'étoile d'Eärendil, l'ancêtre d'Arwen."), 
             ]),
         ],
         "related": ["/histoires/beren-et-luthien/", "/genealogie/elrond-et-aragorn/", "/glossaire/numenor/"],
@@ -270,6 +270,7 @@ TREES = [
             "Eärendil, petit-fils de Turgon par sa mère Idril, est le père d'Elrond et d'Elros : la lignée de Finwë rejoint celle des rois des Hommes. Suite dans <a href=\"/genealogie/elrond-et-aragorn/\">l'arbre d'Elrond à Aragorn</a>.",
         ],
         "sources": "Le Silmarillion, chapitre 5 et tableaux généalogiques ; Contes et légendes inachevés.",
+        "og": "feanor-forge", "imgs": [("feanor-forge", "Fëanor, fils aîné de Finwë"), ("fingolfin", "Fingolfin face à Morgoth"), ("gondolin-idril-earendil", "Idril, petite-fille de Fingolfin, et le petit Eärendil")],
     },
     {
         "slug": "elrond-et-aragorn",
@@ -312,5 +313,6 @@ TREES = [
             "Par sa mère Celebrían, Arwen est la petite-fille de Galadriel. Par Lúthien, toute cette lignée descend aussi de la Maia Melian. <a href=\"/genealogie/maison-de-finwe/\">Voir l'arbre de la maison de Finwë</a>.",
         ],
         "sources": "Le Silmarillion ; Le Seigneur des Anneaux, appendice A ; Contes et légendes inachevés.",
+        "og": "aragorn-arwen", "imgs": [("elrond", "Elrond, fils d'Eärendil"), ("arwen", "Arwen, fille d'Elrond"), ("aragorn-rodeur", "Aragorn, héritier d'Isildur"), ("aragorn-roi", "Le couronnement d'Aragorn")],
     },
 ]

@@ -1085,6 +1085,7 @@ def tree_page(t):
 </figure>
 <div class="plain qpage">
   <div class="prose"><h2>À retenir</h2>{''.join(f"<p>{n}</p>" for n in t['notes'])}
+  {''.join(lore_fig(n, c, c) for n, c in t.get("imgs", []))}
   <h2>Les personnes de l'arbre</h2><ul class="people">{people}</ul></div>
   <p class="sources small">Sources : {html.escape(t['sources'])}</p>
 </div>
@@ -1109,7 +1110,7 @@ def build_og():
     for q in QUESTIONS:
         add(f"/questions/{q['slug']}/", q["img"], q["q"], "La réponse d'après les livres")
     for t in TREES:
-        add(f"/genealogie/{t['slug']}/", "/assets/img/site/beleriand-2400.webp", t["h1"], t["h1_sub"])
+        add(f"/genealogie/{t['slug']}/", LORE_DIR + t.get("og", "x") + "-1600.webp" if t.get("og") else "/assets/img/site/beleriand-2400.webp", t["h1"], t["h1_sub"])
     add("/glossaire/", LORE_DIR + "morgoth-silmarils-1600.webp", "Glossaire de Tolkien", "Les noms du Silmarillion et du Seigneur des Anneaux")
     add("/chronologie-des-ages/", "/assets/img/site/beleriand-2400.webp", "La chronologie des Âges", "Des Arbres de Valinor à la fin de l'Anneau")
     add("/questions/", LORE_DIR + "ainur-vision-1600.webp", "Les questions sur Tolkien", "Des réponses courtes, d'après les livres")
