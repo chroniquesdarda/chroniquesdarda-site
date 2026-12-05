@@ -275,3 +275,5 @@ figure.tall img{width:100%;height:auto}
 .t-node.link .t-name{fill:var(--gold)}
 .t-sub{fill:var(--mist);font-family:'EB Garamond',serif;font-style:italic;font-size:12.5px;text-anchor:middle}
 .people li{margin:.4rem 0}
+.cols{columns:2 14rem;padding-left:1.1rem}
+.cols li{margin:.3rem 0}

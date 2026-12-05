@@ -38,6 +38,22 @@ Chaque récit commence par un résumé « L'essentiel », puis suit l'histoire c
 - [Qui est Glorfindel ?](https://chroniquesdarda.fr/questions/qui-est-glorfindel/): Glorfindel meurt à la chute de Gondolin en tuant un Balrog, puis réapparaît à Fondcombe des milliers d'années plus tard. L'explication de Tolkien.
 - [Pourquoi Frodon n'a-t-il pas jeté l'Anneau ?](https://chroniquesdarda.fr/questions/pourquoi-frodon-n-a-pas-jete-l-anneau/): Au bord de la Crevasse du Destin, Frodon refuse de détruire l'Anneau. Pour Tolkien, aucun être n'aurait pu le faire : ce n'est pas un échec de Frodon.
 
+## Personnages
+- [Qui est Finwë ?](https://chroniquesdarda.fr/personnages/finwe/): premier roi des Noldor.
+- [Qui est Fingolfin ?](https://chroniquesdarda.fr/personnages/fingolfin/): Haut-Roi des Noldor.
+- [Qui est Finarfin ?](https://chroniquesdarda.fr/personnages/finarfin/): roi des Noldor restés à Valinor.
+- [Qui est Fingon ?](https://chroniquesdarda.fr/personnages/fingon/): Haut-Roi des Noldor, dit le Vaillant.
+- [Qui est Turgon ?](https://chroniquesdarda.fr/personnages/turgon/): roi de Gondolin.
+- [Qui est Finrod Felagund ?](https://chroniquesdarda.fr/personnages/finrod/): roi de Nargothrond.
+- [Qui est Celebrimbor ?](https://chroniquesdarda.fr/personnages/celebrimbor/): forgeron des Trois Anneaux.
+- [Qui est Idril ?](https://chroniquesdarda.fr/personnages/idril/): fille de Turgon, mère d'Eärendil.
+- [Qui est Tuor ?](https://chroniquesdarda.fr/personnages/tuor/): messager d'Ulmo, père d'Eärendil.
+- [Qui est Dior ?](https://chroniquesdarda.fr/personnages/dior/): fils de Beren et Lúthien, roi de Doriath.
+- [Qui est Elwing ?](https://chroniquesdarda.fr/personnages/elwing/): épouse d'Eärendil, gardienne du Silmaril.
+- [Qui est Elros ?](https://chroniquesdarda.fr/personnages/elros/): premier roi de Númenor.
+- [Qui est Elrond ?](https://chroniquesdarda.fr/personnages/elrond/): seigneur de Fondcombe.
+- [Qui est Aragorn ?](https://chroniquesdarda.fr/personnages/aragorn/): héritier d'Isildur, roi du Gondor et de l'Arnor.
+
 ## Arbres généalogiques
 - [La maison de Finwë](https://chroniquesdarda.fr/genealogie/maison-de-finwe/): L'arbre généalogique des Noldor : Finwë, ses fils Fëanor, Fingolfin et Finarfin, et leurs descendants, de Galadriel à Eärendil.
 - [D'Elrond à Aragorn](https://chroniquesdarda.fr/genealogie/elrond-et-aragorn/): Comment Aragorn et Arwen sont-ils liés ? L'arbre de Beren et Lúthien à Elrond et Elros, puis des rois de Númenor jusqu'à Aragorn et Eldarion.
