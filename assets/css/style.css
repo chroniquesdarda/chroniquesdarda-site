@@ -246,3 +246,32 @@ figure.tall img{width:100%;height:auto}
 .crumbs a{color:var(--mist);text-decoration:none}
 .crumbs a:hover{color:var(--gold);text-decoration:underline}
 .crumbs [aria-current]{color:var(--parch)}
+
+/* pages questions */
+.qpage{max-width:44rem}
+.answer{border-left:3px solid var(--gold);background:rgba(18,51,73,.55);padding:1rem 1.3rem;margin:1.4rem 0 1.8rem;font-size:1.22rem;line-height:1.55}
+.answer p{margin:0}
+.answer .answer-k{font-family:var(--display);color:var(--gold);font-size:1rem;margin-bottom:.4rem}
+.q-img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:2px;margin:0 0 1.5rem}
+.qpage .prose{padding:0;max-width:none}
+.rel ul,.qlist{list-style:none;padding:0;margin:0}
+.rel li{margin:.45rem 0}
+.qlist li{padding:.9rem 0;border-bottom:1px solid rgba(169,188,198,.15)}
+.qlist a{font-family:var(--display);font-weight:600;font-size:1.15rem;text-decoration:none}
+.qlist p{margin:.3rem 0 0;color:var(--mist)}
+
+/* arbres */
+.tree{max-width:72rem;margin:1rem auto 2rem;padding:0 clamp(1rem,3vw,2rem)}
+.tree-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid rgba(169,188,198,.15);border-radius:3px;background:rgba(6,25,42,.6)}
+.tree-svg{display:block;width:100%;min-width:760px;height:auto}
+.tree figcaption{color:var(--mist);font-size:.95rem;margin-top:.6rem}
+.t-line{fill:none;stroke:var(--mist);stroke-width:1.5;opacity:.7}
+.t-line.dash{stroke-dasharray:6 5}
+.t-union{stroke:var(--gold-dim);stroke-width:2}
+.t-node rect{fill:var(--tide);stroke:rgba(169,188,198,.35);stroke-width:1}
+.t-node.link rect{stroke:var(--gold);stroke-width:1.5}
+.t-node.link:hover rect,.t-node.link:focus rect{fill:#1a4560}
+.t-name{fill:var(--parch);font-family:Cinzel,serif;font-weight:600;font-size:15px;text-anchor:middle}
+.t-node.link .t-name{fill:var(--gold)}
+.t-sub{fill:var(--mist);font-family:'EB Garamond',serif;font-style:italic;font-size:12.5px;text-anchor:middle}
+.people li{margin:.4rem 0}

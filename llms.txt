@@ -22,6 +22,22 @@ Chaque récit commence par un résumé « L'essentiel », puis suit l'histoire c
 - [Saroumane](https://chroniquesdarda.fr/glossaire/saroumane/): L'histoire de Saroumane selon Tolkien : chef des Istari et du Conseil Blanc, seigneur d'Orthanc, piégé par le palantír, traître à Gandalf, vaincu par les Ents, et sa fin misérable dans la Comté.
 - [La Dernière Alliance](https://chroniquesdarda.fr/glossaire/derniere-alliance/): La Dernière Alliance selon Tolkien : Gil-galad et Élendil contre Sauron, la bataille de Dagorlad, le siège de Barad-dûr, le duel final, Isildur et l'Anneau, et le désastre des Champs aux Iris.
 
+## Questions fréquentes sur Tolkien
+- [Pourquoi les aigles n'ont-ils pas emmené Frodon au Mordor ?](https://chroniquesdarda.fr/questions/pourquoi-les-aigles-n-ont-pas-emmene-frodon/): La vraie réponse, d'après les livres de Tolkien : les Aigles ne sont pas des montures, Sauron surveille le ciel, et la quête ne pouvait réussir qu'en secret.
+- [Quelle différence entre Sauron et Morgoth ?](https://chroniquesdarda.fr/questions/difference-entre-sauron-et-morgoth/): Morgoth est le premier Seigneur des Ténèbres, l'égal des Valar. Sauron est son ancien lieutenant, un Maia moins puissant. La différence expliquée simplement.
+- [Qui est Tom Bombadil ?](https://chroniquesdarda.fr/questions/qui-est-tom-bombadil/): Tom Bombadil, « le Plus Ancien », sur qui l'Anneau n'a aucun pouvoir. Ce que disent les livres, les hypothèses des lecteurs et ce qu'en pensait Tolkien.
+- [Les Balrogs ont-ils des ailes ?](https://chroniquesdarda.fr/questions/les-balrogs-ont-ils-des-ailes/): Le débat le plus célèbre des lecteurs de Tolkien. Ce que dit exactement le texte sur le Balrog de la Moria, et pourquoi la question n'est pas tranchée.
+- [Pourquoi Arwen devient-elle mortelle ?](https://chroniquesdarda.fr/questions/pourquoi-arwen-devient-mortelle/): Fille d'Elrond, Arwen a le choix entre le destin des Elfes et celui des Hommes. Par amour pour Aragorn, elle choisit d'être mortelle, comme Lúthien.
+- [Gandalf est-il un dieu ?](https://chroniquesdarda.fr/questions/gandalf-est-il-un-dieu/): Non : Gandalf est un Maia, un esprit au service des Valar, envoyé sous forme humaine. Ce que cela signifie, et pourquoi il ne peut pas tout faire.
+- [Qui sont les Valar ?](https://chroniquesdarda.fr/questions/qui-sont-les-valar/): Les Valar sont les quatorze puissances qui gouvernent le monde de Tolkien : Manwë, Varda, Ulmo, Aulë, Yavanna, Mandos… Qui ils sont et ce qu'ils font.
+- [Pourquoi les Elfes partent-ils vers l'Ouest ?](https://chroniquesdarda.fr/questions/pourquoi-les-elfes-partent-vers-l-ouest/): À la fin du Seigneur des Anneaux, les Elfes partent des Havres Gris vers Valinor. Le déclin de leur temps, l'appel de la mer et la fin des Trois Anneaux.
+- [Qui est Glorfindel ?](https://chroniquesdarda.fr/questions/qui-est-glorfindel/): Glorfindel meurt à la chute de Gondolin en tuant un Balrog, puis réapparaît à Fondcombe des milliers d'années plus tard. L'explication de Tolkien.
+- [Pourquoi Frodon n'a-t-il pas jeté l'Anneau ?](https://chroniquesdarda.fr/questions/pourquoi-frodon-n-a-pas-jete-l-anneau/): Au bord de la Crevasse du Destin, Frodon refuse de détruire l'Anneau. Pour Tolkien, aucun être n'aurait pu le faire : ce n'est pas un échec de Frodon.
+
+## Arbres généalogiques
+- [La maison de Finwë](https://chroniquesdarda.fr/genealogie/maison-de-finwe/): L'arbre généalogique des Noldor : Finwë, ses fils Fëanor, Fingolfin et Finarfin, et leurs descendants, de Galadriel à Eärendil.
+- [D'Elrond à Aragorn](https://chroniquesdarda.fr/genealogie/elrond-et-aragorn/): Comment Aragorn et Arwen sont-ils liés ? L'arbre de Beren et Lúthien à Elrond et Elros, puis des rois de Númenor jusqu'à Aragorn et Eldarion.
+
 ## Guides
 - [Par où commencer Tolkien ? L'ordre de lecture conseillé](https://chroniquesdarda.fr/guides/par-ou-commencer-tolkien/): quel livre de Tolkien lire en premier, l'ordre conseillé et les traductions françaises.
 - [Chronologie des Âges](https://chroniquesdarda.fr/chronologie-des-ages/): les dates clés des Années des Arbres au Troisième Âge.

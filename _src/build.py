@@ -315,7 +315,7 @@ def head(title, desc, path, image, extra=""):
     <a href="/#recits">Les récits</a>
     <a href="/glossaire/">Glossaire</a>
     <a href="/chronologie-des-ages/">Chronologie</a>
-    <a href="/guides/par-ou-commencer-tolkien/">Par où commencer</a>
+    <a href="/questions/">Questions</a>
   </nav>
 </header>
 """
@@ -336,7 +336,10 @@ def foot():
     <nav class="foot-col" aria-label="Comprendre Tolkien"><p class="foot-h">Comprendre Tolkien</p><ul>
       <li><a href="/guides/par-ou-commencer-tolkien/">Par où commencer Tolkien</a></li>
       <li><a href="/chronologie-des-ages/">Chronologie des Âges</a></li>
-      <li><a href="/glossaire/">Glossaire</a></li>{fic}</ul></nav>
+      <li><a href="/glossaire/">Glossaire</a></li>
+      <li><a href="/questions/">Les questions sur Tolkien</a></li>
+      <li><a href="/genealogie/maison-de-finwe/">Arbre de la maison de Finwë</a></li>
+      <li><a href="/genealogie/elrond-et-aragorn/">Arbre d'Elrond à Aragorn</a></li>{fic}</ul></nav>
     <nav class="foot-col" aria-label="La chaîne"><p class="foot-h">Nous suivre</p><ul>
       <li><a href="{YT}" rel="noopener">YouTube</a></li>
       <li><a href="https://www.tiktok.com/@chroniquesdarda" rel="noopener">TikTok</a></li>
@@ -434,6 +437,43 @@ def route_map(key):
 </figure>"""
 
 
+AUTOLINK = [
+    ("Anneaux de Pouvoir", "/glossaire/anneaux-de-pouvoir/"), ("Dernière Alliance", "/glossaire/derniere-alliance/"),
+    ("Silmarils", "/glossaire/silmarils/"), ("Silmaril", "/glossaire/silmarils/"), ("Morgoth", "/glossaire/morgoth/"),
+    ("Fëanor", "/glossaire/feanor/"), ("Númenor", "/glossaire/numenor/"), ("Nazgûl", "/glossaire/nazgul/"),
+    ("Gandalf", "/glossaire/gandalf/"), ("Saroumane", "/glossaire/saroumane/"), ("Valar", "/questions/qui-sont-les-valar/"),
+    ("Gollum", "/histoires/gollum/"), ("Galadriel", "/histoires/galadriel/"), ("Lúthien", "/histoires/beren-et-luthien/"),
+    ("Sauron", "/histoires/sauron/"), ("Glorfindel", "/questions/qui-est-glorfindel/"), ("Arwen", "/questions/pourquoi-arwen-devient-mortelle/"),
+]
+
+
+def autolink(paras, self_path):
+    """Relie la première mention de chaque nom à sa fiche (une seule fois par page, jamais vers la page elle-même)."""
+    done = {self_path}
+    for term, url in AUTOLINK:
+        if url in done:
+            continue
+        for i, p in enumerate(paras):
+            if not p.startswith("<p>"):
+                continue
+            # découpe hors balises et hors liens existants
+            parts = re.split(r"(<a [^>]*>.*?</a>|<[^>]+>)", p)
+            hit = False
+            for j, part in enumerate(parts):
+                if part.startswith("<"):
+                    continue
+                m = re.search(r"(?<![\wÀ-ÿ])" + re.escape(term) + r"(?![\wÀ-ÿ])", part)
+                if m:
+                    parts[j] = part[:m.start()] + f'<a href="{url}">{term}</a>' + part[m.end():]
+                    hit = True
+                    break
+            if hit:
+                paras[i] = "".join(parts)
+                done.add(url)
+                break
+    return paras
+
+
 def render_body(story):
     src = open(os.path.join(ROOT, "_src", story["src"]), encoding="utf-8").read()
     out, toc, first = [], [], True
@@ -453,6 +493,7 @@ def render_body(story):
             out.append(f'<p class="ask">{para(b[2:])}</p>')
         else:
             out.append(f"<p>{para(b)}</p>")
+    out = autolink(out, f"/histoires/{story['slug']}/")
     return "\n".join(out), toc
 
 
@@ -708,6 +749,9 @@ def llms():
         if st.get("slug"):
             lines.append(f"- [{st['title']}]({SITE}/histoires/{st['slug']}/): {st['description']}")
     lines += ["", "## Fiches du glossaire"] + [f"- [{f['name']}]({SITE}/glossaire/{f['slug']}/): {f['description']}" for f in FICHES]
+    from questions_data import QUESTIONS as _Q, TREES as _T
+    lines += ["", "## Questions fréquentes sur Tolkien"] + [f"- [{q['q']}]({SITE}/questions/{q['slug']}/): {q['desc']}" for q in _Q]
+    lines += ["", "## Arbres généalogiques"] + [f"- [{t['h1']}]({SITE}/genealogie/{t['slug']}/): {t['desc']}" for t in _T]
     lines += ["", "## Guides", f"- [Par où commencer Tolkien ? L'ordre de lecture conseillé]({SITE}/guides/par-ou-commencer-tolkien/): quel livre de Tolkien lire en premier, l'ordre conseillé et les traductions françaises.",
               f"- [Chronologie des Âges]({SITE}/chronologie-des-ages/): les dates clés des Années des Arbres au Troisième Âge.",
               f"- [Glossaire de Tolkien]({SITE}/glossaire/): définitions courtes des noms de l'univers de Tolkien (Valar, Noldor, Silmarils, Nazgûl…).",
@@ -725,7 +769,8 @@ def write(path, content):
 
 def sitemap():
     urls = (["/", "/guides/par-ou-commencer-tolkien/", "/chronologie-des-ages/", "/glossaire/"] + [f"/histoires/{s['slug']}/" for s in STORIES if s.get("slug")]
-            + [f"/glossaire/{f['slug']}/" for f in FICHES] + ["/a-propos/", "/mentions-legales/"])
+            + [f"/glossaire/{f['slug']}/" for f in FICHES] + ["/questions/"] + [f"/questions/{q['slug']}/" for q in QUESTIONS]
+            + [f"/genealogie/{t['slug']}/" for t in TREES] + ["/a-propos/", "/mentions-legales/"])
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
     for u in urls:
         p = os.path.join(ROOT, u.strip("/"), "index.html") if u != "/" else os.path.join(ROOT, "index.html")
@@ -778,6 +823,7 @@ def fiche(f):
                 imgs.append({"@type": "ImageObject", "url": SITE + LORE_DIR + b[1] + "-1600.webp", "caption": b[3]})
             else:
                 body.append(f"<p>{b}</p>")
+    body = autolink(body, path)
     toc.append('<li><a href="#faq">Questions fréquentes</a></li>')
     art = {"@context": "https://schema.org", "@type": "Article", "headline": f["seo_title"], "description": f["description"], "image": imgs,
            "inLanguage": "fr", "datePublished": DATE_BUILD, "dateModified": DATE_BUILD, "author": {"@id": SITE + "/#org"},
@@ -891,6 +937,147 @@ def chrono():
     page += foot()
     write(path, page)
 
+# ---------------------------------------------------------------- questions et arbres
+from questions_data import QUESTIONS, TREES
+
+
+def title_of(url):
+    for q in QUESTIONS:
+        if url == f"/questions/{q['slug']}/":
+            return q["q"]
+    for t in TREES:
+        if url == f"/genealogie/{t['slug']}/":
+            return t["h1"] + " : " + t["h1_sub"]
+    for f in FICHES:
+        if url == f"/glossaire/{f['slug']}/":
+            return f["name"]
+    for st in STORIES:
+        if st.get("slug") and url == f"/histoires/{st['slug']}/":
+            return st["title"] + " : le récit complet"
+    return {"/glossaire/": "Le glossaire de Tolkien", "/chronologie-des-ages/": "La chronologie des Âges"}.get(url, url)
+
+
+def question(q):
+    path = f"/questions/{q['slug']}/"
+    secs = []
+    for h, ps in q["sections"]:
+        secs.append(f"<h2>{html.escape(h)}</h2>" + "".join(f"<p>{x}</p>" for x in ps))
+    rel = "".join(f'<li><a href="{u}">{html.escape(title_of(u))}</a></li>' for u in q["related"])
+    books = "".join(f'<li><a href="{amazon(b)}" rel="sponsored noopener">{html.escape(n)}</a><span>{html.escape(w)}</span></li>' for n, b, w in q["books"])
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": q["q"], "description": q["desc"], "inLanguage": "fr",
+           "image": SITE + q["img"], "datePublished": DATE_BUILD, "dateModified": DATE_BUILD,
+           "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": SITE + path}
+    faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": strip_tags(q["answer"])}}]}
+    extra = ld(art) + ld(faq) + crumbs([("Accueil", "/"), ("Questions", "/questions/"), (q["q"], path)])
+    META[path] = (q["title"], q["desc"])
+    page = head(q["title"], q["desc"], path, q["img"], extra)
+    page += f"""<main id="contenu" class="guide">
+<article class="plain qpage">
+  {crumbs_nav([("Accueil", "/"), ("Questions", "/questions/"), (q["q"], path)])}
+  <h1>{html.escape(q['q'])}</h1>
+  <div class="answer"><p class="answer-k">La réponse courte</p><p>{q['answer']}</p></div>
+  <img class="q-img" src="{q['img']}" width="1600" height="900" alt="{html.escape(q['img_alt'])}" loading="lazy" decoding="async">
+  <div class="prose">{''.join(secs)}</div>
+  <aside class="books" aria-labelledby="books-t">
+    <h2 id="books-t">Où le lire chez Tolkien ?</h2>
+    <ul>{books}</ul>
+    <p class="small">Liens affiliés Amazon : la chaîne touche une petite commission, sans surcoût pour vous.</p>
+    <p class="sources small">Sources : {html.escape(q['sources'])}</p>
+  </aside>
+  <nav class="rel" aria-labelledby="rel-t"><h2 id="rel-t">Pour aller plus loin</h2><ul>{rel}<li><a href="/questions/">Toutes les questions sur Tolkien</a></li></ul></nav>
+</article>
+{newsletter('question')}
+</main>
+"""
+    page += foot()
+    write(path, page)
+
+
+def questions_hub():
+    path = "/questions/"
+    title = "Les questions sur Tolkien, réponses d'après les livres"
+    desc = "Les questions que tout le monde se pose sur Tolkien, avec des réponses courtes et sourcées : les aigles, Tom Bombadil, les Balrogs, Arwen, Gandalf, les Valar…"
+    items = "".join(f'<li><a href="/questions/{q["slug"]}/">{html.escape(q["q"])}</a><p>{strip_tags(q["answer"]).split(". ")[0]}.</p></li>' for q in QUESTIONS)
+    trees = "".join(f'<li><a href="/genealogie/{t["slug"]}/">{html.escape(t["h1"])}</a><p>{html.escape(t["h1_sub"].capitalize())}.</p></li>' for t in TREES)
+    lst = {"@context": "https://schema.org", "@type": "ItemList", "name": "Questions sur Tolkien",
+           "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/questions/{q['slug']}/", "name": q["q"]} for i, q in enumerate(QUESTIONS)]}
+    extra = ld(lst) + crumbs([("Accueil", "/"), ("Questions", path)])
+    META[path] = (title, desc)
+    page = head(title, desc, path, "/assets/img/site/beleriand-1200.webp", extra)
+    page += f"""<main id="contenu" class="guide">
+<div class="plain">
+  {crumbs_nav([("Accueil", "/"), ("Questions", path)])}
+  <h1>Les questions sur Tolkien<span class="h1-sub">des réponses courtes, d'après les livres</span></h1>
+  <p class="lede-plain">Chaque page commence par la réponse en quelques lignes, puis donne le détail et les sources. Une question manque ? Posez-la en commentaire sur <a href="{YT}" rel="noopener">la chaîne YouTube</a>.</p>
+  <h2>Les questions</h2>
+  <ul class="qlist">{items}</ul>
+  <h2>Les arbres généalogiques</h2>
+  <ul class="qlist">{trees}</ul>
+</div>
+{newsletter('questions')}
+</main>
+"""
+    page += foot()
+    write(path, page)
+
+
+def tree_svg(t):
+    W, H = t["w"], t["h"]
+    nw, nh = 170, 54
+    out = [f'<svg class="tree-svg" viewBox="0 0 {W} {H + 20}" role="img" aria-labelledby="tree-t tree-d" xmlns="http://www.w3.org/2000/svg">',
+           f'<title id="tree-t">{html.escape(t["h1"])}</title><desc id="tree-d">{html.escape(strip_tags(t["answer"]))}</desc>']
+    N = t["nodes"]
+    for a, b, kind in t["links"]:
+        _, _, x1, y1, _ = N[a]; _, _, x2, y2, _ = N[b]
+        if kind == "union":
+            out.append(f'<line class="t-union" x1="{x1}" y1="{y1 + nh / 2}" x2="{x2}" y2="{y2 + nh / 2}"/>')
+        else:
+            my = (y1 + nh + y2) / 2
+            cls = "t-line dash" if kind == "lignee" else "t-line"
+            out.append(f'<path class="{cls}" d="M{x1} {y1 + nh} V{my} H{x2} V{y2}"/>')
+    for k, (lab, sub, x, y, url) in N.items():
+        box = (f'<rect x="{x - nw / 2}" y="{y}" width="{nw}" height="{nh}" rx="3"/>'
+               f'<text class="t-name" x="{x}" y="{y + 22}">{html.escape(lab)}</text>'
+               f'<text class="t-sub" x="{x}" y="{y + 41}">{html.escape(sub if len(sub) <= 30 else sub[:28] + "…")}</text>')
+        if url:
+            out.append(f'<a class="t-node link" href="{url}">{box}</a>')
+        else:
+            out.append(f'<g class="t-node">{box}</g>')
+    out.append("</svg>")
+    return "".join(out)
+
+
+def tree_page(t):
+    path = f"/genealogie/{t['slug']}/"
+    people = "".join(f'<li><b>{html.escape(l)}</b> : {html.escape(s)}' + (f' (<a href="{u}">en savoir plus</a>)' if u else "") + "</li>" for l, s, _, _, u in t["nodes"].values())
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": t["title"], "description": t["desc"], "inLanguage": "fr",
+           "datePublished": DATE_BUILD, "dateModified": DATE_BUILD, "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"},
+           "mainEntityOfPage": SITE + path, "image": SITE + "/assets/img/site/beleriand-1200.webp"}
+    extra = ld(art) + crumbs([("Accueil", "/"), ("Questions", "/questions/"), (t["h1"], path)])
+    META[path] = (t["title_tag"], t["desc"])
+    page = head(t["title_tag"], t["desc"], path, "/assets/img/site/beleriand-1200.webp", extra)
+    page += f"""<main id="contenu" class="guide">
+<article class="plain qpage tree-page">
+  {crumbs_nav([("Accueil", "/"), ("Questions", "/questions/"), (t["h1"], path)])}
+  <h1>{html.escape(t['h1'])}<span class="h1-sub">{html.escape(t['h1_sub'])}</span></h1>
+  <div class="answer"><p class="answer-k">En bref</p><p>{t['answer']}</p></div>
+</article>
+<figure class="tree" aria-label="Arbre généalogique">
+  <div class="tree-scroll">{tree_svg(t)}</div>
+  <figcaption>Trait plein : parent et enfant. Trait horizontal : union. Les cases dorées mènent au récit ou à la fiche.</figcaption>
+</figure>
+<div class="plain qpage">
+  <div class="prose"><h2>À retenir</h2>{''.join(f"<p>{n}</p>" for n in t['notes'])}
+  <h2>Les personnes de l'arbre</h2><ul class="people">{people}</ul></div>
+  <p class="sources small">Sources : {html.escape(t['sources'])}</p>
+</div>
+{newsletter('genealogie')}
+</main>
+"""
+    page += foot()
+    write(path, page)
+
 
 if __name__ == "__main__":
     home()
@@ -912,6 +1099,11 @@ if __name__ == "__main__":
         fiche(f)
     glossaire()
     chrono()
+    for q in QUESTIONS:
+        question(q)
+    questions_hub()
+    for t in TREES:
+        tree_page(t)
     about()
     llms()
     sitemap()
