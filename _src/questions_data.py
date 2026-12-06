@@ -319,6 +319,73 @@ TREES = [
 
 QUESTIONS += [
     {
+        "slug": "le-silmarillion-resume-chapitre-par-chapitre", "base": "/guides/",
+        "q": "Le Silmarillion résumé chapitre par chapitre",
+        "title": "Le Silmarillion : résumé chapitre par chapitre",
+        "desc": "Le Silmarillion résumé chapitre par chapitre : la Musique des Ainur, les Valar, Fëanor et les Silmarils, Beren et Lúthien, Húrin, Gondolin et Númenor.",
+        "img": "/assets/img/lore/feanor-silmarils-1600.webp", "img_alt": "Fëanor tient les trois Silmarils qui brillent de la lumière des Arbres",
+        "answer": "Le Silmarillion raconte l'histoire du monde de Tolkien avant le Seigneur des Anneaux, de sa création jusqu'à la fin du Second Âge. Il compte cinq parties : l'Ainulindalë (la création par la musique), le Valaquenta (les Valar et les Maiar), le Quenta Silmarillion (24 chapitres sur la guerre des Elfes contre Morgoth pour reprendre les Silmarils), l'Akallabêth (la chute de Númenor) et « Les Anneaux de Pouvoir et le Troisième Âge ».",
+        "sections": [
+            ("Avant de commencer : comment lire le Silmarillion", [
+                "Le livre a été publié en 1977, quatre ans après la mort de Tolkien, par son fils Christopher, à partir de textes écrits pendant près de soixante ans. Ce n'est pas un roman mais une chronique : beaucoup de noms, peu de dialogues. La bonne méthode est de lire d'abord les grands récits (Beren et Lúthien, Túrin, Gondolin), puis le livre en entier. Gardez à portée <a href=\"/glossaire/\">le glossaire</a>, <a href=\"/chronologie-des-ages/\">la chronologie</a> et <a href=\"/genealogie/maison-de-finwe/\">l'arbre de la maison de Finwë</a>.",
+            ]),
+            ("Ainulindalë : la Musique des Ainur", [
+                "Eru Ilúvatar, le Dieu unique, crée les Ainur, des esprits, et leur propose un grand thème musical. Melkor, le plus puissant d'entre eux, y introduit sa propre discorde. Ilúvatar montre aux Ainur la vision du monde né de leur musique, puis lui donne l'existence : c'est Eä, le Monde qui est. Certains Ainur choisissent d'y descendre pour le façonner. <a href=\"/glossaire/musique-des-ainur/\">Lire la fiche de la Musique des Ainur</a>.",
+                ("img", "ainur-chant", "Des esprits de lumière chantent dans le vide autour d'une clarté", "La Musique des Ainur."),
+            ]),
+            ("Valaquenta : les Valar et les Maiar", [
+                "Cette courte partie présente les Ainur venus dans le monde. Les plus puissants sont les Valar : Manwë, roi d'Arda, Varda, qui allume les étoiles, Ulmo, seigneur des eaux, Aulë le forgeron, Yavanna, Mandos, Nienna, Oromë et les autres. Les Maiar sont des esprits moins puissants qui les servent : Eönwë, Ossë, Melian, Olórin (le futur Gandalf), mais aussi Sauron et les Balrogs, passés à Melkor. <a href=\"/glossaire/valar/\">Les Valar</a> et <a href=\"/glossaire/maiar/\">les Maiar</a>.",
+            ]),
+            ("Quenta Silmarillion, chapitres 1 à 6 : de la création aux Elfes", [
+                "<strong>Chapitre 1, le commencement des jours.</strong> Les Valar façonnent la Terre, que Melkor ne cesse d'abîmer. Ils créent deux grandes Lampes ; Melkor les renverse. Les Valar se retirent alors à l'ouest, en Valinor, où Yavanna fait naître les Deux Arbres, Telperion d'argent et Laurelin d'or.",
+                "<strong>Chapitre 2, Aulë et Yavanna.</strong> Impatient, Aulë fabrique en secret les sept pères des Nains. Ilúvatar leur accorde la vie, mais ils devront dormir jusqu'à l'éveil des Elfes. Yavanna obtient que les forêts aient leurs gardiens : les Ents.",
+                "<strong>Chapitre 3, l'éveil des Elfes et la captivité de Melkor.</strong> Les Elfes s'éveillent sous les étoiles, au bord du lac de Cuiviénen. Pour les protéger, les Valar font la guerre à Melkor, le capturent et l'enchaînent trois âges à Mandos. Ils invitent les Elfes à venir en Valinor : c'est la Grande Marche.",
+                "<strong>Chapitre 4, Thingol et Melian.</strong> Elwë, l'un des chefs des Elfes, rencontre dans une forêt Melian, une Maia. Il reste avec elle et ne rejoint jamais Valinor. Il devient Thingol, roi des Elfes gris de Doriath. Leur fille sera Lúthien.",
+                "<strong>Chapitre 5, Eldamar et les princes des Elfes.</strong> Trois peuples arrivent en Valinor : les Vanyar, les Noldor de Finwë et les Teleri, qui bâtissent la cité portuaire d'Alqualondë. Finwë a trois fils : Fëanor, Fingolfin et Finarfin.",
+                "<strong>Chapitre 6, Fëanor et la libération de Melkor.</strong> Fëanor est le plus doué des Noldor. Melkor, libéré après sa peine, feint le repentir et sème la discorde entre les fils de Finwë. <a href=\"/glossaire/feanor/\">Lire la fiche de Fëanor</a>.",
+                ("img", "morgoth-arbres", "Une ombre géante s'abat sur deux arbres de lumière", "Morgoth et les Deux Arbres."),
+            ]),
+            ("Chapitres 7 à 12 : les Silmarils et la fuite des Noldor", [
+                "<strong>Chapitre 7, les Silmarils et la révolte des Noldor.</strong> Fëanor forge les trois Silmarils, des joyaux qui renferment la lumière des Deux Arbres. Melkor attise sa jalousie ; Fëanor menace son demi-frère Fingolfin et est banni. <a href=\"/glossaire/silmarils/\">Lire la fiche des Silmarils</a>.",
+                "<strong>Chapitre 8, l'obscurcissement de Valinor.</strong> Avec l'araignée Ungoliant, Melkor détruit les Deux Arbres. Le monde tombe dans le noir.",
+                "<strong>Chapitre 9, la fuite des Noldor.</strong> Melkor tue Finwë et vole les Silmarils. Fëanor le nomme Morgoth, « le Noir Ennemi de la Terre », et prête avec ses sept fils un serment terrible : reprendre les Silmarils à quiconque les détiendra. Pour avoir des navires, les Noldor massacrent les Teleri à Alqualondë. Mandos les maudit. Fëanor brûle ensuite les navires à Losgar et abandonne Fingolfin, qui traverse les glaces du nord. <a href=\"/glossaire/morgoth/\">Lire la fiche de Morgoth</a>.",
+                "<strong>Chapitre 10, les Sindar.</strong> Pendant ce temps, en Terre du Milieu, Thingol règne à Doriath. Melian entoure le royaume d'une protection magique, l'Anneau de Melian.",
+                "<strong>Chapitre 11, le Soleil et la Lune.</strong> Des derniers fruits des Arbres, les Valar font la Lune et le Soleil. Puis ils cachent Valinor derrière des montagnes et des mers enchantées.",
+                "<strong>Chapitre 12, les Hommes.</strong> Au premier lever du Soleil, les Hommes s'éveillent à l'est. Ils sont mortels : leur destin, au-delà de la mort, n'appartient qu'à Ilúvatar.",
+                ("img", "losgar", "Des navires brûlent sur un rivage glacé dans la nuit", "Fëanor brûle les navires à Losgar."),
+            ]),
+            ("Chapitres 13 à 18 : les royaumes du Beleriand", [
+                "<strong>Chapitre 13, le retour des Noldor.</strong> Fëanor écrase une armée d'Orques mais meurt, attaqué par des Balrogs. Son fils Maedhros est capturé, puis sauvé par Fingon. Fingolfin arrive à son tour, au premier lever de la Lune.",
+                "<strong>Chapitres 14 et 15, le Beleriand et ses royaumes.</strong> Les Noldor fondent leurs royaumes : Fingolfin au nord, Finrod à Nargothrond, Turgon dans la cité cachée de Gondolin, les fils de Fëanor à l'est. Ils assiègent Angband pendant quatre siècles. <a href=\"/genealogie/maison-de-finwe/\">Voir l'arbre de la maison de Finwë</a>.",
+                "<strong>Chapitre 16, Maeglin.</strong> Aredhel, sœur de Turgon, est piégée par l'Elfe noir Eöl. Leur fils Maeglin rejoint Gondolin, où il désire en secret sa cousine Idril.",
+                "<strong>Chapitre 17, l'arrivée des Hommes.</strong> Finrod rencontre les premiers Hommes qui passent les montagnes. Trois maisons deviennent les alliées des Elfes : celles de Bëor, de Haleth et de Hador.",
+                "<strong>Chapitre 18, la ruine du Beleriand et la mort de Fingolfin.</strong> Morgoth brise le siège par la Bataille de la Flamme soudaine. Fingolfin, désespéré, défie Morgoth seul en duel et lui inflige sept blessures avant de mourir. <a href=\"/personnages/fingolfin/\">Lire la fiche de Fingolfin</a>.",
+                ("img", "morgoth-bragollach", "Des rivières de feu dévalent sur une plaine sous un ciel noir", "La Bataille de la Flamme soudaine."),
+            ]),
+            ("Chapitres 19 à 24 : les grands récits", [
+                "<strong>Chapitre 19, Beren et Lúthien.</strong> Beren, un Homme, aime Lúthien, la fille de Thingol. Pour l'épouser, il doit rapporter un Silmaril de la couronne de Morgoth. Avec Finrod puis avec Lúthien et le chien Huan, il y parvient. <a href=\"/histoires/beren-et-luthien/\">Lire toute l'histoire de Beren et Lúthien</a>.",
+                "<strong>Chapitre 20, la Bataille des Larmes innombrables.</strong> Maedhros rassemble Elfes et Hommes contre Morgoth. Trahis par des Hommes de l'Est, ils sont écrasés. Fingon meurt ; Húrin couvre la retraite de Turgon et est capturé.",
+                "<strong>Chapitre 21, Túrin Turambar.</strong> Morgoth maudit Húrin et toute sa famille. Son fils Túrin fuit de malheur en malheur jusqu'au dragon Glaurung. <a href=\"/histoires/les-enfants-de-hurin/\">Lire toute l'histoire des Enfants de Húrin</a>.",
+                "<strong>Chapitre 22, la ruine de Doriath.</strong> Thingol fait sertir le Silmaril par des Nains, qui le tuent pour le joyau. Doriath tombe ; Dior, fils de Beren et Lúthien, meurt sous les coups des fils de Fëanor. Sa fille Elwing s'enfuit avec le Silmaril. <a href=\"/personnages/dior/\">Lire la fiche de Dior</a>.",
+                "<strong>Chapitre 23, Tuor et la chute de Gondolin.</strong> Guidé par Ulmo, Tuor rejoint Gondolin et épouse Idril. Maeglin trahit la cité ; Gondolin tombe, et Tuor et Idril fuient avec leur fils Eärendil. <a href=\"/glossaire/gondolin/\">Lire la fiche de Gondolin</a>.",
+                "<strong>Chapitre 24, le voyage d'Eärendil et la Guerre de la Colère.</strong> Eärendil épouse Elwing. Grâce au Silmaril, il atteint Valinor et implore l'aide des Valar. Leur armée détruit Angband ; Morgoth est jeté hors du monde. Les deux derniers Silmarils finissent l'un dans la terre, l'autre dans la mer, et Eärendil navigue dans le ciel avec le troisième. <a href=\"/glossaire/earendil/\">Lire la fiche d'Eärendil</a>.",
+                ("img", "earendil-ciel", "Un navire lumineux vogue parmi les étoiles", "Eärendil et le Silmaril dans le ciel."),
+            ]),
+            ("Akallabêth : la chute de Númenor", [
+                "Pour récompenser les Hommes fidèles, les Valar leur donnent une île au milieu de la mer : Númenor, dont le premier roi est Elros, frère d'Elrond. Les Númenóréens deviennent le peuple le plus puissant du monde, mais ils finissent par craindre la mort et envier l'immortalité des Elfes. Sauron, captif, corrompt le roi Ar-Pharazôn, qui attaque Valinor. Ilúvatar engloutit l'île ; seuls les Fidèles d'Elendil s'échappent vers la Terre du Milieu. <a href=\"/glossaire/numenor/\">Lire l'histoire de Númenor</a>.",
+                ("img", "numenor-meneltarma", "Une montagne sacrée domine une île verdoyante entourée de mer", "Le Meneltarma, au cœur de Númenor."),
+            ]),
+            ("Les Anneaux de Pouvoir et le Troisième Âge", [
+                "La dernière partie fait le lien avec le Seigneur des Anneaux. Sauron trompe les forgerons d'Eregion, forge l'Anneau Unique, puis est vaincu par la Dernière Alliance des Elfes et des Hommes. Isildur garde l'Anneau et le perd. Au Troisième Âge viennent les magiciens, l'ombre de Dol Guldur, puis la Guerre de l'Anneau, racontée en quelques pages. <a href=\"/glossaire/anneaux-de-pouvoir/\">Les Anneaux de Pouvoir</a> et <a href=\"/histoires/sauron/\">toute l'histoire de Sauron</a>.",
+            ]),
+        ],
+        "related": ["/histoires/beren-et-luthien/", "/histoires/les-enfants-de-hurin/", "/glossaire/silmarils/", "/chronologie-des-ages/"],
+        "sources": "Le Silmarillion, édité par Christopher Tolkien (1977), traduction française chez Christian Bourgois.",
+        "books": [("Le Silmarillion", "le+silmarillion+tolkien", "Le livre complet, dans l'édition illustrée ou de poche."),
+                  ("Les Enfants de Húrin", "les+enfants+de+hurin+tolkien", "Le chapitre 21 en version longue, en roman."),
+                  ("Beren et Lúthien", "beren+et+luthien+tolkien", "Toutes les versions du chapitre 19.")],
+    },
+    {
         "slug": "anneaux-de-pouvoir-saison-3-ce-que-disent-les-livres", "base": "/guides/",
         "q": "Les Anneaux de Pouvoir saison 3 : ce que racontent vraiment les livres",
         "title": "Anneaux de Pouvoir saison 3 : ce que disent les livres",

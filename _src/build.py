@@ -677,7 +677,7 @@ READING = [
     ("Les Enfants de Húrin", "2007", "Accessible", "les+enfants+de+hurin+tolkien",
      "Le meilleur pont vers le Premier Âge : un vrai roman, complet et sombre, qui se lit sans connaître <i>Le Silmarillion</i>. Notre <a href=\"/histoires/les-enfants-de-hurin/\">récit illustré avec la carte</a> vous en donne un avant-goût."),
     ("Le Silmarillion", "1977", "Dense", "le+silmarillion+tolkien",
-     "La mythologie de la Terre du Milieu : la création du monde, les Silmarils, la guerre contre Morgoth, la chute de Númenor et l'origine des Anneaux. Il se lit comme une chronique plus que comme un roman ; l'index des noms en fin de volume aide beaucoup."),
+     "La mythologie de la Terre du Milieu : la création du monde, les Silmarils, la guerre contre Morgoth, la chute de Númenor et l'origine des Anneaux. Il se lit comme une chronique plus que comme un roman ; l'index des noms en fin de volume aide beaucoup. Notre <a href=\"/guides/le-silmarillion-resume-chapitre-par-chapitre/\">résumé chapitre par chapitre</a> sert de fil conducteur."),
     ("Beren et Lúthien et La Chute de Gondolin", "2017 et 2018", "Accessible", "beren+et+luthien+tolkien",
      "Deux des trois « grands contes » du Premier Âge, avec les versions successives écrites par Tolkien au fil des années. Idéal après <i>Le Silmarillion</i>, pour revivre ces histoires en détail."),
     ("Contes et légendes inachevés", "1980", "Pour curieux", "contes+et+legendes+inacheves+tolkien",
