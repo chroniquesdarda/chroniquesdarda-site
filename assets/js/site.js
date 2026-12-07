@@ -18,3 +18,14 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
   }, { threshold: 0.35 });
   maps.forEach(function (m) { m.classList.add('will-draw'); io.observe(m); });
 }
+
+// Accueil : fondu lent entre les illustrations (images suivantes chargées après la première).
+(function () {
+  var sl = document.querySelectorAll('.hero2 .slide');
+  if (sl.length < 2 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  window.addEventListener('load', function () {
+    sl.forEach(function (s) { var i = s.querySelector('img[data-src]'); if (i) { i.src = i.dataset.src; } });
+    var k = 0;
+    setInterval(function () { sl[k].classList.remove('on'); k = (k + 1) % sl.length; sl[k].classList.add('on'); }, 7000);
+  });
+})();
