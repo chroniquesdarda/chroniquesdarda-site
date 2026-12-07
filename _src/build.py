@@ -699,7 +699,8 @@ def card(s):
 
 
 def home():
-    cards = "".join(card(s) for s in STORIES)
+    vids = [x for x in STORIES if x.get("youtube")]
+    cards = "".join(card(x) for x in (vids + [x for x in STORIES if not x.get("youtube")])[:6])
     site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "Les Chroniques d'Arda", "url": SITE + "/", "inLanguage": "fr",
           "sameAs": [YT, "https://www.tiktok.com/@chroniquesdarda", "https://www.instagram.com/leschroniquesdarda/"]}
     page = head("Les Chroniques d'Arda : les légendes de Tolkien racontées carte à l'appui",
@@ -714,21 +715,11 @@ def home():
     <p class="cta"><a class="btn" href="/histoires/">Lire les récits</a> <a class="btn ghost" href="{YT}" rel="noopener">La chaîne YouTube</a></p>
   </div>
 </section>
-<section class="intro-home">
-  <p>Chaque légende a sa vidéo et son récit écrit, avec la carte des voyages, les noms des lieux et la chronologie. De quoi retrouver une histoire du <i>Silmarillion</i> en dix minutes de lecture, ou la découvrir avant d'ouvrir le livre.</p>
-</section>
-<section class="start" aria-labelledby="start-t">
-  <h2 id="start-t">Nouveau chez Tolkien ? Commencez ici</h2>
-  <ol>
-    <li><a href="/histoires/sauron/">Sauron : toute son histoire</a>, le fil rouge des trois Âges.</li>
-    <li><a href="/histoires/beren-et-luthien/">Beren et Lúthien</a>, la plus belle légende du Premier Âge.</li>
-    <li><a href="/guides/par-ou-commencer-tolkien/">Par où commencer Tolkien</a>, pour choisir son premier livre.</li>
-  </ol>
-</section>
 <section class="recits" id="recits" aria-labelledby="recits-t">
   <h2 id="recits-t">Les récits</h2>
+  <p>Chaque légende a sa vidéo et son récit écrit, avec la carte des voyages, les noms des lieux et la chronologie.</p>
   <div class="cards">{cards}</div>
-  <p><a href="/histoires/">Tous les récits, classés par Âge</a></p>
+  <p><a class="btn ghost" href="/histoires/">Tous les récits, classés par Âge</a></p>
 </section>
 <section class="explore" aria-labelledby="exp-t">
   <h2 id="exp-t">Explorer la Terre du Milieu</h2>
@@ -740,6 +731,14 @@ def home():
     <a class="tile" href="/glossaire/"><strong>Le glossaire</strong><span>Les noms du Silmarillion</span></a>
     <a class="tile" href="/podcast/"><strong>Le podcast</strong><span>Les légendes à écouter</span></a>
   </div>
+</section>
+<section class="start" aria-labelledby="start-t">
+  <h2 id="start-t">Nouveau chez Tolkien ? Commencez ici</h2>
+  <ol>
+    <li><a href="/histoires/sauron/">Sauron : toute son histoire</a>, le fil rouge des trois Âges.</li>
+    <li><a href="/histoires/beren-et-luthien/">Beren et Lúthien</a>, la plus belle légende du Premier Âge.</li>
+    <li><a href="/guides/par-ou-commencer-tolkien/">Par où commencer Tolkien</a>, pour choisir son premier livre.</li>
+  </ol>
 </section>
 {newsletter('accueil')}
 </main>
