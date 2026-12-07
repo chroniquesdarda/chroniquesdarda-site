@@ -35,7 +35,8 @@ CLUSTERS = {
 
 
 def pillar_of(path):
-    for k, v in CLUSTERS.items():
+    from new_stories import NEW_CLUSTERS
+    for k, v in {**NEW_CLUSTERS, **CLUSTERS}.items():
         if path in v:
             return k
     return None
@@ -51,7 +52,8 @@ def pillar_back(path):
 
 
 def cluster_box(slug):
-    urls = CLUSTERS.get(slug, [])
+    from new_stories import NEW_CLUSTERS
+    urls = {**CLUSTERS, **NEW_CLUSTERS}.get(slug, [])
     if not urls:
         return ""
     li = "".join(f'<li><a href="{u}">{html.escape(title_of(u))}</a></li>' for u in urls)
@@ -275,6 +277,9 @@ STORIES = [
 
 # Carte du voyage de Túrin : coordonnées dans l'espace 1902 px de la carte peinte,
 # recadrée sur x 660-1400, y 60-440.
+from new_stories import NEW_STORIES, NEW_H1, NEW_ABOUT_2, NEW_CLUSTERS
+_sleep = [x for x in STORIES if not x.get("slug")]
+STORIES = [x for x in STORIES if x.get("slug")] + NEW_STORIES + _sleep
 H1_SUB = {'les-enfants-de-hurin': 'le résumé complet de la légende', 'beren-et-luthien': 'le résumé complet de la légende', 'sauron': "toute son histoire, de Mairon à l'Œil", 'galadriel': "toute son histoire, de Valinor à l'Anneau", 'gollum': 'toute son histoire, de Sméagol à la Montagne du Destin'}
 
 META = {'/': ("Les Chroniques d'Arda : les légendes de Tolkien", 'Les grandes légendes de Tolkien racontées en entier, en vidéo et à lire : Húrin, Beren et Lúthien, Sauron, Galadriel, Gollum… avec des cartes.'), '/histoires/les-enfants-de-hurin/': ('Les Enfants de Húrin : résumé complet avec carte', 'Résumé complet des Enfants de Húrin : la malédiction de Morgoth, Beleg, Nargothrond, le dragon Glaurung et Nienor, carte à l\'appui.'), '/histoires/beren-et-luthien/': ('Beren et Lúthien : résumé complet de la légende', "Résumé complet de Beren et Lúthien : l'anneau de Finrod, Huan, Sauron vaincu, le Silmaril arraché à Morgoth et le choix de Lúthien."), '/histoires/sauron/': ("Sauron : toute son histoire, de Mairon à l'Œil", "L'histoire complète de Sauron : Mairon, lieutenant de Morgoth, Annatar et les Anneaux, la chute de Númenor, la Dernière Alliance et sa fin."), '/histoires/galadriel/': ("Galadriel : toute son histoire, de Valinor à l'Anneau", "L'histoire complète de Galadriel selon Tolkien : les Deux Arbres, la révolte des Noldor, Nenya, la Lórien et le refus de l'Anneau."), '/histoires/gollum/': ("Gollum : toute l'histoire de Sméagol (Tolkien)", "L'histoire complète de Gollum : Sméagol et Déagol, cinq siècles sous la montagne, Bilbon, la traque et la Montagne du Destin. Avant le film."), '/glossaire/morgoth/': ('Morgoth (Melkor) : le premier Seigneur des Ténèbres', 'Qui est Morgoth (Melkor) chez Tolkien : la discorde des Ainur, les Deux Arbres, le vol des Silmarils, Angband et sa chute dans le Vide.'), '/glossaire/feanor/': ('Fëanor : le créateur des Silmarils chez Tolkien', "Qui est Fëanor dans Le Silmarillion : les Silmarils, le serment, le massacre d'Alqualondë, les navires de Losgar et sa mort au Beleriand."), '/glossaire/silmarils/': ('Les Silmarils : les joyaux de Fëanor et leur destin', 'Que sont les Silmarils de Tolkien : les joyaux de Fëanor, leur vol par Morgoth, et leur destin dans le ciel, la terre et la mer.'), '/glossaire/anneaux-de-pouvoir/': ('Les Anneaux de Pouvoir : qui les a forgés et portés', "Les Anneaux de Pouvoir de Tolkien : les Trois, les Sept, les Neuf et l'Unique. Qui les a forgés, qui les porte, ce qu'ils deviennent."), '/glossaire/numenor/': ("Númenor : l'histoire de l'île engloutie de Tolkien", "L'histoire de Númenor : l'île offerte aux Hommes, Sauron conseiller d'Ar-Pharazôn, l'engloutissement, et l'origine d'Aragorn."), '/glossaire/nazgul/': ('Les Nazgûl : qui sont les Neuf Cavaliers Noirs ?', "Qui sont les Nazgûl : neuf rois asservis par Sauron, le Roi-Sorcier d'Angmar, Minas Morgul, la traque de Frodon et leur fin."), '/glossaire/gandalf/': ('Gandalf : qui est vraiment le magicien gris ?', "Qui est Gandalf : Olórin le Maia, l'un des cinq Istari, porteur de l'Anneau de Feu, mort face au Balrog et revenu en Gandalf le Blanc."), '/glossaire/saroumane/': ('Saroumane : comment le chef des magiciens a trahi', "L'histoire de Saroumane : chef des Istari, seigneur d'Orthanc, piégé par le palantír, vaincu par les Ents, tué dans la Comté."), '/glossaire/derniere-alliance/': ('La Dernière Alliance des Elfes et des Hommes', "La Dernière Alliance des Elfes et des Hommes : Dagorlad, le siège de Barad-dûr, le duel contre Sauron, Isildur et l'Anneau."), '/guides/par-ou-commencer-tolkien/': ("Par où commencer Tolkien ? L'ordre de lecture", 'Dans quel ordre lire Tolkien : Le Hobbit, Le Seigneur des Anneaux, Les Enfants de Húrin, Le Silmarillion… avec les traductions françaises.'), '/chronologie-des-ages/': ('Chronologie de Tolkien : les Âges de la Terre du Milieu', "La chronologie de Tolkien Âge par Âge : les Années des Arbres, Morgoth, Númenor, les Anneaux et la Guerre de l'Anneau, avec les dates clés."), '/glossaire/': ('Glossaire de Tolkien : les noms expliqués', "Les noms de l'univers de Tolkien expliqués simplement : Morgoth, Fëanor, Silmarils, Valar, Nazgûl, Gandalf… avec des fiches illustrées."), '/a-propos/': ("À propos des Chroniques d'Arda", "Qui sont Les Chroniques d'Arda : nos sources (les livres de Tolkien), notre méthode, et ce qui est fait avec l'IA sur la chaîne et le site.")}
@@ -287,6 +292,9 @@ META.update({
  "/glossaire/musique-des-ainur/": ("La Musique des Ainur : la création selon Tolkien", "L'Ainulindalë expliqué : Ilúvatar, les Ainur et la Grande Musique, la discorde de Melkor, la Vision, et les Valar Manwë, Varda, Ulmo, Aulë."),
 })
 ABOUT = {'les-enfants-de-hurin': ('Les Enfants de Húrin', 'des Enfants de Húrin'), 'beren-et-luthien': ('Beren et Lúthien', 'de Beren et Lúthien'), 'sauron': ('Sauron', "de l'histoire de Sauron"), 'galadriel': ('Galadriel', "de l'histoire de Galadriel"), 'gollum': ('Gollum', "de l'histoire de Gollum"), 'morgoth': ('Morgoth', ''), 'feanor': ('Fëanor', ''), 'silmarils': ('les Silmarils', ''), 'anneaux-de-pouvoir': ('les Anneaux de Pouvoir', ''), 'numenor': ('Númenor', ''), 'balrogs': ('les Balrogs', ''), 'gondolin': ('Gondolin', ''), 'earendil': ('Eärendil', ''), 'musique-des-ainur': ('la Musique des Ainur', ''), 'valar': ('les Valar', ''), 'maiar': ('les Maiar', ''), 'nazgul': ('les Nazgûl', ''), 'gandalf': ('Gandalf', ''), 'saroumane': ('Saroumane', ''), 'derniere-alliance': ('la Dernière Alliance', '')}
+H1_SUB.update(NEW_H1)
+for _k, _v in NEW_ABOUT_2.items():
+    ABOUT[_k] = (ABOUT.get(_k, (_k, ""))[0], _v)
 
 OG = {}
 import hashlib
@@ -741,8 +749,9 @@ def home():
 
 
 AGES = [("Premier Âge", "Les guerres contre Morgoth pour les Silmarils, au Beleriand."),
-        ("Les trois Âges", "Des personnages qui traversent toute l'histoire de la Terre du Milieu."),
-        ("Troisième Âge", "La Guerre de l'Anneau et ce qui la précède.")]
+        ("Second Âge", "Númenor, les Anneaux de Pouvoir et la Dernière Alliance."),
+        ("Troisième Âge", "La Guerre de l'Anneau et ce qui la précède."),
+        ("Les trois Âges", "Des personnages et des créatures qui traversent toute l'histoire de la Terre du Milieu.")]
 
 
 def histoires_hub():
@@ -756,7 +765,7 @@ def histoires_hub():
     page = head("Les récits de Tolkien : toutes les légendes racontées en entier | Les Chroniques d'Arda",
                 "Toutes les grandes légendes de Tolkien racontées en entier, en vidéo et à lire, avec la carte : Húrin, Beren et Lúthien, Sauron, Galadriel, Gollum…",
                 path, "/assets/img/site/beleriand-1200.webp", extra)
-    page += f"""<main id="contenu" class="plain wide">
+    page += f"""<main id="contenu" class="plain hub">
 {crumbs_nav([("Accueil", "/"), ("Les récits", path)])}
 <h1>Les récits<span class="h1-sub">les légendes de Tolkien racontées en entier</span></h1>
 <p>Chaque récit raconte une légende du début à la fin, d'après les livres, avec la carte des voyages, les personnages et sa vidéo. Nouveau récit chaque semaine, le jeudi.</p>

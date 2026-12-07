@@ -296,5 +296,5 @@ figure.tall img{width:100%;height:auto}
 .tile{display:flex;flex-direction:column;gap:.3rem;padding:1.1rem 1.2rem;border:1px solid rgba(217,178,106,.35);border-radius:3px;text-decoration:none;color:var(--parch);background:rgba(18,51,73,.35)}
 .tile strong{color:var(--gold);font-family:var(--display);font-weight:600}
 .tile:hover{border-color:var(--gold)}
-.plain.wide{max-width:72rem}
+.plain.hub{max-width:72rem}
 .guide-list{list-style:none;padding:0}.guide-list li{margin:0 0 1.1rem}
