@@ -8,6 +8,15 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://chroniquesdarda.fr"
 YT = "https://www.youtube.com/@LesChroniquesdArda"
 TAG = "chroniquesdar-21"
+# Podcast (Spotify for Creators). Apple Podcasts et Amazon Music : à ajouter quand l'émission y sera validée.
+PODCAST = [("Spotify", "https://open.spotify.com/show/7sJGSADaHwQPho7zvbRfig"),
+           ("Deezer", "https://www.deezer.com/fr/show/1003843862")]
+PODCAST_RSS = "https://anchor.fm/s/11b1da300/podcast/rss"
+PODCAST_EP = ["sauron", "beren-et-luthien", "galadriel", "les-enfants-de-hurin"]
+
+
+def podcast_links(sep=" · "):
+    return sep.join(f'<a href="{u}" rel="noopener">{n}</a>' for n, u in PODCAST)
 DATE_BUILD = "2026-12-04"
 
 
@@ -358,6 +367,7 @@ def foot():
       <li><a href="{YT}" rel="noopener">YouTube</a></li>
       <li><a href="https://www.tiktok.com/@chroniquesdarda" rel="noopener">TikTok</a></li>
       <li><a href="https://www.instagram.com/leschroniquesdarda/" rel="noopener">Instagram</a></li>
+      <li><a href="/podcast/">Le podcast</a> ({podcast_links(", ")})</li>
       <li><a href="mailto:contact@chroniquesdarda.fr">contact@chroniquesdarda.fr</a></li>
       <li><a href="/a-propos/">À propos</a></li>
       <li><a href="/mentions-legales/">Mentions légales</a></li></ul></nav>
@@ -568,6 +578,8 @@ def article(story):
             f"<dt>{html.escape(n)}</dt><dd>{html.escape(d)}</dd>" for n, d in story["personnages"]) + "</dl></section>"
     faq = faq_html(story["faq"], sujet=ABOUT[story["slug"]][0]) if story.get("faq") else ""
     src = f'<p class="sources small">Sources : {html.escape(story["sources"])}</p>' if story.get("sources") else ""
+    pod = (f'\n    <p class="yt-alt small">🎧 À écouter aussi en podcast : {podcast_links()} (<a href="/podcast/">tous les épisodes</a>).</p>'
+           if story["slug"] in PODCAST_EP else "")
     if yt:
         watch = f"""<div class="watch">
     <button class="yt" type="button" data-yt="{yt}" aria-label="Lire la vidéo {html.escape(story['title'])} ({story['minutes']} minutes)">
@@ -575,7 +587,7 @@ def article(story):
       <span class="play" aria-hidden="true"></span>
       <span class="yt-note">Le récit en vidéo, {story['minutes']} min. La lecture charge le lecteur YouTube.</span>
     </button>
-    <p class="yt-alt small"><a href="https://www.youtube.com/watch?v={yt}" rel="noopener">Regarder sur YouTube</a> et s'abonner à la chaîne pour les prochaines légendes.</p>
+    <p class="yt-alt small"><a href="https://www.youtube.com/watch?v={yt}" rel="noopener">Regarder sur YouTube</a> et s'abonner à la chaîne pour les prochaines légendes.</p>{pod}
   </div>"""
     else:
         watch = f'<p class="soon">La version vidéo de ce récit arrive bientôt sur <a href="{YT}" rel="noopener">la chaîne YouTube</a>. Inscrivez-vous plus bas pour être prévenu.</p>'
@@ -789,7 +801,7 @@ def write(path, content):
 def sitemap():
     urls = (["/", "/guides/par-ou-commencer-tolkien/", "/chronologie-des-ages/", "/glossaire/"] + [f"/histoires/{s['slug']}/" for s in STORIES if s.get("slug")]
             + [f"/glossaire/{f['slug']}/" for f in FICHES] + ["/questions/"] + [f"{q.get('base', '/questions/')}{q['slug']}/" for q in QUESTIONS]
-            + [f"/genealogie/{t['slug']}/" for t in TREES] + ["/personnages/"] + [f"/personnages/{c['slug']}/" for c in PERSONNAGES] + ["/a-propos/", "/mentions-legales/"])
+            + [f"/genealogie/{t['slug']}/" for t in TREES] + ["/personnages/"] + [f"/personnages/{c['slug']}/" for c in PERSONNAGES] + ["/podcast/", "/a-propos/", "/mentions-legales/"])
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
     for u in urls:
         p = os.path.join(ROOT, u.strip("/"), "index.html") if u != "/" else os.path.join(ROOT, "index.html")
@@ -1238,6 +1250,14 @@ if __name__ == "__main__":
 <h2>Liens affiliés</h2><p>En tant que Partenaire Amazon, le site perçoit une commission sur les achats éligibles réalisés via les liens vers Amazon.fr, sans surcoût pour l'acheteur.</p>
 <h2>Données personnelles</h2><p>Le site n'utilise ni cookie publicitaire ni outil de mesure d'audience. Les vidéos YouTube ne sont chargées qu'après un clic sur le bouton de lecture. L'adresse e-mail laissée dans le formulaire d'inscription sert uniquement à envoyer les nouvelles chroniques ; elle n'est ni vendue ni partagée. Pour la faire supprimer, écrivez à contact@chroniquesdarda.fr.</p>
 """, "Mentions légales du site Les Chroniques d'Arda.")
+    eps = "".join(f'<li><a href="/histoires/{x["slug"]}/">{html.escape(x["title"])}</a></li>' for x in STORIES if x.get("slug") in PODCAST_EP)
+    simple("/podcast/", "Le podcast des Chroniques d'Arda", f"""
+<p>Les grandes légendes de Tolkien racontées en entier, comme au coin du feu : une histoire complète par épisode, d'après les livres et sans jargon. Idéal en voiture, en marchant ou avant de dormir.</p>
+<p><strong>Écouter sur :</strong> {podcast_links()}.</p>
+<h2>Les épisodes</h2><ol>{eps}</ol>
+<p>Chaque épisode a son récit écrit et illustré sur ce site, avec la carte des voyages et les personnages.</p>
+<p class="small">Un nouvel épisode sort après chaque vidéo de <a href="{YT}" rel="noopener">la chaîne YouTube</a>. Flux RSS pour les autres applications : <a href="{PODCAST_RSS}" rel="noopener">{PODCAST_RSS}</a>. Narration réalisée avec une voix de synthèse.</p>
+""", "Le podcast des Chroniques d'Arda : les légendes de Tolkien racontées en entier (Sauron, Beren et Lúthien, Galadriel, Húrin), sur Spotify et Deezer.")
     guide()
     for f in FICHES:
         fiche(f)
