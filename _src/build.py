@@ -863,7 +863,7 @@ def guides_hub():
 
 
 def simple(path, title, inner, desc):
-    page = head(title + " | Les Chroniques d'Arda", desc, path, "/assets/img/site/beleriand-1200.webp", '<meta name="robots" content="noindex">' if path == "/merci/" else "")
+    page = head(title + " | Les Chroniques d'Arda", desc, path, "/assets/img/site/beleriand-1200.webp", '<meta name="robots" content="noindex">' if path in ("/merci/", "/404/") else "")
     page += f'<main id="contenu" class="plain"><h1>{html.escape(title)}</h1>{inner}</main>' + foot()
     write(path, page)
 
@@ -1498,6 +1498,12 @@ if __name__ == "__main__":
     simple("/merci/", "Inscription enregistrée",
            '<p>Merci ! Vous recevrez un e-mail à la sortie de la prochaine chronique.</p><p><a class="btn" href="/">Retour aux récits</a></p>',
            "Inscription à la lettre des Chroniques d'Arda.")
+    simple("/404/", "Page introuvable",
+           '<p>Cette page n\'existe pas ou a changé d\'adresse.</p><p><a class="btn" href="/histoires/">Voir tous les récits</a> <a class="btn" href="/">Retour à l\'accueil</a></p>',
+           "Page introuvable.")
+    import shutil
+    shutil.copy(os.path.join(ROOT, "404", "index.html"), os.path.join(ROOT, "404.html"))
+    shutil.rmtree(os.path.join(ROOT, "404"))
     simple("/mentions-legales/", "Mentions légales", f"""
 <h2>Éditeur</h2><p>Les Chroniques d'Arda, site personnel non commercial édité par un particulier. Contact : <a href="mailto:contact@chroniquesdarda.fr">contact@chroniquesdarda.fr</a>.</p>
 <h2>Hébergement</h2><p>Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis, <a href="https://www.cloudflare.com">cloudflare.com</a>.</p>
