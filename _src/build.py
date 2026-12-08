@@ -528,6 +528,8 @@ AUTOLINK = [
     ("Elros", "/personnages/elros/"), ("Elrond", "/personnages/elrond/"), ("Aragorn", "/personnages/aragorn/"), ("Glorfindel", "/questions/qui-est-glorfindel/"), ("Arwen", "/questions/pourquoi-arwen-devient-mortelle/"),
     ("Fondcombe", "/lieux/fondcombe/"), ("Minas Tirith", "/lieux/minas-tirith/"), ("Mordor", "/lieux/mordor/"), ("Moria", "/lieux/la-moria/"),
     ("Khazad-dûm", "/lieux/la-moria/"), ("Fangorn", "/lieux/fangorn/"), ("la Comté", "/lieux/la-comte/"),
+    ("Lothlórien", "/lieux/la-lorien/"), ("la Lórien", "/lieux/la-lorien/"), ("Havres Gris", "/lieux/les-havres-gris/"), ("Isengard", "/lieux/isengard/"),
+    ("Erebor", "/lieux/erebor/"), ("Montagne Solitaire", "/lieux/erebor/"),
 ]
 
 
@@ -1445,7 +1447,7 @@ def lieu(c):
 def lieux_hub():
     path = "/lieux/"
     title = "Les lieux de la Terre du Milieu (Tolkien)"
-    desc = "Les grands lieux de Tolkien expliqués : la Comté, Fondcombe, la Moria, Fangorn, Minas Tirith, le Mordor… où ils se trouvent et ce qui s'y passe."
+    desc = "Les grands lieux de Tolkien expliqués : la Comté, Fondcombe, la Moria, la Lórien, Isengard, Minas Tirith, le Mordor… où ils sont et ce qui s'y passe."
     META[path] = (title, desc)
     cards = "".join(f'<a class="mini big" href="/lieux/{c["slug"]}/"><img src="{LIEUX_DIR}{c["img"]}-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async"><span>{html.escape(c["name"])}</span><small>{html.escape(c["kicker"])}</small></a>' for c in LIEUX)
     lst = {"@context": "https://schema.org", "@type": "ItemList", "name": "Lieux de la Terre du Milieu",
