@@ -329,7 +329,7 @@ FONTS = """<link rel="preload" href="/assets/fonts/ebgaramond.woff2" as="font" t
 ORG = {"@context": "https://schema.org", "@type": "Organization", "@id": SITE + "/#org", "name": "Les Chroniques d'Arda",
        "url": SITE + "/", "logo": SITE + "/assets/img/site/logo-512.png", "email": "contact@chroniquesdarda.fr",
        "description": "Chaîne YouTube et site francophones qui racontent en entier les légendes de J.R.R. Tolkien, avec des cartes des voyages.",
-       "sameAs": [YT, "https://www.tiktok.com/@chroniquesdarda", "https://www.instagram.com/leschroniquesdarda/"]}
+       "sameAs": [YT, "https://www.tiktok.com/@chroniquesdarda", "https://www.instagram.com/leschroniquesdarda/", "https://www.facebook.com/profile.php?id=61597556481162"]}
 
 
 def ld(obj):
@@ -420,6 +420,7 @@ def foot():
       <li><a href="{YT}" rel="noopener">YouTube</a></li>
       <li><a href="https://www.tiktok.com/@chroniquesdarda" rel="noopener">TikTok</a></li>
       <li><a href="https://www.instagram.com/leschroniquesdarda/" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.facebook.com/profile.php?id=61597556481162" rel="noopener">Facebook</a></li>
       <li><a href="/podcast/">Le podcast</a> ({podcast_links(", ")})</li>
       <li><a href="mailto:contact@chroniquesdarda.fr">contact@chroniquesdarda.fr</a></li>
       <li><a href="/a-propos/">À propos</a></li>
@@ -729,6 +730,7 @@ HERO_SLIDES = [("/assets/img/site/beleriand-2400.webp", "Des Arbres de Valinor �
 FOLLOW = [("YouTube", YT, "Une nouvelle légende chaque jeudi"),
           ("Instagram", "https://www.instagram.com/leschroniquesdarda/", "Reels et carrousels"),
           ("TikTok", "https://www.tiktok.com/@chroniquesdarda", "Les légendes en une minute"),
+          ("Facebook", "https://www.facebook.com/profile.php?id=61597556481162", "Les nouveautés de la semaine"),
           ("Podcast", "/podcast/", "Spotify, Apple Podcasts, Deezer")]
 
 
@@ -747,7 +749,7 @@ def home():
     vids = [x for x in STORIES if x.get("youtube")]
     cards = "".join(card(x) for x in (vids + [x for x in STORIES if not x.get("youtube")])[:6])
     site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "Les Chroniques d'Arda", "url": SITE + "/", "inLanguage": "fr",
-          "sameAs": [YT, "https://www.tiktok.com/@chroniquesdarda", "https://www.instagram.com/leschroniquesdarda/"]}
+          "sameAs": [YT, "https://www.tiktok.com/@chroniquesdarda", "https://www.instagram.com/leschroniquesdarda/", "https://www.facebook.com/profile.php?id=61597556481162"]}
     slides = ""
     for i, (u, c) in enumerate(HERO_SLIDES):
         src = f'src="{u}" fetchpriority="high"' if i == 0 else f'data-src="{u}"'
