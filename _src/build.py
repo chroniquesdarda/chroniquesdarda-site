@@ -11,7 +11,8 @@ TAG = "chroniquesdar-21"
 # Podcast (Spotify for Creators). Apple Podcasts et Amazon Music : à ajouter quand l'émission y sera validée.
 PODCAST = [("Spotify", "https://open.spotify.com/show/7sJGSADaHwQPho7zvbRfig"),
            ("Apple Podcasts", "https://podcasts.apple.com/fr/podcast/id6844180414"),
-           ("Deezer", "https://www.deezer.com/fr/show/1003843862")]
+           ("Deezer", "https://www.deezer.com/fr/show/1003843862"),
+           ("Amazon Music", "https://music.amazon.fr/podcasts/8ce5ff29-a29a-4bff-9be0-ed26efae231a/les-chroniques-darda--les-lgendes-de-tolkien")]
 PODCAST_RSS = "https://anchor.fm/s/11b1da300/podcast/rss"
 PODCAST_EP = ["sauron", "beren-et-luthien", "galadriel", "les-enfants-de-hurin"]
 
@@ -734,7 +735,7 @@ FOLLOW = [("YouTube", YT, "Une nouvelle légende chaque jeudi"),
           ("Instagram", "https://www.instagram.com/leschroniquesdarda/", "Reels et carrousels"),
           ("TikTok", "https://www.tiktok.com/@chroniquesdarda", "Les légendes en une minute"),
           ("Facebook", "https://www.facebook.com/profile.php?id=61597556481162", "Les nouveautés de la semaine"),
-          ("Podcast", "/podcast/", "Spotify, Apple Podcasts, Deezer")]
+          ("Podcast", "/podcast/", "Spotify, Apple, Deezer, Amazon Music")]
 
 
 def follow_strip():
@@ -1518,7 +1519,7 @@ if __name__ == "__main__":
 <h2>Les épisodes</h2><ol>{eps}</ol>
 <p>Chaque épisode a son récit écrit et illustré sur ce site, avec la carte des voyages et les personnages.</p>
 <p class="small">Un nouvel épisode sort après chaque vidéo de <a href="{YT}" rel="noopener">la chaîne YouTube</a>. Flux RSS pour les autres applications : <a href="{PODCAST_RSS}" rel="noopener">{PODCAST_RSS}</a>. Narration réalisée avec une voix de synthèse.</p>
-""", "Le podcast des Chroniques d'Arda : les légendes de Tolkien racontées en entier (Sauron, Beren et Lúthien, Galadriel, Húrin), sur Spotify, Apple Podcasts et Deezer.")
+""", "Le podcast des Chroniques d'Arda : les légendes de Tolkien racontées en entier (Sauron, Beren et Lúthien, Galadriel, Húrin), sur Spotify, Apple Podcasts, Deezer et Amazon Music.")
     guide()
     histoires_hub()
     guides_hub()
