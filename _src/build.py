@@ -414,6 +414,7 @@ def foot():
       <li><a href="/guides/anneaux-de-pouvoir-saison-3-ce-que-disent-les-livres/">Anneaux de Pouvoir saison 3 : les livres</a></li>
       <li><a href="/questions/">Les questions sur Tolkien</a></li>
       <li><a href="/personnages/">Les personnages</a></li>
+      <li><a href="/lieux/">Les lieux de la Terre du Milieu</a></li>
       <li><a href="/genealogie/maison-de-finwe/">Arbre de la maison de Finwë</a></li>
       <li><a href="/genealogie/elrond-et-aragorn/">Arbre d'Elrond à Aragorn</a></li>{fic}</ul></nav>
     <nav class="foot-col" aria-label="La chaîne"><p class="foot-h">Nous suivre</p><ul>
@@ -524,6 +525,8 @@ AUTOLINK = [
     ("Fingon", "/personnages/fingon/"), ("Turgon", "/personnages/turgon/"), ("Finrod", "/personnages/finrod/"), ("Celebrimbor", "/personnages/celebrimbor/"),
     ("Idril", "/personnages/idril/"), ("Tuor", "/personnages/tuor/"), ("Dior", "/personnages/dior/"), ("Elwing", "/personnages/elwing/"),
     ("Elros", "/personnages/elros/"), ("Elrond", "/personnages/elrond/"), ("Aragorn", "/personnages/aragorn/"), ("Glorfindel", "/questions/qui-est-glorfindel/"), ("Arwen", "/questions/pourquoi-arwen-devient-mortelle/"),
+    ("Fondcombe", "/lieux/fondcombe/"), ("Minas Tirith", "/lieux/minas-tirith/"), ("Mordor", "/lieux/mordor/"), ("Moria", "/lieux/la-moria/"),
+    ("Khazad-dûm", "/lieux/la-moria/"), ("Fangorn", "/lieux/fangorn/"), ("la Comté", "/lieux/la-comte/"),
 ]
 
 
@@ -986,12 +989,12 @@ def write(path, content):
 def sitemap():
     urls = (["/", "/guides/par-ou-commencer-tolkien/", "/chronologie-des-ages/", "/glossaire/"] + [f"/histoires/{s['slug']}/" for s in STORIES if s.get("slug")]
             + [f"/glossaire/{f['slug']}/" for f in FICHES] + ["/questions/"] + [f"{q.get('base', '/questions/')}{q['slug']}/" for q in QUESTIONS]
-            + [f"/genealogie/{t['slug']}/" for t in TREES] + ["/personnages/"] + [f"/personnages/{c['slug']}/" for c in PERSONNAGES] + ["/histoires/", "/guides/"] + [f"/univers/{u['slug']}/" for u in UNIVERS] + ["/podcast/", "/a-propos/", "/mentions-legales/"])
+            + [f"/genealogie/{t['slug']}/" for t in TREES] + ["/personnages/"] + [f"/personnages/{c['slug']}/" for c in PERSONNAGES] + ["/histoires/", "/guides/"] + [f"/univers/{u['slug']}/" for u in UNIVERS] + ["/lieux/"] + [f"/lieux/{c['slug']}/" for c in LIEUX] + ["/podcast/", "/a-propos/", "/mentions-legales/"])
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
     for u in urls:
         p = os.path.join(ROOT, u.strip("/"), "index.html") if u != "/" else os.path.join(ROOT, "index.html")
         imgs = []
-        for m in re.findall(r'<img[^>]+src="(/assets/img/(?:hurin|beren|sauron|galadriel|gollum|lore|site/beleriand)[^"]+?(?:-1600|-2400)?\.webp)"', open(p, encoding="utf-8").read()):
+        for m in re.findall(r'<img[^>]+src="(/assets/img/(?:hurin|beren|sauron|galadriel|gollum|lore|lieux|site/beleriand)[^"]+?(?:-1600|-2400)?\.webp)"', open(p, encoding="utf-8").read()):
             if m not in imgs and "-800" not in m:
                 imgs.append(m)
         im = "".join(f"<image:image><image:loc>{SITE}{x}</image:loc></image:image>" for x in imgs)
@@ -1173,6 +1176,9 @@ def title_of(url):
     for c in PERSONNAGES:
         if url == f"/personnages/{c['slug']}/":
             return f"Qui est {c['name']} ?"
+    for c in LIEUX:
+        if url == f"/lieux/{c['slug']}/":
+            return f"{c['name']}, {c['kicker']}"
     for st in STORIES:
         if st.get("slug") and url == f"/histoires/{st['slug']}/":
             return st["title"] + " : le récit complet"
@@ -1398,6 +1404,67 @@ def personnages_hub():
     write(path, page)
 
 
+# ---------------------------------------------------------------- lieux
+from lieux_data import LIEUX
+LIEUX_DIR = "/assets/img/lieux/"
+
+
+def lieu(c):
+    path = f"/lieux/{c['slug']}/"
+    title = f"{c['name']} : situation et histoire (Tolkien)"
+    desc = short_desc(c["answer"])
+    META[path] = (title, desc)
+    body = autolink([f"<p>{x}</p>" for x in c["paras"]], path)
+    hero = LIEUX_DIR + c["img"] + "-1600.webp"
+    rel = "".join(f'<li><a href="{u}">{html.escape(title_of(u))}</a></li>' for u in c["related"])
+    place = {"@context": "https://schema.org", "@type": "Article", "headline": f"{c['name']} ({c['kicker']})", "description": desc, "inLanguage": "fr",
+             "image": SITE + hero, "datePublished": DATE_BUILD, "dateModified": DATE_BUILD, "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"},
+             "mainEntityOfPage": SITE + path, "about": {"@type": "Place", "name": c["name"], "description": c["where"]}}
+    faqs = [(f"Qu'est-ce que {c['name'][0].lower() + c['name'][1:] if c['name'].startswith(('La ', 'Le ')) else c['name']} ?", c["answer"])] + c["faq"]
+    extra = ld(place) + faq_ld(faqs) + crumbs([("Accueil", "/"), ("Lieux", "/lieux/"), (c["name"], path)])
+    page = head(title, desc, path, hero, extra)
+    page += f"""<main id="contenu" class="guide">
+<article class="plain qpage">
+  {crumbs_nav([("Accueil", "/"), ("Lieux", "/lieux/"), (c["name"], path)])}
+  <h1>{html.escape(c['name'])}<span class="h1-sub">{html.escape(c['kicker'])}</span></h1>
+  <div class="answer"><p class="answer-k">En bref</p><p>{c['answer']}</p></div>
+  <p class="where"><strong>Où ?</strong> {html.escape(c['where'])}</p>
+  <img class="q-img" src="{hero}" width="1600" height="900" alt="{html.escape(c['img_alt'])}" fetchpriority="high" decoding="async">
+  <div class="prose"><h2>L'histoire de {html.escape(c['name'][0].lower() + c['name'][1:] if c['name'].startswith(('La ', 'Le ')) else c['name'])}</h2>{''.join(body)}</div>
+  {faq_html(c['faq'], 'faq', c['name'])}
+  <nav class="rel" aria-labelledby="rel-t"><h2 id="rel-t">Pour aller plus loin</h2><ul>{rel}<li><a href="/lieux/">Tous les lieux</a></li></ul></nav>
+</article>
+{newsletter('lieu')}
+</main>
+"""
+    page += foot()
+    write(path, page)
+
+
+def lieux_hub():
+    path = "/lieux/"
+    title = "Les lieux de la Terre du Milieu (Tolkien)"
+    desc = "Les grands lieux de Tolkien expliqués : la Comté, Fondcombe, la Moria, Fangorn, Minas Tirith, le Mordor… où ils se trouvent et ce qui s'y passe."
+    META[path] = (title, desc)
+    cards = "".join(f'<a class="mini big" href="/lieux/{c["slug"]}/"><img src="{LIEUX_DIR}{c["img"]}-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async"><span>{html.escape(c["name"])}</span><small>{html.escape(c["kicker"])}</small></a>' for c in LIEUX)
+    lst = {"@context": "https://schema.org", "@type": "ItemList", "name": "Lieux de la Terre du Milieu",
+           "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/lieux/{c['slug']}/", "name": c["name"]} for i, c in enumerate(LIEUX)]}
+    extra = ld(lst) + crumbs([("Accueil", "/"), ("Lieux", path)])
+    page = head(title, desc, path, LIEUX_DIR + "minas-tirith-1600.webp", extra)
+    page += f"""<main id="contenu" class="guide">
+<div class="plain">
+  {crumbs_nav([("Accueil", "/"), ("Lieux", path)])}
+  <h1>Les lieux de la Terre du Milieu<span class="h1-sub">où ils se trouvent, ce qui s'y passe</span></h1>
+  <p class="lede-plain">De la Comté au Mordor, les lieux qui reviennent dans les récits, expliqués simplement. Pour suivre les voyages sur la carte, lisez les <a href="/histoires/">récits complets</a> ; pour situer les événements dans le temps, la <a href="/chronologie-des-ages/">chronologie des Âges</a>.</p>
+  <div class="minis">{cards}</div>
+</div>
+{newsletter('lieux')}
+</main>
+"""
+    page += foot()
+    write(path, page)
+
+
 def build_og():
     import og
     def add(path, bg, title, sub=""):
@@ -1463,6 +1530,9 @@ if __name__ == "__main__":
     for c in PERSONNAGES:
         personnage(c)
     personnages_hub()
+    for c in LIEUX:
+        lieu(c)
+    lieux_hub()
     about()
     llms()
     sitemap()

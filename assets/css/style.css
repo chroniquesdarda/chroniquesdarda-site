@@ -332,3 +332,5 @@ figure.tall img{width:100%;height:auto}
 .soc:hover{border-color:var(--gold)}
 .soc strong{color:var(--gold);font-family:var(--display)}
 .soc span{color:var(--mist);font-size:.98rem}
+
+.where{margin:-.6rem 0 1.4rem;color:var(--mist);font-size:1.05rem}
