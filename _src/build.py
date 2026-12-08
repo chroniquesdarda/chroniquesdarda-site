@@ -438,8 +438,7 @@ def newsletter(source):
     return f"""<section class="letter" aria-labelledby="letter-t">
   <p class="letter-h" id="letter-t">Recevoir la prochaine chronique</p>
   <p>Un e-mail à chaque nouvelle légende, rien d'autre. Désinscription en un clic.</p>
-  <form name="newsletter" method="POST" action="/merci/" data-netlify="true" netlify-honeypot="pot">
-    <input type="hidden" name="form-name" value="newsletter">
+  <form name="newsletter" method="POST" action="/api/newsletter">
     <input type="hidden" name="source" value="{source}">
     <p class="pot"><label>Ne pas remplir <input name="pot"></label></p>
     <label for="email-{source}">Votre adresse e-mail</label>
@@ -1432,7 +1431,7 @@ if __name__ == "__main__":
            "Inscription à la lettre des Chroniques d'Arda.")
     simple("/mentions-legales/", "Mentions légales", f"""
 <h2>Éditeur</h2><p>Les Chroniques d'Arda, site personnel non commercial édité par un particulier. Contact : <a href="mailto:contact@chroniquesdarda.fr">contact@chroniquesdarda.fr</a>.</p>
-<h2>Hébergement</h2><p>Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis, <a href="https://www.netlify.com">netlify.com</a>.</p>
+<h2>Hébergement</h2><p>Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis, <a href="https://www.cloudflare.com">cloudflare.com</a>.</p>
 <h2>Propriété intellectuelle</h2><p>Les textes, cartes et mises en page sont originaux. Les illustrations sont générées par intelligence artificielle. Les œuvres de J.R.R. Tolkien appartiennent à leurs ayants droit ; ce site de passionné n'est affilié ni au Tolkien Estate, ni à Middle-earth Enterprises, ni aux éditeurs.</p>
 <h2>Liens affiliés</h2><p>En tant que Partenaire Amazon, le site perçoit une commission sur les achats éligibles réalisés via les liens vers Amazon.fr, sans surcoût pour l'acheteur.</p>
 <h2>Données personnelles</h2><p>Le site n'utilise ni cookie publicitaire ni outil de mesure d'audience. Les vidéos YouTube ne sont chargées qu'après un clic sur le bouton de lecture. L'adresse e-mail laissée dans le formulaire d'inscription sert uniquement à envoyer les nouvelles chroniques ; elle n'est ni vendue ni partagée. Pour la faire supprimer, écrivez à contact@chroniquesdarda.fr.</p>

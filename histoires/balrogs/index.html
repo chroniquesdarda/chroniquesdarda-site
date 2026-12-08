@@ -132,8 +132,7 @@
 <section class="letter" aria-labelledby="letter-t">
   <p class="letter-h" id="letter-t">Recevoir la prochaine chronique</p>
   <p>Un e-mail à chaque nouvelle légende, rien d'autre. Désinscription en un clic.</p>
-  <form name="newsletter" method="POST" action="/merci/" data-netlify="true" netlify-honeypot="pot">
-    <input type="hidden" name="form-name" value="newsletter">
+  <form name="newsletter" method="POST" action="/api/newsletter">
     <input type="hidden" name="source" value="balrogs">
     <p class="pot"><label>Ne pas remplir <input name="pot"></label></p>
     <label for="email-balrogs">Votre adresse e-mail</label>
