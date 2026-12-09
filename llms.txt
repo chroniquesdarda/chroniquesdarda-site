@@ -10,6 +10,12 @@ Chaque récit commence par un résumé « L'essentiel », puis suit l'histoire c
 - [Sauron](https://chroniquesdarda.fr/histoires/sauron/): L'histoire complète de Sauron selon Tolkien : Mairon serviteur d'Aulë, lieutenant de Morgoth, Annatar et les Anneaux de Pouvoir, la chute de Númenor, la Dernière Alliance et sa fin.
 - [Galadriel](https://chroniquesdarda.fr/histoires/galadriel/): L'histoire complète de Galadriel selon Tolkien : la lumière des Deux Arbres, la révolte des Noldor, Nenya et la Lothlórien, l'épreuve de l'Anneau et le dernier navire.
 - [Gollum](https://chroniquesdarda.fr/histoires/gollum/): L'histoire complète de Gollum selon Tolkien : Sméagol et Déagol, le meurtre, cinq siècles sous les Monts Brumeux, Bilbon, la traque, Frodon et la Montagne du Destin. Avant le film The Hunt for Gollum.
+- [Morgoth](https://chroniquesdarda.fr/histoires/morgoth/): L'histoire complète de Morgoth (Melkor) selon Tolkien : la discorde de la Musique, les Silmarils, le duel contre Fingolfin, la Guerre de la Colère et la Porte de la Nuit.
+- [Les Nazgûl](https://chroniquesdarda.fr/histoires/nazgul/): L'histoire complète des Nazgûl selon Tolkien : les Neuf Anneaux, le Roi-Sorcier d'Angmar, Minas Morgul, la traque de l'Anneau, le Gué de Bruinen et la mort face à Éowyn.
+- [Les Balrogs](https://chroniquesdarda.fr/histoires/balrogs/): L'histoire complète des Balrogs selon Tolkien : esprits de feu corrompus par Morgoth, Gothmog, la mort de Fëanor, la chute de Gondolin, Glorfindel et le pont de Khazad-dûm.
+- [Númenor](https://chroniquesdarda.fr/histoires/numenor/): L'histoire complète de Númenor selon Tolkien : l'île offerte aux Edain, Elros, l'Interdit des Valar, Sauron conseiller d'Ar-Pharazôn, la Submersion et la fuite d'Elendil.
+- [Saroumane](https://chroniquesdarda.fr/histoires/saroumane/): L'histoire complète de Saroumane selon Tolkien : le premier des Istari, Orthanc, le palantír, la trahison d'Isengard, la colère des Ents, Sharcoux et la fin dans la Comté.
+- [Fëanor](https://chroniquesdarda.fr/histoires/feanor/): L'histoire complète de Fëanor selon Tolkien : l'esprit de feu, les Silmarils, le serment, le Fratricide d'Alqualondë, les navires de Losgar et sa mort face aux Balrogs.
 
 ## Fiches du glossaire
 - [Morgoth](https://chroniquesdarda.fr/glossaire/morgoth/): Qui est Morgoth, ou Melkor, dans l'œuvre de Tolkien : la discorde dans la Musique des Ainur, la destruction des Deux Arbres, le vol des Silmarils, Angband et sa chute à la fin du Premier Âge.

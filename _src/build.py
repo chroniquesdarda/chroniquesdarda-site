@@ -11,9 +11,54 @@ TAG = "chroniquesdar-21"
 # Podcast (Spotify for Creators). Apple Podcasts et Amazon Music : à ajouter quand l'émission y sera validée.
 PODCAST = [("Spotify", "https://open.spotify.com/show/7sJGSADaHwQPho7zvbRfig"),
            ("Apple Podcasts", "https://podcasts.apple.com/fr/podcast/id6844180414"),
-           ("Deezer", "https://www.deezer.com/fr/show/1003843862")]
+           ("Deezer", "https://www.deezer.com/fr/show/1003843862"),
+           ("Amazon Music", "https://music.amazon.fr/podcasts/8ce5ff29-a29a-4bff-9be0-ed26efae231a/les-chroniques-darda--les-lgendes-de-tolkien")]
 PODCAST_RSS = "https://anchor.fm/s/11b1da300/podcast/rss"
 PODCAST_EP = ["sauron", "beren-et-luthien", "galadriel", "les-enfants-de-hurin"]
+
+
+# Pages fortes (récits) et pages de soutien : chaque soutien renvoie vers sa page forte,
+# chaque page forte liste ses soutiens (maillage en silo).
+CLUSTERS = {
+    "sauron": ["/glossaire/anneaux-de-pouvoir/", "/questions/qui-a-forge-l-anneau-unique/", "/questions/difference-entre-sauron-et-morgoth/",
+               "/personnages/celebrimbor/", "/questions/comment-meurt-celebrimbor/", "/questions/que-deviennent-les-sept-anneaux-des-nains/",
+               "/glossaire/numenor/", "/glossaire/derniere-alliance/", "/glossaire/nazgul/", "/glossaire/maiar/"],
+    "beren-et-luthien": ["/glossaire/silmarils/", "/personnages/finrod/", "/personnages/dior/", "/glossaire/morgoth/", "/personnages/elwing/",
+                         "/genealogie/maison-de-finwe/"],
+    "les-enfants-de-hurin": ["/glossaire/morgoth/", "/personnages/fingon/", "/personnages/turgon/", "/personnages/tuor/", "/glossaire/gondolin/",
+                             "/glossaire/balrogs/"],
+    "galadriel": ["/personnages/finarfin/", "/personnages/finwe/", "/glossaire/feanor/", "/personnages/elrond/", "/questions/pourquoi-les-elfes-partent-vers-l-ouest/",
+                  "/glossaire/valar/", "/questions/qui-sont-les-valar/", "/genealogie/elrond-et-aragorn/"],
+    "gollum": ["/questions/pourquoi-frodon-n-a-pas-jete-l-anneau/", "/questions/pourquoi-les-aigles-n-ont-pas-emmene-frodon/", "/glossaire/gandalf/",
+               "/questions/gandalf-est-il-un-dieu/", "/questions/qui-est-tom-bombadil/", "/questions/qui-est-glorfindel/", "/personnages/aragorn/",
+               "/questions/pourquoi-arwen-devient-mortelle/"],
+}
+
+
+def pillar_of(path):
+    from new_stories import NEW_CLUSTERS
+    for k, v in {**NEW_CLUSTERS, **CLUSTERS}.items():
+        if path in v:
+            return k
+    return None
+
+
+def pillar_back(path):
+    k = pillar_of(path)
+    if not k:
+        return ""
+    st = next(x for x in STORIES if x.get("slug") == k)
+    return (f'<p class="pillar-back">📖 Toute l\'histoire, carte à l\'appui : <a href="/histoires/{k}/">{html.escape(st["title"])} : le récit complet</a>'
+            + (" (avec la vidéo)" if st.get("youtube") else "") + "</p>")
+
+
+def cluster_box(slug):
+    from new_stories import NEW_CLUSTERS
+    urls = {**CLUSTERS, **NEW_CLUSTERS}.get(slug, [])
+    if not urls:
+        return ""
+    li = "".join(f'<li><a href="{u}">{html.escape(title_of(u))}</a></li>' for u in urls)
+    return (f'<nav class="cluster" aria-labelledby="cl-t"><h2 id="cl-t">Pour approfondir {html.escape(ABOUT[slug][0])}</h2><ul>{li}</ul></nav>')
 
 
 def podcast_links(sep=" · "):
@@ -233,6 +278,9 @@ STORIES = [
 
 # Carte du voyage de Túrin : coordonnées dans l'espace 1902 px de la carte peinte,
 # recadrée sur x 660-1400, y 60-440.
+from new_stories import NEW_STORIES, NEW_H1, NEW_ABOUT_2, NEW_CLUSTERS
+_sleep = [x for x in STORIES if not x.get("slug")]
+STORIES = [x for x in STORIES if x.get("slug")] + NEW_STORIES + _sleep
 H1_SUB = {'les-enfants-de-hurin': 'le résumé complet de la légende', 'beren-et-luthien': 'le résumé complet de la légende', 'sauron': "toute son histoire, de Mairon à l'Œil", 'galadriel': "toute son histoire, de Valinor à l'Anneau", 'gollum': 'toute son histoire, de Sméagol à la Montagne du Destin'}
 
 META = {'/': ("Les Chroniques d'Arda : les légendes de Tolkien", 'Les grandes légendes de Tolkien racontées en entier, en vidéo et à lire : Húrin, Beren et Lúthien, Sauron, Galadriel, Gollum… avec des cartes.'), '/histoires/les-enfants-de-hurin/': ('Les Enfants de Húrin : résumé complet avec carte', 'Résumé complet des Enfants de Húrin : la malédiction de Morgoth, Beleg, Nargothrond, le dragon Glaurung et Nienor, carte à l\'appui.'), '/histoires/beren-et-luthien/': ('Beren et Lúthien : résumé complet de la légende', "Résumé complet de Beren et Lúthien : l'anneau de Finrod, Huan, Sauron vaincu, le Silmaril arraché à Morgoth et le choix de Lúthien."), '/histoires/sauron/': ("Sauron : toute son histoire, de Mairon à l'Œil", "L'histoire complète de Sauron : Mairon, lieutenant de Morgoth, Annatar et les Anneaux, la chute de Númenor, la Dernière Alliance et sa fin."), '/histoires/galadriel/': ("Galadriel : toute son histoire, de Valinor à l'Anneau", "L'histoire complète de Galadriel selon Tolkien : les Deux Arbres, la révolte des Noldor, Nenya, la Lórien et le refus de l'Anneau."), '/histoires/gollum/': ("Gollum : toute l'histoire de Sméagol (Tolkien)", "L'histoire complète de Gollum : Sméagol et Déagol, cinq siècles sous la montagne, Bilbon, la traque et la Montagne du Destin. Avant le film."), '/glossaire/morgoth/': ('Morgoth (Melkor) : le premier Seigneur des Ténèbres', 'Qui est Morgoth (Melkor) chez Tolkien : la discorde des Ainur, les Deux Arbres, le vol des Silmarils, Angband et sa chute dans le Vide.'), '/glossaire/feanor/': ('Fëanor : le créateur des Silmarils chez Tolkien', "Qui est Fëanor dans Le Silmarillion : les Silmarils, le serment, le massacre d'Alqualondë, les navires de Losgar et sa mort au Beleriand."), '/glossaire/silmarils/': ('Les Silmarils : les joyaux de Fëanor et leur destin', 'Que sont les Silmarils de Tolkien : les joyaux de Fëanor, leur vol par Morgoth, et leur destin dans le ciel, la terre et la mer.'), '/glossaire/anneaux-de-pouvoir/': ('Les Anneaux de Pouvoir : qui les a forgés et portés', "Les Anneaux de Pouvoir de Tolkien : les Trois, les Sept, les Neuf et l'Unique. Qui les a forgés, qui les porte, ce qu'ils deviennent."), '/glossaire/numenor/': ("Númenor : l'histoire de l'île engloutie de Tolkien", "L'histoire de Númenor : l'île offerte aux Hommes, Sauron conseiller d'Ar-Pharazôn, l'engloutissement, et l'origine d'Aragorn."), '/glossaire/nazgul/': ('Les Nazgûl : qui sont les Neuf Cavaliers Noirs ?', "Qui sont les Nazgûl : neuf rois asservis par Sauron, le Roi-Sorcier d'Angmar, Minas Morgul, la traque de Frodon et leur fin."), '/glossaire/gandalf/': ('Gandalf : qui est vraiment le magicien gris ?', "Qui est Gandalf : Olórin le Maia, l'un des cinq Istari, porteur de l'Anneau de Feu, mort face au Balrog et revenu en Gandalf le Blanc."), '/glossaire/saroumane/': ('Saroumane : comment le chef des magiciens a trahi', "L'histoire de Saroumane : chef des Istari, seigneur d'Orthanc, piégé par le palantír, vaincu par les Ents, tué dans la Comté."), '/glossaire/derniere-alliance/': ('La Dernière Alliance des Elfes et des Hommes', "La Dernière Alliance des Elfes et des Hommes : Dagorlad, le siège de Barad-dûr, le duel contre Sauron, Isildur et l'Anneau."), '/guides/par-ou-commencer-tolkien/': ("Par où commencer Tolkien ? L'ordre de lecture", 'Dans quel ordre lire Tolkien : Le Hobbit, Le Seigneur des Anneaux, Les Enfants de Húrin, Le Silmarillion… avec les traductions françaises.'), '/chronologie-des-ages/': ('Chronologie de Tolkien : les Âges de la Terre du Milieu', "La chronologie de Tolkien Âge par Âge : les Années des Arbres, Morgoth, Númenor, les Anneaux et la Guerre de l'Anneau, avec les dates clés."), '/glossaire/': ('Glossaire de Tolkien : les noms expliqués', "Les noms de l'univers de Tolkien expliqués simplement : Morgoth, Fëanor, Silmarils, Valar, Nazgûl, Gandalf… avec des fiches illustrées."), '/a-propos/': ("À propos des Chroniques d'Arda", "Qui sont Les Chroniques d'Arda : nos sources (les livres de Tolkien), notre méthode, et ce qui est fait avec l'IA sur la chaîne et le site.")}
@@ -245,6 +293,9 @@ META.update({
  "/glossaire/musique-des-ainur/": ("La Musique des Ainur : la création selon Tolkien", "L'Ainulindalë expliqué : Ilúvatar, les Ainur et la Grande Musique, la discorde de Melkor, la Vision, et les Valar Manwë, Varda, Ulmo, Aulë."),
 })
 ABOUT = {'les-enfants-de-hurin': ('Les Enfants de Húrin', 'des Enfants de Húrin'), 'beren-et-luthien': ('Beren et Lúthien', 'de Beren et Lúthien'), 'sauron': ('Sauron', "de l'histoire de Sauron"), 'galadriel': ('Galadriel', "de l'histoire de Galadriel"), 'gollum': ('Gollum', "de l'histoire de Gollum"), 'morgoth': ('Morgoth', ''), 'feanor': ('Fëanor', ''), 'silmarils': ('les Silmarils', ''), 'anneaux-de-pouvoir': ('les Anneaux de Pouvoir', ''), 'numenor': ('Númenor', ''), 'balrogs': ('les Balrogs', ''), 'gondolin': ('Gondolin', ''), 'earendil': ('Eärendil', ''), 'musique-des-ainur': ('la Musique des Ainur', ''), 'valar': ('les Valar', ''), 'maiar': ('les Maiar', ''), 'nazgul': ('les Nazgûl', ''), 'gandalf': ('Gandalf', ''), 'saroumane': ('Saroumane', ''), 'derniere-alliance': ('la Dernière Alliance', '')}
+H1_SUB.update(NEW_H1)
+for _k, _v in NEW_ABOUT_2.items():
+    ABOUT[_k] = (ABOUT.get(_k, (_k, ""))[0], _v)
 
 OG = {}
 import hashlib
@@ -279,7 +330,7 @@ FONTS = """<link rel="preload" href="/assets/fonts/ebgaramond.woff2" as="font" t
 ORG = {"@context": "https://schema.org", "@type": "Organization", "@id": SITE + "/#org", "name": "Les Chroniques d'Arda",
        "url": SITE + "/", "logo": SITE + "/assets/img/site/logo-512.png", "email": "contact@chroniquesdarda.fr",
        "description": "Chaîne YouTube et site francophones qui racontent en entier les légendes de J.R.R. Tolkien, avec des cartes des voyages.",
-       "sameAs": [YT, "https://www.tiktok.com/@chroniquesdarda", "https://www.instagram.com/leschroniquesdarda/"]}
+       "sameAs": [YT, "https://www.tiktok.com/@chroniquesdarda", "https://www.instagram.com/leschroniquesdarda/", "https://www.facebook.com/profile.php?id=61597556481162"]}
 
 
 def ld(obj):
@@ -334,10 +385,12 @@ def head(title, desc, path, image, extra=""):
 <header class="top">
   <a class="brand" href="/"><img src="/assets/img/site/logo-512.png" alt="" width="36" height="36"><span>Les Chroniques d'Arda</span></a>
   <nav aria-label="Navigation principale">
-    <a href="/#recits">Les récits</a>
-    <a href="/glossaire/">Glossaire</a>
-    <a href="/chronologie-des-ages/">Chronologie</a>
+    <a href="/histoires/">Récits</a>
+    <a href="/personnages/">Personnages</a>
     <a href="/questions/">Questions</a>
+    <a href="/guides/">Guides</a>
+    <a href="/chronologie-des-ages/">Chronologie</a>
+    <a href="/podcast/">Podcast</a>
   </nav>
 </header>
 """
@@ -354,7 +407,7 @@ def foot():
       <p>Les légendes de Tolkien racontées en entier, carte à l'appui. Une vidéo et un récit écrit par légende, d'après les livres.</p>
       <p><a class="btn" href="{YT}?sub_confirmation=1" rel="noopener">S'abonner sur YouTube</a></p>
     </div>
-    <nav class="foot-col" aria-label="Les récits"><p class="foot-h">Les récits</p><ul>{rec}</ul></nav>
+    <nav class="foot-col" aria-label="Les récits"><p class="foot-h">Les récits</p><ul><li><a href="/univers/seigneurs-des-tenebres/">Les Seigneurs des Ténèbres</a></li><li><a href="/univers/grandes-legendes/">Les grandes légendes</a></li><li><a href="/univers/heros-et-sages/">Les héros et les sages</a></li>{rec}</ul></nav>
     <nav class="foot-col" aria-label="Comprendre Tolkien"><p class="foot-h">Comprendre Tolkien</p><ul>
       <li><a href="/guides/par-ou-commencer-tolkien/">Par où commencer Tolkien</a></li>
       <li><a href="/chronologie-des-ages/">Chronologie des Âges</a></li>
@@ -362,18 +415,20 @@ def foot():
       <li><a href="/guides/anneaux-de-pouvoir-saison-3-ce-que-disent-les-livres/">Anneaux de Pouvoir saison 3 : les livres</a></li>
       <li><a href="/questions/">Les questions sur Tolkien</a></li>
       <li><a href="/personnages/">Les personnages</a></li>
+      <li><a href="/lieux/">Les lieux de la Terre du Milieu</a></li>
       <li><a href="/genealogie/maison-de-finwe/">Arbre de la maison de Finwë</a></li>
       <li><a href="/genealogie/elrond-et-aragorn/">Arbre d'Elrond à Aragorn</a></li>{fic}</ul></nav>
     <nav class="foot-col" aria-label="La chaîne"><p class="foot-h">Nous suivre</p><ul>
       <li><a href="{YT}" rel="noopener">YouTube</a></li>
       <li><a href="https://www.tiktok.com/@chroniquesdarda" rel="noopener">TikTok</a></li>
       <li><a href="https://www.instagram.com/leschroniquesdarda/" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.facebook.com/profile.php?id=61597556481162" rel="noopener">Facebook</a></li>
       <li><a href="/podcast/">Le podcast</a> ({podcast_links(", ")})</li>
       <li><a href="mailto:contact@chroniquesdarda.fr">contact@chroniquesdarda.fr</a></li>
       <li><a href="/a-propos/">À propos</a></li>
       <li><a href="/mentions-legales/">Mentions légales</a></li></ul></nav>
   </div>
-  <p class="foot-legal small">Site de passionné, non affilié au Tolkien Estate ni à Middle-earth Enterprises. Illustrations générées par IA, cartes et textes originaux.
+  <p class="foot-legal small">Site de passionné, indépendant, non affilié au Tolkien Estate, à Middle-earth Enterprises, à Warner Bros. ni à Amazon. Résumés et commentaires rédigés avec nos propres mots : ce site ne reproduit pas les livres de Tolkien. Illustrations générées par IA, cartes et textes originaux.
   Les liens vers Amazon sont des liens affiliés : la chaîne touche une petite commission sur les achats éligibles, sans surcoût pour vous.</p>
 </footer>
 <script src="/assets/js/site.js?v={ASSET_V['js']}" defer></script>
@@ -386,8 +441,7 @@ def newsletter(source):
     return f"""<section class="letter" aria-labelledby="letter-t">
   <p class="letter-h" id="letter-t">Recevoir la prochaine chronique</p>
   <p>Un e-mail à chaque nouvelle légende, rien d'autre. Désinscription en un clic.</p>
-  <form name="newsletter" method="POST" action="/merci/" data-netlify="true" netlify-honeypot="pot">
-    <input type="hidden" name="form-name" value="newsletter">
+  <form name="newsletter" method="POST" action="/api/newsletter">
     <input type="hidden" name="source" value="{source}">
     <p class="pot"><label>Ne pas remplir <input name="pot"></label></p>
     <label for="email-{source}">Votre adresse e-mail</label>
@@ -472,6 +526,10 @@ AUTOLINK = [
     ("Fingon", "/personnages/fingon/"), ("Turgon", "/personnages/turgon/"), ("Finrod", "/personnages/finrod/"), ("Celebrimbor", "/personnages/celebrimbor/"),
     ("Idril", "/personnages/idril/"), ("Tuor", "/personnages/tuor/"), ("Dior", "/personnages/dior/"), ("Elwing", "/personnages/elwing/"),
     ("Elros", "/personnages/elros/"), ("Elrond", "/personnages/elrond/"), ("Aragorn", "/personnages/aragorn/"), ("Glorfindel", "/questions/qui-est-glorfindel/"), ("Arwen", "/questions/pourquoi-arwen-devient-mortelle/"),
+    ("Fondcombe", "/lieux/fondcombe/"), ("Minas Tirith", "/lieux/minas-tirith/"), ("Mordor", "/lieux/mordor/"), ("Moria", "/lieux/la-moria/"),
+    ("Khazad-dûm", "/lieux/la-moria/"), ("Fangorn", "/lieux/fangorn/"), ("la Comté", "/lieux/la-comte/"),
+    ("Lothlórien", "/lieux/la-lorien/"), ("la Lórien", "/lieux/la-lorien/"), ("Havres Gris", "/lieux/les-havres-gris/"), ("Isengard", "/lieux/isengard/"),
+    ("Erebor", "/lieux/erebor/"), ("Montagne Solitaire", "/lieux/erebor/"),
 ]
 
 
@@ -560,7 +618,7 @@ def article(story):
     imgs += [{"@type": "ImageObject", "url": SITE + story["img_dir"] + n + "-1600.webp", "caption": c}
              for n, a, c in re.findall(r"\[\[img:([^|]+)\|([^|]+)\|([^\]]+)\]\]", srcmd)]
     lds[0]["image"] = imgs
-    extra = "".join(ld(x) for x in lds) + crumbs([("Accueil", "/"), ("Les récits", "/#recits"), (story["title"], path)])
+    extra = "".join(ld(x) for x in lds) + crumbs([("Accueil", "/"), ("Les récits", "/histoires/"), (story["title"], path)])
     if story.get("faq"):
         extra += faq_ld(story["faq"])
     toc_html = "".join(f'<li><a href="#{i}">{html.escape(t)}</a></li>' for i, t in toc)
@@ -598,7 +656,7 @@ def article(story):
   <header class="story-head">
     <img class="story-bg" src="{hero}-1600.webp" srcset="{hero}-800.webp 800w, {hero}-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="{html.escape(story['hero_alt'])}" fetchpriority="high">
     <div class="story-title">
-      {crumbs_nav([("Accueil", "/"), ("Les récits", "/#recits"), (story["title"], path)])}
+      {crumbs_nav([("Accueil", "/"), ("Les récits", "/histoires/"), (story["title"], path)])}
       <p class="kicker">{html.escape(story['kicker'])}</p>
       <h1>{html.escape(story['title'])}<span class="h1-sub">{html.escape(H1_SUB.get(story['slug'], ''))}</span></h1>
       <p class="lede">{html.escape(story['lede'])}</p>
@@ -617,6 +675,7 @@ def article(story):
 
   {pers}
   {faq}
+  {cluster_box(story['slug'])}
 
   <aside class="books" aria-labelledby="books-t">
     <h2 id="books-t">Quel livre lire sur {html.escape(ABOUT[story['slug']][0])} ?</h2>
@@ -645,29 +704,83 @@ def card(s):
             f'<span class="card-p">{html.escape(s["card_pitch"])}</span><span class="card-a">{kind}</span></a>')
 
 
+UNIVERS = [
+    {"slug": "seigneurs-des-tenebres", "title": "Les Seigneurs des Ténèbres", "img": "/assets/img/morgoth/hero",
+     "names": "Morgoth · Sauron · les Balrogs · les Nazgûl · Saroumane", "pitch": "Les méchants qui ont façonné la Terre du Milieu.",
+     "seo": "Les méchants de Tolkien : Morgoth, Sauron, Balrogs, Nazgûl, Saroumane",
+     "desc": "Tous les méchants de Tolkien racontés en entier : Morgoth, Sauron, les Balrogs, les Nazgûl et Saroumane, d'après Le Silmarillion et Le Seigneur des Anneaux.",
+     "intro": "Avant d'être des monstres, ils étaient presque tous des êtres de lumière. Morgoth, le plus puissant des Ainur ; Sauron, son serviteur devenu maître ; les Balrogs, esprits de feu corrompus ; les Nazgûl, rois changés en spectres ; Saroumane, le plus sage des magiciens. Voici comment ils sont tombés, et ce qu'ils ont fait à la Terre du Milieu.",
+     "stories": ["morgoth", "sauron", "balrogs", "nazgul", "saroumane"],
+     "more": ["/questions/difference-entre-sauron-et-morgoth/", "/questions/les-balrogs-ont-ils-des-ailes/", "/questions/qui-a-forge-l-anneau-unique/", "/glossaire/anneaux-de-pouvoir/", "/glossaire/maiar/"]},
+    {"slug": "grandes-legendes", "title": "Les grandes légendes", "img": "/assets/img/feanor/hero",
+     "names": "Beren et Lúthien · Húrin · Fëanor · Númenor", "pitch": "Les histoires du Silmarillion, racontées en entier.",
+     "seo": "Les grandes légendes du Silmarillion racontées en entier",
+     "desc": "Les grands récits du Silmarillion racontés en entier : Beren et Lúthien, les Enfants de Húrin, Fëanor et les Silmarils, la chute de Númenor.",
+     "intro": "Le Silmarillion est une mythologie entière, des Silmarils de Fëanor à l'engloutissement de Númenor. Ses plus belles légendes se lisent comme des romans : un amour plus fort que la mort, une famille maudite, un serment qui déchire tout un peuple, un royaume englouti par l'orgueil. Les voici, racontées du début à la fin.",
+     "stories": ["beren-et-luthien", "les-enfants-de-hurin", "feanor", "numenor"],
+     "more": ["/guides/le-silmarillion-resume-chapitre-par-chapitre/", "/glossaire/silmarils/", "/glossaire/musique-des-ainur/", "/glossaire/gondolin/", "/glossaire/earendil/"]},
+    {"slug": "heros-et-sages", "title": "Les héros et les sages", "img": "/assets/img/galadriel/havres-gris",
+     "names": "Galadriel · Gandalf · Gollum · Elrond", "pitch": "Ceux qui ont résisté à l'Ombre, ou qui ont cédé.",
+     "seo": "Les héros de Tolkien : Galadriel, Gandalf, Gollum, Elrond, Aragorn",
+     "desc": "Les héros et les sages de Tolkien : Galadriel, Gandalf, Gollum, Elrond, Aragorn et les autres, leur histoire complète d'après les livres.",
+     "intro": "Face à l'Ombre, il y a ceux qui résistent, et ceux qui cèdent. Galadriel refuse l'Anneau après des millénaires de lutte ; Gandalf se sacrifie sur le pont de Khazad-dûm ; Gollum, lui, a tout perdu, et sauve pourtant le monde. Leurs histoires traversent les trois Âges.",
+     "stories": ["galadriel", "gollum"],
+     "more": ["/glossaire/gandalf/", "/personnages/elrond/", "/personnages/aragorn/", "/questions/qui-est-tom-bombadil/", "/questions/qui-est-glorfindel/", "/questions/gandalf-est-il-un-dieu/"]},
+]
+
+HERO_SLIDES = [("/assets/img/site/beleriand-2400.webp", "Des Arbres de Valinor à la fin de l'Anneau, suivez chaque légende sur la carte."),
+               ("/assets/img/balrogs/hero-1600.webp", "Les démons de feu de Morgoth, de Gondolin au pont de Khazad-dûm."),
+               ("/assets/img/morgoth/hero-1600.webp", "Avant Sauron, il y avait un autre Seigneur des Ténèbres."),
+               ("/assets/img/numenor/engloutissement-1600.webp", "Un royaume englouti en une seule nuit : l'Atlantide de Tolkien.")]
+
+FOLLOW = [("YouTube", YT, "Une nouvelle légende chaque jeudi"),
+          ("Instagram", "https://www.instagram.com/leschroniquesdarda/", "Reels et carrousels"),
+          ("TikTok", "https://www.tiktok.com/@chroniquesdarda", "Les légendes en une minute"),
+          ("Facebook", "https://www.facebook.com/profile.php?id=61597556481162", "Les nouveautés de la semaine"),
+          ("Podcast", "/podcast/", "Spotify, Apple, Deezer, Amazon Music")]
+
+
+def follow_strip():
+    li = "".join(f'<a class="soc" href="{u}"{"" if u.startswith("/") else " rel=\"noopener\""}><strong>{n}</strong><span>{d}</span></a>' for n, u, d in FOLLOW)
+    return f'<section class="follow" aria-labelledby="fol-t"><h2 id="fol-t">Suivez les Chroniques</h2><div class="socs">{li}</div></section>'
+
+
+def door(u):
+    return (f'<a class="door" href="/univers/{u["slug"]}/"><img src="{u["img"]}-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async">'
+            f'<span class="door-t">{html.escape(u["title"])}</span><span class="door-n">{html.escape(u["names"])}</span>'
+            f'<span class="door-p">{html.escape(u["pitch"])}</span></a>')
+
+
 def home():
-    cards = "".join(card(s) for s in STORIES)
+    vids = [x for x in STORIES if x.get("youtube")]
+    cards = "".join(card(x) for x in (vids + [x for x in STORIES if not x.get("youtube")])[:6])
     site_ld = {"@context": "https://schema.org", "@type": "WebSite", "name": "Les Chroniques d'Arda", "url": SITE + "/", "inLanguage": "fr",
-          "sameAs": [YT, "https://www.tiktok.com/@chroniquesdarda", "https://www.instagram.com/leschroniquesdarda/"]}
+          "sameAs": [YT, "https://www.tiktok.com/@chroniquesdarda", "https://www.instagram.com/leschroniquesdarda/", "https://www.facebook.com/profile.php?id=61597556481162"]}
+    slides = ""
+    for i, (u, c) in enumerate(HERO_SLIDES):
+        src = f'src="{u}" fetchpriority="high"' if i == 0 else f'data-src="{u}"'
+        slides += f'<figure class="slide{" on" if i == 0 else ""}"><img {src} alt="" width="1600" height="900"><figcaption>{html.escape(c)}</figcaption></figure>'
     page = head("Les Chroniques d'Arda : les légendes de Tolkien racontées carte à l'appui",
-                "Les grandes histoires de Tolkien racontées en entier, en vidéo et à lire : Les Enfants de Húrin, Beren et Lúthien, Sauron, Galadriel… avec des cartes du Beleriand et de la Terre du Milieu.",
+                "Les grandes histoires de Tolkien racontées en entier, en vidéo et à lire : Morgoth, Sauron, les Balrogs, Beren et Lúthien, Galadriel… avec des cartes du Beleriand et de la Terre du Milieu.",
                 "/", "/assets/img/site/beleriand-1200.webp", ld(site_ld))
     page += f"""<main id="contenu">
-<section class="hero">
-  <img class="hero-map" src="/assets/img/site/beleriand-2400.webp" srcset="/assets/img/site/beleriand-1200.webp 1200w, /assets/img/site/beleriand-2400.webp 2400w" sizes="100vw" width="2400" height="1043" alt="Carte peinte du Beleriand : la mer à l'ouest, les montagnes et le volcan d'Angband au nord" fetchpriority="high">
-  <div class="hero-text">
+<section class="hero2" aria-label="Les Chroniques d'Arda">{slides}
+  <div class="hero2-text">
     <h1>Les Chroniques d'Arda<span class="h1-sub">les légendes de Tolkien racontées en entier</span></h1>
-    <p>Les grandes légendes de Tolkien, racontées en entier et suivies sur la carte, du Premier Âge à la Guerre de l'Anneau.</p>
-    <p class="cta"><a class="btn" href="#recits">Lire les récits</a> <a class="btn ghost" href="{YT}" rel="noopener">La chaîne YouTube</a></p>
+    <p class="cta"><a class="btn" href="#univers">Entrer dans une légende</a></p>
   </div>
 </section>
-<section class="intro-home">
-  <p>Chaque légende a sa vidéo et son récit écrit, avec la carte des voyages, les noms des lieux et la chronologie. De quoi retrouver une histoire du <i>Silmarillion</i> en dix minutes de lecture, ou la découvrir avant d'ouvrir le livre.</p>
+<section class="doors" id="univers" aria-labelledby="univ-t">
+  <h2 id="univ-t">Choisissez votre porte d'entrée</h2>
+  <p>Trois univers, une légende complète derrière chaque nom, en vidéo et à lire, carte à l'appui.</p>
+  <div class="door-grid">{"".join(door(u) for u in UNIVERS)}</div>
 </section>
 <section class="recits" id="recits" aria-labelledby="recits-t">
-  <h2 id="recits-t">Les récits</h2>
+  <h2 id="recits-t">Les dernières légendes</h2>
   <div class="cards">{cards}</div>
+  <p><a class="btn ghost" href="/histoires/">Tous les récits, classés par Âge</a></p>
 </section>
+{follow_strip()}
 {newsletter('accueil')}
 </main>
 """
@@ -675,8 +788,85 @@ def home():
     write("/", page)
 
 
+def univers_page(u):
+    path = f"/univers/{u['slug']}/"
+    by = {x["slug"]: x for x in STORIES if x.get("slug")}
+    cs = "".join(card(by[k]) for k in u["stories"] if k in by)
+    more = "".join(f'<li><a href="{m}">{html.escape(title_of(m))}</a></li>' for m in u["more"])
+    others = "".join(door(o) for o in UNIVERS if o["slug"] != u["slug"])
+    extra = crumbs([("Accueil", "/"), (u["title"], path)])
+    page = head(u["seo"] + " | Les Chroniques d'Arda", u["desc"], path, u["img"] + "-1600.webp", extra)
+    page += f"""<main id="contenu">
+<header class="story-head">
+  <img class="story-bg" src="{u['img']}-1600.webp" srcset="{u['img']}-800.webp 800w, {u['img']}-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="" fetchpriority="high">
+  <div class="story-title">
+    {crumbs_nav([("Accueil", "/"), (u["title"], path)])}
+    <h1>{html.escape(u['title'])}<span class="h1-sub">{html.escape(u['names'])}</span></h1>
+    <p class="lede">{html.escape(u['intro'])}</p>
+  </div>
+</header>
+<section class="recits" aria-labelledby="u-rec"><h2 id="u-rec">Les récits</h2><div class="cards">{cs}</div></section>
+<nav class="cluster" aria-labelledby="u-more"><h2 id="u-more">Pour aller plus loin</h2><ul>{more}</ul></nav>
+<section class="doors" aria-labelledby="u-oth"><h2 id="u-oth">Les autres univers</h2><div class="door-grid">{others}</div></section>
+{follow_strip()}
+{newsletter('univers')}
+</main>"""
+    page += foot()
+    write(path, page)
+
+AGES = [("Premier Âge", "Les guerres contre Morgoth pour les Silmarils, au Beleriand."),
+        ("Second Âge", "Númenor, les Anneaux de Pouvoir et la Dernière Alliance."),
+        ("Troisième Âge", "La Guerre de l'Anneau et ce qui la précède."),
+        ("Les trois Âges", "Des personnages et des créatures qui traversent toute l'histoire de la Terre du Milieu.")]
+
+
+def histoires_hub():
+    path = "/histoires/"
+    blocks = ""
+    for k, d in AGES:
+        cs = "".join(card(s) for s in STORIES if s.get("slug") and s["kicker"] == k)
+        if cs:
+            blocks += f'<section class="recits"><h2>{html.escape(k)}</h2><p>{html.escape(d)}</p><div class="cards">{cs}</div></section>'
+    extra = crumbs([("Accueil", "/"), ("Les récits", path)])
+    page = head("Les récits de Tolkien : toutes les légendes racontées en entier | Les Chroniques d'Arda",
+                "Toutes les grandes légendes de Tolkien racontées en entier, en vidéo et à lire, avec la carte : Húrin, Beren et Lúthien, Sauron, Galadriel, Gollum…",
+                path, "/assets/img/site/beleriand-1200.webp", extra)
+    page += f"""<main id="contenu" class="plain hub">
+{crumbs_nav([("Accueil", "/"), ("Les récits", path)])}
+<h1>Les récits<span class="h1-sub">les légendes de Tolkien racontées en entier</span></h1>
+<p>Chaque récit raconte une légende du début à la fin, d'après les livres, avec la carte des voyages, les personnages et sa vidéo. Nouveau récit chaque semaine, le jeudi.</p>
+{blocks}
+<p>Pour aller plus loin : <a href="/personnages/">les personnages</a>, <a href="/questions/">les questions</a>, <a href="/chronologie-des-ages/">la chronologie des Âges</a> et <a href="/podcast/">le podcast</a>.</p>
+</main>{newsletter('histoires')}"""
+    page += foot()
+    write(path, page)
+
+
+GUIDES = [("/guides/par-ou-commencer-tolkien/", "Par où commencer Tolkien ?", "L'ordre de lecture conseillé, livre par livre."),
+          ("/guides/le-silmarillion-resume-chapitre-par-chapitre/", "Le Silmarillion résumé chapitre par chapitre", "Le fil conducteur pour lire ou relire Le Silmarillion."),
+          ("/guides/anneaux-de-pouvoir-saison-3-ce-que-disent-les-livres/", "Les Anneaux de Pouvoir saison 3 : ce que disent les livres", "Le Second Âge selon Tolkien, pour suivre la série."),
+          ("/chronologie-des-ages/", "La chronologie des Âges", "Des Arbres de Valinor à la fin de l'Anneau."),
+          ("/glossaire/", "Le glossaire de Tolkien", "Les noms du Silmarillion et du Seigneur des Anneaux.")]
+
+
+def guides_hub():
+    path = "/guides/"
+    li = "".join(f'<li><a href="{u}"><strong>{html.escape(t)}</strong></a><br><span class="small">{html.escape(d)}</span></li>' for u, t, d in GUIDES)
+    extra = crumbs([("Accueil", "/"), ("Guides", path)])
+    page = head("Guides Tolkien : par où commencer, Silmarillion résumé, chronologie | Les Chroniques d'Arda",
+                "Les guides pour lire et comprendre Tolkien : ordre de lecture, Silmarillion résumé chapitre par chapitre, Anneaux de Pouvoir, chronologie et glossaire.",
+                path, "/assets/img/site/beleriand-1200.webp", extra)
+    page += f"""<main id="contenu" class="plain">
+{crumbs_nav([("Accueil", "/"), ("Guides", path)])}
+<h1>Les guides<span class="h1-sub">pour lire et comprendre Tolkien</span></h1>
+<ul class="guide-list">{li}</ul>
+</main>"""
+    page += foot()
+    write(path, page)
+
+
 def simple(path, title, inner, desc):
-    page = head(title + " | Les Chroniques d'Arda", desc, path, "/assets/img/site/beleriand-1200.webp", '<meta name="robots" content="noindex">' if path == "/merci/" else "")
+    page = head(title + " | Les Chroniques d'Arda", desc, path, "/assets/img/site/beleriand-1200.webp", '<meta name="robots" content="noindex">' if path in ("/merci/", "/404/") else "")
     page += f'<main id="contenu" class="plain"><h1>{html.escape(title)}</h1>{inner}</main>' + foot()
     write(path, page)
 
@@ -802,12 +992,12 @@ def write(path, content):
 def sitemap():
     urls = (["/", "/guides/par-ou-commencer-tolkien/", "/chronologie-des-ages/", "/glossaire/"] + [f"/histoires/{s['slug']}/" for s in STORIES if s.get("slug")]
             + [f"/glossaire/{f['slug']}/" for f in FICHES] + ["/questions/"] + [f"{q.get('base', '/questions/')}{q['slug']}/" for q in QUESTIONS]
-            + [f"/genealogie/{t['slug']}/" for t in TREES] + ["/personnages/"] + [f"/personnages/{c['slug']}/" for c in PERSONNAGES] + ["/podcast/", "/a-propos/", "/mentions-legales/"])
+            + [f"/genealogie/{t['slug']}/" for t in TREES] + ["/personnages/"] + [f"/personnages/{c['slug']}/" for c in PERSONNAGES] + ["/histoires/", "/guides/"] + [f"/univers/{u['slug']}/" for u in UNIVERS] + ["/lieux/"] + [f"/lieux/{c['slug']}/" for c in LIEUX] + ["/podcast/", "/a-propos/", "/mentions-legales/"])
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
     for u in urls:
         p = os.path.join(ROOT, u.strip("/"), "index.html") if u != "/" else os.path.join(ROOT, "index.html")
         imgs = []
-        for m in re.findall(r'<img[^>]+src="(/assets/img/(?:hurin|beren|sauron|galadriel|gollum|lore|site/beleriand)[^"]+?(?:-1600|-2400)?\.webp)"', open(p, encoding="utf-8").read()):
+        for m in re.findall(r'<img[^>]+src="(/assets/img/(?:hurin|beren|sauron|galadriel|gollum|lore|lieux|site/beleriand)[^"]+?(?:-1600|-2400)?\.webp)"', open(p, encoding="utf-8").read()):
             if m not in imgs and "-800" not in m:
                 imgs.append(m)
         im = "".join(f"<image:image><image:loc>{SITE}{x}</image:loc></image:image>" for x in imgs)
@@ -883,6 +1073,7 @@ def fiche(f):
     </div>
   </header>
   {ess}
+  <div class="pb-wrap">{pillar_back(path)}</div>
   <nav class="toc" aria-label="Sommaire"><p>Sommaire</p><ol>{''.join(toc)}</ol></nav>
   <div class="prose">
 {chr(10).join(body)}
@@ -988,6 +1179,9 @@ def title_of(url):
     for c in PERSONNAGES:
         if url == f"/personnages/{c['slug']}/":
             return f"Qui est {c['name']} ?"
+    for c in LIEUX:
+        if url == f"/lieux/{c['slug']}/":
+            return f"{c['name']}, {c['kicker']}"
     for st in STORIES:
         if st.get("slug") and url == f"/histoires/{st['slug']}/":
             return st["title"] + " : le récit complet"
@@ -1023,6 +1217,7 @@ def question(q):
   {crumbs_nav([("Accueil", "/"), ("Questions", "/questions/"), (q["q"], path)])}
   <h1>{html.escape(q['q'])}</h1>
   <div class="answer"><p class="answer-k">La réponse courte</p><p>{q['answer']}</p></div>
+  {pillar_back(path)}
   <img class="q-img" src="{q['img']}" width="1600" height="900" alt="{html.escape(q['img_alt'])}" loading="lazy" decoding="async">
   <div class="prose">{''.join(secs)}</div>
   <aside class="books" aria-labelledby="books-t">
@@ -1166,6 +1361,7 @@ def personnage(c):
   {crumbs_nav([("Accueil", "/"), ("Personnages", "/personnages/"), (c["name"], path)])}
   <h1>{html.escape(c['name'])}<span class="h1-sub">{html.escape(c['role'])}</span></h1>
   <div class="answer"><p class="answer-k">Qui est {html.escape(c['name'])} ?</p><p>{c['answer']}</p></div>
+  {pillar_back(path)}
   {img}
   <div class="prose"><h2>L'histoire de {html.escape(c['name'])}</h2>{''.join(body)}</div>
   <nav class="rel" aria-labelledby="rel-t"><h2 id="rel-t">Pour aller plus loin</h2><ul>{rel}<li><a href="/personnages/">Tous les personnages</a></li></ul></nav>
@@ -1211,6 +1407,67 @@ def personnages_hub():
     write(path, page)
 
 
+# ---------------------------------------------------------------- lieux
+from lieux_data import LIEUX
+LIEUX_DIR = "/assets/img/lieux/"
+
+
+def lieu(c):
+    path = f"/lieux/{c['slug']}/"
+    title = f"{c['name']} : situation et histoire (Tolkien)"
+    desc = short_desc(c["answer"])
+    META[path] = (title, desc)
+    body = autolink([f"<p>{x}</p>" for x in c["paras"]], path)
+    hero = LIEUX_DIR + c["img"] + "-1600.webp"
+    rel = "".join(f'<li><a href="{u}">{html.escape(title_of(u))}</a></li>' for u in c["related"])
+    place = {"@context": "https://schema.org", "@type": "Article", "headline": f"{c['name']} ({c['kicker']})", "description": desc, "inLanguage": "fr",
+             "image": SITE + hero, "datePublished": DATE_BUILD, "dateModified": DATE_BUILD, "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"},
+             "mainEntityOfPage": SITE + path, "about": {"@type": "Place", "name": c["name"], "description": c["where"]}}
+    faqs = [(f"Qu'est-ce que {c['name'][0].lower() + c['name'][1:] if c['name'].startswith(('La ', 'Le ')) else c['name']} ?", c["answer"])] + c["faq"]
+    extra = ld(place) + faq_ld(faqs) + crumbs([("Accueil", "/"), ("Lieux", "/lieux/"), (c["name"], path)])
+    page = head(title, desc, path, hero, extra)
+    page += f"""<main id="contenu" class="guide">
+<article class="plain qpage">
+  {crumbs_nav([("Accueil", "/"), ("Lieux", "/lieux/"), (c["name"], path)])}
+  <h1>{html.escape(c['name'])}<span class="h1-sub">{html.escape(c['kicker'])}</span></h1>
+  <div class="answer"><p class="answer-k">En bref</p><p>{c['answer']}</p></div>
+  <p class="where"><strong>Où ?</strong> {html.escape(c['where'])}</p>
+  <img class="q-img" src="{hero}" width="1600" height="900" alt="{html.escape(c['img_alt'])}" fetchpriority="high" decoding="async">
+  <div class="prose"><h2>L'histoire de {html.escape(c['name'][0].lower() + c['name'][1:] if c['name'].startswith(('La ', 'Le ')) else c['name'])}</h2>{''.join(body)}</div>
+  {faq_html(c['faq'], 'faq', c['name'])}
+  <nav class="rel" aria-labelledby="rel-t"><h2 id="rel-t">Pour aller plus loin</h2><ul>{rel}<li><a href="/lieux/">Tous les lieux</a></li></ul></nav>
+</article>
+{newsletter('lieu')}
+</main>
+"""
+    page += foot()
+    write(path, page)
+
+
+def lieux_hub():
+    path = "/lieux/"
+    title = "Les lieux de la Terre du Milieu (Tolkien)"
+    desc = "Les grands lieux de Tolkien expliqués : la Comté, Fondcombe, la Moria, la Lórien, Isengard, Minas Tirith, le Mordor… où ils sont et ce qui s'y passe."
+    META[path] = (title, desc)
+    cards = "".join(f'<a class="mini big" href="/lieux/{c["slug"]}/"><img src="{LIEUX_DIR}{c["img"]}-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async"><span>{html.escape(c["name"])}</span><small>{html.escape(c["kicker"])}</small></a>' for c in LIEUX)
+    lst = {"@context": "https://schema.org", "@type": "ItemList", "name": "Lieux de la Terre du Milieu",
+           "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/lieux/{c['slug']}/", "name": c["name"]} for i, c in enumerate(LIEUX)]}
+    extra = ld(lst) + crumbs([("Accueil", "/"), ("Lieux", path)])
+    page = head(title, desc, path, LIEUX_DIR + "minas-tirith-1600.webp", extra)
+    page += f"""<main id="contenu" class="guide">
+<div class="plain">
+  {crumbs_nav([("Accueil", "/"), ("Lieux", path)])}
+  <h1>Les lieux de la Terre du Milieu<span class="h1-sub">où ils se trouvent, ce qui s'y passe</span></h1>
+  <p class="lede-plain">De la Comté au Mordor, les lieux qui reviennent dans les récits, expliqués simplement. Pour suivre les voyages sur la carte, lisez les <a href="/histoires/">récits complets</a> ; pour situer les événements dans le temps, la <a href="/chronologie-des-ages/">chronologie des Âges</a>.</p>
+  <div class="minis">{cards}</div>
+</div>
+{newsletter('lieux')}
+</main>
+"""
+    page += foot()
+    write(path, page)
+
+
 def build_og():
     import og
     def add(path, bg, title, sub=""):
@@ -1244,9 +1501,15 @@ if __name__ == "__main__":
     simple("/merci/", "Inscription enregistrée",
            '<p>Merci ! Vous recevrez un e-mail à la sortie de la prochaine chronique.</p><p><a class="btn" href="/">Retour aux récits</a></p>',
            "Inscription à la lettre des Chroniques d'Arda.")
+    simple("/404/", "Page introuvable",
+           '<p>Cette page n\'existe pas ou a changé d\'adresse.</p><p><a class="btn" href="/histoires/">Voir tous les récits</a> <a class="btn" href="/">Retour à l\'accueil</a></p>',
+           "Page introuvable.")
+    import shutil
+    shutil.copy(os.path.join(ROOT, "404", "index.html"), os.path.join(ROOT, "404.html"))
+    shutil.rmtree(os.path.join(ROOT, "404"))
     simple("/mentions-legales/", "Mentions légales", f"""
 <h2>Éditeur</h2><p>Les Chroniques d'Arda, site personnel non commercial édité par un particulier. Contact : <a href="mailto:contact@chroniquesdarda.fr">contact@chroniquesdarda.fr</a>.</p>
-<h2>Hébergement</h2><p>Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis, <a href="https://www.netlify.com">netlify.com</a>.</p>
+<h2>Hébergement</h2><p>Cloudflare, Inc., 101 Townsend Street, San Francisco, CA 94107, États-Unis, <a href="https://www.cloudflare.com">cloudflare.com</a>.</p>
 <h2>Propriété intellectuelle</h2><p>Les textes, cartes et mises en page sont originaux. Les illustrations sont générées par intelligence artificielle. Les œuvres de J.R.R. Tolkien appartiennent à leurs ayants droit ; ce site de passionné n'est affilié ni au Tolkien Estate, ni à Middle-earth Enterprises, ni aux éditeurs.</p>
 <h2>Liens affiliés</h2><p>En tant que Partenaire Amazon, le site perçoit une commission sur les achats éligibles réalisés via les liens vers Amazon.fr, sans surcoût pour l'acheteur.</p>
 <h2>Données personnelles</h2><p>Le site n'utilise ni cookie publicitaire ni outil de mesure d'audience. Les vidéos YouTube ne sont chargées qu'après un clic sur le bouton de lecture. L'adresse e-mail laissée dans le formulaire d'inscription sert uniquement à envoyer les nouvelles chroniques ; elle n'est ni vendue ni partagée. Pour la faire supprimer, écrivez à contact@chroniquesdarda.fr.</p>
@@ -1258,8 +1521,12 @@ if __name__ == "__main__":
 <h2>Les épisodes</h2><ol>{eps}</ol>
 <p>Chaque épisode a son récit écrit et illustré sur ce site, avec la carte des voyages et les personnages.</p>
 <p class="small">Un nouvel épisode sort après chaque vidéo de <a href="{YT}" rel="noopener">la chaîne YouTube</a>. Flux RSS pour les autres applications : <a href="{PODCAST_RSS}" rel="noopener">{PODCAST_RSS}</a>. Narration réalisée avec une voix de synthèse.</p>
-""", "Le podcast des Chroniques d'Arda : les légendes de Tolkien racontées en entier (Sauron, Beren et Lúthien, Galadriel, Húrin), sur Spotify, Apple Podcasts et Deezer.")
+""", "Le podcast des Chroniques d'Arda : les légendes de Tolkien racontées en entier (Sauron, Beren et Lúthien, Galadriel, Húrin), sur Spotify, Apple Podcasts, Deezer et Amazon Music.")
     guide()
+    histoires_hub()
+    guides_hub()
+    for u in UNIVERS:
+        univers_page(u)
     for f in FICHES:
         fiche(f)
     glossaire()
@@ -1272,6 +1539,9 @@ if __name__ == "__main__":
     for c in PERSONNAGES:
         personnage(c)
     personnages_hub()
+    for c in LIEUX:
+        lieu(c)
+    lieux_hub()
     about()
     llms()
     sitemap()
