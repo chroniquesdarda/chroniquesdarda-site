@@ -95,7 +95,7 @@ STORIES = [
         ],
         "map": "turin",
         "essentiel": [
-            "Récit du Premier Âge, raconté en entier dans <i>Les Enfants de Húrin</i> (2007, édité par Christopher Tolkien) et résumé au chapitre 21 du <i>Silmarillion</i>.",
+            "Récit du Premier Âge, raconté et expliqué dans <i>Les Enfants de Húrin</i> (2007, édité par Christopher Tolkien) et résumé au chapitre 21 du <i>Silmarillion</i>.",
             "Húrin défie Morgoth à la Bataille des Larmes Innombrables (an 472). Capturé, il refuse de révéler où se cache Gondolin : Morgoth maudit toute sa famille et l'enchaîne au sommet du Thangorodrim pour qu'il voie tout.",
             "Son fils Túrin grandit en exil à Doriath, tue par erreur son meilleur ami Beleg, devient l'Épée Noire de Nargothrond, puis assiste impuissant à la chute de la cité face au dragon Glaurung (an 495).",
             "Privée de mémoire par Glaurung, sa sœur Nienor l'épouse sans le savoir. Túrin tue le dragon à Cabed-en-Aras ; en apprenant la vérité, Nienor se jette dans le ravin, et Túrin se donne la mort sur son épée.",
@@ -283,7 +283,7 @@ _sleep = [x for x in STORIES if not x.get("slug")]
 STORIES = [x for x in STORIES if x.get("slug")] + NEW_STORIES + _sleep
 H1_SUB = {'les-enfants-de-hurin': 'le résumé complet de la légende', 'beren-et-luthien': 'le résumé complet de la légende', 'sauron': "toute son histoire, de Mairon à l'Œil", 'galadriel': "toute son histoire, de Valinor à l'Anneau", 'gollum': 'toute son histoire, de Sméagol à la Montagne du Destin'}
 
-META = {'/': ("Les Chroniques d'Arda : les légendes de Tolkien", 'Les grandes légendes de Tolkien racontées en entier, en vidéo et à lire : Húrin, Beren et Lúthien, Sauron, Galadriel, Gollum… avec des cartes.'), '/histoires/les-enfants-de-hurin/': ('Les Enfants de Húrin : résumé complet avec carte', 'Résumé complet des Enfants de Húrin : la malédiction de Morgoth, Beleg, Nargothrond, le dragon Glaurung et Nienor, carte à l\'appui.'), '/histoires/beren-et-luthien/': ('Beren et Lúthien : résumé complet de la légende', "Résumé complet de Beren et Lúthien : l'anneau de Finrod, Huan, Sauron vaincu, le Silmaril arraché à Morgoth et le choix de Lúthien."), '/histoires/sauron/': ("Sauron : toute son histoire, de Mairon à l'Œil", "L'histoire complète de Sauron : Mairon, lieutenant de Morgoth, Annatar et les Anneaux, la chute de Númenor, la Dernière Alliance et sa fin."), '/histoires/galadriel/': ("Galadriel : toute son histoire, de Valinor à l'Anneau", "L'histoire complète de Galadriel selon Tolkien : les Deux Arbres, la révolte des Noldor, Nenya, la Lórien et le refus de l'Anneau."), '/histoires/gollum/': ("Gollum : toute l'histoire de Sméagol (Tolkien)", "L'histoire complète de Gollum : Sméagol et Déagol, cinq siècles sous la montagne, Bilbon, la traque et la Montagne du Destin. Avant le film."), '/glossaire/morgoth/': ('Morgoth (Melkor) : le premier Seigneur des Ténèbres', 'Qui est Morgoth (Melkor) chez Tolkien : la discorde des Ainur, les Deux Arbres, le vol des Silmarils, Angband et sa chute dans le Vide.'), '/glossaire/feanor/': ('Fëanor : le créateur des Silmarils chez Tolkien', "Qui est Fëanor dans Le Silmarillion : les Silmarils, le serment, le massacre d'Alqualondë, les navires de Losgar et sa mort au Beleriand."), '/glossaire/silmarils/': ('Les Silmarils : les joyaux de Fëanor et leur destin', 'Que sont les Silmarils de Tolkien : les joyaux de Fëanor, leur vol par Morgoth, et leur destin dans le ciel, la terre et la mer.'), '/glossaire/anneaux-de-pouvoir/': ('Les Anneaux de Pouvoir : qui les a forgés et portés', "Les Anneaux de Pouvoir de Tolkien : les Trois, les Sept, les Neuf et l'Unique. Qui les a forgés, qui les porte, ce qu'ils deviennent."), '/glossaire/numenor/': ("Númenor : l'histoire de l'île engloutie de Tolkien", "L'histoire de Númenor : l'île offerte aux Hommes, Sauron conseiller d'Ar-Pharazôn, l'engloutissement, et l'origine d'Aragorn."), '/glossaire/nazgul/': ('Les Nazgûl : qui sont les Neuf Cavaliers Noirs ?', "Qui sont les Nazgûl : neuf rois asservis par Sauron, le Roi-Sorcier d'Angmar, Minas Morgul, la traque de Frodon et leur fin."), '/glossaire/gandalf/': ('Gandalf : qui est vraiment le magicien gris ?', "Qui est Gandalf : Olórin le Maia, l'un des cinq Istari, porteur de l'Anneau de Feu, mort face au Balrog et revenu en Gandalf le Blanc."), '/glossaire/saroumane/': ('Saroumane : comment le chef des magiciens a trahi', "L'histoire de Saroumane : chef des Istari, seigneur d'Orthanc, piégé par le palantír, vaincu par les Ents, tué dans la Comté."), '/glossaire/derniere-alliance/': ('La Dernière Alliance des Elfes et des Hommes', "La Dernière Alliance des Elfes et des Hommes : Dagorlad, le siège de Barad-dûr, le duel contre Sauron, Isildur et l'Anneau."), '/guides/par-ou-commencer-tolkien/': ("Par où commencer Tolkien ? L'ordre de lecture", 'Dans quel ordre lire Tolkien : Le Hobbit, Le Seigneur des Anneaux, Les Enfants de Húrin, Le Silmarillion… avec les traductions françaises.'), '/chronologie-des-ages/': ('Chronologie de Tolkien : les Âges de la Terre du Milieu', "La chronologie de Tolkien Âge par Âge : les Années des Arbres, Morgoth, Númenor, les Anneaux et la Guerre de l'Anneau, avec les dates clés."), '/glossaire/': ('Glossaire de Tolkien : les noms expliqués', "Les noms de l'univers de Tolkien expliqués simplement : Morgoth, Fëanor, Silmarils, Valar, Nazgûl, Gandalf… avec des fiches illustrées."), '/a-propos/': ("À propos des Chroniques d'Arda", "Qui sont Les Chroniques d'Arda : nos sources (les livres de Tolkien), notre méthode, et ce qui est fait avec l'IA sur la chaîne et le site.")}
+META = {'/': ("Les Chroniques d'Arda : les légendes de Tolkien", 'Les grandes légendes de Tolkien racontées et expliquées, en vidéo et à lire : Húrin, Beren et Lúthien, Sauron, Galadriel, Gollum… avec des cartes.'), '/histoires/les-enfants-de-hurin/': ('Les Enfants de Húrin : résumé complet avec carte', 'Résumé complet des Enfants de Húrin : la malédiction de Morgoth, Beleg, Nargothrond, le dragon Glaurung et Nienor, carte à l\'appui.'), '/histoires/beren-et-luthien/': ('Beren et Lúthien : résumé complet de la légende', "Résumé complet de Beren et Lúthien : l'anneau de Finrod, Huan, Sauron vaincu, le Silmaril arraché à Morgoth et le choix de Lúthien."), '/histoires/sauron/': ("Sauron : toute son histoire, de Mairon à l'Œil", "L'histoire complète de Sauron : Mairon, lieutenant de Morgoth, Annatar et les Anneaux, la chute de Númenor, la Dernière Alliance et sa fin."), '/histoires/galadriel/': ("Galadriel : toute son histoire, de Valinor à l'Anneau", "L'histoire complète de Galadriel selon Tolkien : les Deux Arbres, la révolte des Noldor, Nenya, la Lórien et le refus de l'Anneau."), '/histoires/gollum/': ("Gollum : toute l'histoire de Sméagol (Tolkien)", "L'histoire complète de Gollum : Sméagol et Déagol, cinq siècles sous la montagne, Bilbon, la traque et la Montagne du Destin. Avant le film."), '/glossaire/morgoth/': ('Morgoth (Melkor) : le premier Seigneur des Ténèbres', 'Qui est Morgoth (Melkor) chez Tolkien : la discorde des Ainur, les Deux Arbres, le vol des Silmarils, Angband et sa chute dans le Vide.'), '/glossaire/feanor/': ('Fëanor : le créateur des Silmarils chez Tolkien', "Qui est Fëanor dans Le Silmarillion : les Silmarils, le serment, le massacre d'Alqualondë, les navires de Losgar et sa mort au Beleriand."), '/glossaire/silmarils/': ('Les Silmarils : les joyaux de Fëanor et leur destin', 'Que sont les Silmarils de Tolkien : les joyaux de Fëanor, leur vol par Morgoth, et leur destin dans le ciel, la terre et la mer.'), '/glossaire/anneaux-de-pouvoir/': ('Les Anneaux de Pouvoir : qui les a forgés et portés', "Les Anneaux de Pouvoir de Tolkien : les Trois, les Sept, les Neuf et l'Unique. Qui les a forgés, qui les porte, ce qu'ils deviennent."), '/glossaire/numenor/': ("Númenor : l'histoire de l'île engloutie de Tolkien", "L'histoire de Númenor : l'île offerte aux Hommes, Sauron conseiller d'Ar-Pharazôn, l'engloutissement, et l'origine d'Aragorn."), '/glossaire/nazgul/': ('Les Nazgûl : qui sont les Neuf Cavaliers Noirs ?', "Qui sont les Nazgûl : neuf rois asservis par Sauron, le Roi-Sorcier d'Angmar, Minas Morgul, la traque de Frodon et leur fin."), '/glossaire/gandalf/': ('Gandalf : qui est vraiment le magicien gris ?', "Qui est Gandalf : Olórin le Maia, l'un des cinq Istari, porteur de l'Anneau de Feu, mort face au Balrog et revenu en Gandalf le Blanc."), '/glossaire/saroumane/': ('Saroumane : comment le chef des magiciens a trahi', "L'histoire de Saroumane : chef des Istari, seigneur d'Orthanc, piégé par le palantír, vaincu par les Ents, tué dans la Comté."), '/glossaire/derniere-alliance/': ('La Dernière Alliance des Elfes et des Hommes', "La Dernière Alliance des Elfes et des Hommes : Dagorlad, le siège de Barad-dûr, le duel contre Sauron, Isildur et l'Anneau."), '/guides/par-ou-commencer-tolkien/': ("Par où commencer Tolkien ? L'ordre de lecture", 'Dans quel ordre lire Tolkien : Le Hobbit, Le Seigneur des Anneaux, Les Enfants de Húrin, Le Silmarillion… avec les traductions françaises.'), '/chronologie-des-ages/': ('Chronologie de Tolkien : les Âges de la Terre du Milieu', "La chronologie de Tolkien Âge par Âge : les Années des Arbres, Morgoth, Númenor, les Anneaux et la Guerre de l'Anneau, avec les dates clés."), '/glossaire/': ('Glossaire de Tolkien : les noms expliqués', "Les noms de l'univers de Tolkien expliqués simplement : Morgoth, Fëanor, Silmarils, Valar, Nazgûl, Gandalf… avec des fiches illustrées."), '/a-propos/': ("À propos des Chroniques d'Arda", "Qui sont Les Chroniques d'Arda : nos sources (les livres de Tolkien), notre méthode, et ce qui est fait avec l'IA sur la chaîne et le site.")}
 META.update({
  "/glossaire/valar/": ("Les Valar : les quatorze puissances d'Arda (Tolkien)", "Les quatorze Valar de Tolkien un par un : Manwë, Varda, Ulmo, Aulë, Yavanna, Mandos, Nienna, Oromë, Tulkas, Irmo, Estë, Vairë, Vána et Nessa."),
  "/glossaire/maiar/": ("Les Maiar : Gandalf, Sauron, Melian et les autres", "Qui sont les Maiar de Tolkien : Eönwë, Ossë, Uinen, Melian, Arien, Tilion, les cinq magiciens, Sauron et les Balrogs."),
@@ -329,7 +329,7 @@ FONTS = """<link rel="preload" href="/assets/fonts/ebgaramond.woff2" as="font" t
 
 ORG = {"@context": "https://schema.org", "@type": "Organization", "@id": SITE + "/#org", "name": "Les Chroniques d'Arda",
        "url": SITE + "/", "logo": SITE + "/assets/img/site/logo-512.png", "email": "contact@chroniquesdarda.fr",
-       "description": "Chaîne YouTube et site francophones qui racontent en entier les légendes de J.R.R. Tolkien, avec des cartes des voyages.",
+       "description": "Chaîne YouTube et site francophones qui racontent et expliquent les légendes de J.R.R. Tolkien, avec des cartes des voyages.",
        "sameAs": [YT, "https://www.tiktok.com/@chroniquesdarda", "https://www.instagram.com/leschroniquesdarda/", "https://www.facebook.com/profile.php?id=61597556481162"]}
 
 
@@ -404,7 +404,7 @@ def foot():
   <div class="foot-in">
     <div class="foot-id">
       <p class="foot-brand"><img src="/assets/img/site/logo-512.png" alt="" width="40" height="40" loading="lazy"> Les Chroniques d'Arda</p>
-      <p>Les légendes de Tolkien racontées en entier, carte à l'appui. Une vidéo et un récit écrit par légende, d'après les livres.</p>
+      <p>Les légendes de Tolkien racontées et expliquées, carte à l'appui. Une vidéo et un récit écrit par légende, d'après les livres.</p>
       <p><a class="btn" href="{YT}?sub_confirmation=1" rel="noopener">S'abonner sur YouTube</a></p>
     </div>
     <nav class="foot-col" aria-label="Les récits"><p class="foot-h">Les récits</p><ul><li><a href="/univers/seigneurs-des-tenebres/">Les Seigneurs des Ténèbres</a></li><li><a href="/univers/grandes-legendes/">Les grandes légendes</a></li><li><a href="/univers/heros-et-sages/">Les héros et les sages</a></li>{rec}</ul></nav>
@@ -708,14 +708,14 @@ UNIVERS = [
     {"slug": "seigneurs-des-tenebres", "title": "Les Seigneurs des Ténèbres", "img": "/assets/img/morgoth/hero",
      "names": "Morgoth · Sauron · les Balrogs · les Nazgûl · Saroumane", "pitch": "Les méchants qui ont façonné la Terre du Milieu.",
      "seo": "Les méchants de Tolkien : Morgoth, Sauron, Balrogs, Nazgûl, Saroumane",
-     "desc": "Tous les méchants de Tolkien racontés en entier : Morgoth, Sauron, les Balrogs, les Nazgûl et Saroumane, d'après Le Silmarillion et Le Seigneur des Anneaux.",
+     "desc": "Tous les méchants de Tolkien racontés et expliqués : Morgoth, Sauron, les Balrogs, les Nazgûl et Saroumane, d'après Le Silmarillion et Le Seigneur des Anneaux.",
      "intro": "Avant d'être des monstres, ils étaient presque tous des êtres de lumière. Morgoth, le plus puissant des Ainur ; Sauron, son serviteur devenu maître ; les Balrogs, esprits de feu corrompus ; les Nazgûl, rois changés en spectres ; Saroumane, le plus sage des magiciens. Voici comment ils sont tombés, et ce qu'ils ont fait à la Terre du Milieu.",
      "stories": ["morgoth", "sauron", "balrogs", "nazgul", "saroumane"],
      "more": ["/questions/difference-entre-sauron-et-morgoth/", "/questions/les-balrogs-ont-ils-des-ailes/", "/questions/qui-a-forge-l-anneau-unique/", "/glossaire/anneaux-de-pouvoir/", "/glossaire/maiar/"]},
     {"slug": "grandes-legendes", "title": "Les grandes légendes", "img": "/assets/img/feanor/hero",
-     "names": "Beren et Lúthien · Húrin · Fëanor · Númenor", "pitch": "Les histoires du Silmarillion, racontées en entier.",
-     "seo": "Les grandes légendes du Silmarillion racontées en entier",
-     "desc": "Les grands récits du Silmarillion racontés en entier : Beren et Lúthien, les Enfants de Húrin, Fëanor et les Silmarils, la chute de Númenor.",
+     "names": "Beren et Lúthien · Húrin · Fëanor · Númenor", "pitch": "Les histoires du Silmarillion, racontées et expliquées.",
+     "seo": "Les grandes légendes du Silmarillion racontées et expliquées",
+     "desc": "Les grands récits du Silmarillion racontés et expliqués : Beren et Lúthien, les Enfants de Húrin, Fëanor et les Silmarils, la chute de Númenor.",
      "intro": "Le Silmarillion est une mythologie entière, des Silmarils de Fëanor à l'engloutissement de Númenor. Ses plus belles légendes se lisent comme des romans : un amour plus fort que la mort, une famille maudite, un serment qui déchire tout un peuple, un royaume englouti par l'orgueil. Les voici, racontées du début à la fin.",
      "stories": ["beren-et-luthien", "les-enfants-de-hurin", "feanor", "numenor"],
      "more": ["/guides/le-silmarillion-resume-chapitre-par-chapitre/", "/glossaire/silmarils/", "/glossaire/musique-des-ainur/", "/glossaire/gondolin/", "/glossaire/earendil/"]},
@@ -761,12 +761,12 @@ def home():
         src = f'src="{u}" fetchpriority="high"' if i == 0 else f'data-src="{u}"'
         slides += f'<figure class="slide{" on" if i == 0 else ""}"><img {src} alt="" width="1600" height="900"><figcaption>{html.escape(c)}</figcaption></figure>'
     page = head("Les Chroniques d'Arda : les légendes de Tolkien racontées carte à l'appui",
-                "Les grandes histoires de Tolkien racontées en entier, en vidéo et à lire : Morgoth, Sauron, les Balrogs, Beren et Lúthien, Galadriel… avec des cartes du Beleriand et de la Terre du Milieu.",
+                "Les grandes histoires de Tolkien racontées et expliquées, en vidéo et à lire : Morgoth, Sauron, les Balrogs, Beren et Lúthien, Galadriel… avec des cartes du Beleriand et de la Terre du Milieu.",
                 "/", "/assets/img/site/beleriand-1200.webp", ld(site_ld))
     page += f"""<main id="contenu">
 <section class="hero2" aria-label="Les Chroniques d'Arda">{slides}
   <div class="hero2-text">
-    <h1>Les Chroniques d'Arda<span class="h1-sub">les légendes de Tolkien racontées en entier</span></h1>
+    <h1>Les Chroniques d'Arda<span class="h1-sub">les légendes de Tolkien racontées et expliquées</span></h1>
     <p class="cta"><a class="btn" href="#univers">Entrer dans une légende</a></p>
   </div>
 </section>
@@ -828,12 +828,12 @@ def histoires_hub():
         if cs:
             blocks += f'<section class="recits"><h2>{html.escape(k)}</h2><p>{html.escape(d)}</p><div class="cards">{cs}</div></section>'
     extra = crumbs([("Accueil", "/"), ("Les récits", path)])
-    page = head("Les récits de Tolkien : toutes les légendes racontées en entier | Les Chroniques d'Arda",
-                "Toutes les grandes légendes de Tolkien racontées en entier, en vidéo et à lire, avec la carte : Húrin, Beren et Lúthien, Sauron, Galadriel, Gollum…",
+    page = head("Les récits de Tolkien : toutes les légendes racontées et expliquées | Les Chroniques d'Arda",
+                "Toutes les grandes légendes de Tolkien racontées et expliquées, en vidéo et à lire, avec la carte : Húrin, Beren et Lúthien, Sauron, Galadriel, Gollum…",
                 path, "/assets/img/site/beleriand-1200.webp", extra)
     page += f"""<main id="contenu" class="plain hub">
 {crumbs_nav([("Accueil", "/"), ("Les récits", path)])}
-<h1>Les récits<span class="h1-sub">les légendes de Tolkien racontées en entier</span></h1>
+<h1>Les récits<span class="h1-sub">les légendes de Tolkien racontées et expliquées</span></h1>
 <p>Chaque récit raconte une légende du début à la fin, d'après les livres, avec la carte des voyages, les personnages et sa vidéo. Nouveau récit chaque semaine, le jeudi.</p>
 {blocks}
 <p>Pour aller plus loin : <a href="/personnages/">les personnages</a>, <a href="/questions/">les questions</a>, <a href="/chronologie-des-ages/">la chronologie des Âges</a> et <a href="/podcast/">le podcast</a>.</p>
@@ -930,7 +930,7 @@ def guide():
   <h2 id="chronologique">Ordre de publication ou ordre chronologique&nbsp;?</h2>
   <p>On peut lire Tolkien dans l'ordre des événements, en commençant par la création du monde dans <i>Le Silmarillion</i>. C'est tentant, mais c'est le livre le plus dense : beaucoup de lecteurs s'y découragent. L'ordre de publication fait l'inverse. Il part d'une aventure simple et ouvre peu à peu sur un passé immense, exactement comme les personnages découvrent les légendes au fil du <i>Seigneur des Anneaux</i>.</p>
   <h2 id="decouvrir">Découvrir les légendes avant de lire</h2>
-  <p>Si une histoire du Premier Âge vous intimide, nos chroniques la racontent en entier en un quart d'heure, carte à l'appui : <a href="/histoires/les-enfants-de-hurin/">Les Enfants de Húrin</a>, <a href="/histoires/beren-et-luthien/">Beren et Lúthien</a>, <a href="/histoires/sauron/">Sauron</a>, <a href="/histoires/galadriel/">Galadriel</a> et <a href="/histoires/gollum/">Gollum</a>. Pour vous repérer, gardez sous la main <a href="/chronologie-des-ages/">la chronologie des Âges</a> et <a href="/glossaire/">le glossaire</a>.</p>
+  <p>Si une histoire du Premier Âge vous intimide, nos chroniques la résument et l'expliquent en un quart d'heure, carte à l'appui : <a href="/histoires/les-enfants-de-hurin/">Les Enfants de Húrin</a>, <a href="/histoires/beren-et-luthien/">Beren et Lúthien</a>, <a href="/histoires/sauron/">Sauron</a>, <a href="/histoires/galadriel/">Galadriel</a> et <a href="/histoires/gollum/">Gollum</a>. Pour vous repérer, gardez sous la main <a href="/chronologie-des-ages/">la chronologie des Âges</a> et <a href="/glossaire/">le glossaire</a>.</p>
 </div>
 {faq_html(GUIDE_FAQ, sujet="l'ordre de lecture de Tolkien")}
 {newsletter('guide')}
@@ -942,7 +942,7 @@ def guide():
 
 def about():
     body = f"""
-<p class="lede-plain">Les Chroniques d'Arda racontent en entier les grandes légendes de J.R.R. Tolkien, en français, en suivant les personnages sur la carte. Une vidéo et un récit écrit par légende.</p>
+<p class="lede-plain">Les Chroniques d'Arda racontent et expliquent les grandes légendes de J.R.R. Tolkien, en français, en suivant les personnages sur la carte. Une vidéo et un récit écrit par légende.</p>
 <h2>Ce que nous faisons</h2>
 <p>Chaque chronique reprend une histoire complète, souvent tirée du <i>Silmarillion</i> ou des <i>Contes et légendes inachevés</i>, que beaucoup de lecteurs du <i>Seigneur des Anneaux</i> n'ont jamais ouverts : Beren et Lúthien, Túrin, la chute de Gondolin, l'histoire de Sauron ou de Galadriel. Le récit suit les déplacements sur une carte, avec les noms des lieux et les dates de la chronologie.</p>
 <h2>Notre méthode</h2>
@@ -962,7 +962,7 @@ def about():
 
 def llms():
     lines = ["# Les Chroniques d'Arda", "",
-             "> Site et chaîne YouTube francophones qui racontent en entier les légendes de J.R.R. Tolkien (Le Silmarillion, Les Enfants de Húrin, Beren et Lúthien, Sauron, Galadriel…), avec des cartes des voyages et les dates de la chronologie. Sources : les livres de Tolkien, pas les films.", "",
+             "> Site et chaîne YouTube francophones qui racontent et expliquent les légendes de J.R.R. Tolkien (Le Silmarillion, Les Enfants de Húrin, Beren et Lúthien, Sauron, Galadriel…), avec des cartes des voyages et les dates de la chronologie. Sources : les livres de Tolkien, pas les films.", "",
              "Chaque récit commence par un résumé « L'essentiel », puis suit l'histoire chapitre par chapitre, avec une liste des personnages, une FAQ et les sources. Contenu en français.", "",
              "## Récits"]
     for st in STORIES:
@@ -1333,6 +1333,38 @@ def short_desc(t, n=155):
     return cut + "…"
 
 
+# ---------------------------------------------------------------- livres (affiliation) pour fiches courtes
+B_SIL = ("Le Silmarillion", "le+silmarillion+tolkien", "le récit complet des Premier et Deuxième Âges")
+B_SDA = ("Le Seigneur des Anneaux", "le+seigneur+des+anneaux+tolkien+livre", "le grand roman de la guerre de l'Anneau")
+B_HOB = ("Le Hobbit", "le+hobbit+tolkien", "le voyage de Bilbon, le meilleur point d'entrée")
+B_CLI = ("Contes et légendes inachevés", "contes+et+legendes+inacheves+tolkien", "les compléments sur Númenor, Galadriel et les Anneaux")
+B_GON = ("La Chute de Gondolin", "la+chute+de+gondolin+tolkien", "toute l'histoire de Tuor et de la cité cachée")
+B_BER = ("Beren et Lúthien", "beren+et+luthien+tolkien", "la légende de Beren et Lúthien en un volume")
+B_HUR = ("Les Enfants de Húrin", "les+enfants+de+hurin+tolkien", "le destin de Túrin en un volume")
+B_NUM = ("La Chute de Númenor", "la+chute+de+numenor+tolkien", "le Deuxième Âge réuni en un volume")
+BOOKS_BY = {
+    "finwe": [B_SIL], "fingolfin": [B_SIL, B_BER], "finarfin": [B_SIL], "fingon": [B_SIL, B_HUR],
+    "turgon": [B_GON, B_SIL], "finrod": [B_BER, B_SIL], "celebrimbor": [B_CLI, B_NUM, B_SIL],
+    "idril": [B_GON, B_SIL], "tuor": [B_GON, B_CLI], "dior": [B_SIL, B_BER], "elwing": [B_SIL],
+    "elros": [B_NUM, B_SIL, B_CLI], "elrond": [B_SDA, B_HOB, B_SIL], "aragorn": [B_SDA, B_CLI],
+    "la-comte": [B_HOB, B_SDA], "fondcombe": [B_HOB, B_SDA], "fangorn": [B_SDA], "minas-tirith": [B_SDA, B_CLI],
+    "mordor": [B_SDA, B_NUM], "la-moria": [B_SDA, B_HOB], "la-lorien": [B_SDA, B_CLI], "les-havres-gris": [B_SDA, B_SIL],
+    "isengard": [B_SDA, B_CLI], "erebor": [B_HOB, B_SDA],
+}
+
+
+def books_aside(slug, sujet):
+    bs = BOOKS_BY.get(slug)
+    if not bs:
+        return ""
+    li = "".join(f'<li><a href="{amazon(q)}" rel="sponsored noopener">{html.escape(n)}</a><span>{html.escape(w)}</span></li>' for n, q, w in bs)
+    return f"""<aside class="books" aria-labelledby="books-t">
+    <h2 id="books-t">Quel livre lire sur {html.escape(sujet)} ?</h2>
+    <ul>{li}</ul>
+    <p class="small">Liens affiliés Amazon : la chaîne touche une petite commission, sans surcoût pour vous. Pas sûr de l'ordre ? Voir <a href="/guides/par-ou-commencer-tolkien/">par où commencer Tolkien</a>.</p>
+  </aside>"""
+
+
 def personnage(c):
     path = f"/personnages/{c['slug']}/"
     title = f"Qui est {c['name']} ? {c['role'][0].upper() + c['role'][1:]}"
@@ -1364,6 +1396,7 @@ def personnage(c):
   {pillar_back(path)}
   {img}
   <div class="prose"><h2>L'histoire de {html.escape(c['name'])}</h2>{''.join(body)}</div>
+  {books_aside(c['slug'], c['name'])}
   <nav class="rel" aria-labelledby="rel-t"><h2 id="rel-t">Pour aller plus loin</h2><ul>{rel}<li><a href="/personnages/">Tous les personnages</a></li></ul></nav>
 </article>
 {newsletter('personnage')}
@@ -1435,6 +1468,7 @@ def lieu(c):
   <img class="q-img" src="{hero}" width="1600" height="900" alt="{html.escape(c['img_alt'])}" fetchpriority="high" decoding="async">
   <div class="prose"><h2>L'histoire de {html.escape(c['name'][0].lower() + c['name'][1:] if c['name'].startswith(('La ', 'Le ')) else c['name'])}</h2>{''.join(body)}</div>
   {faq_html(c['faq'], 'faq', c['name'])}
+  {books_aside(c['slug'], c['name'][0].lower() + c['name'][1:] if c['name'].startswith(('La ', 'Le ')) else c['name'])}
   <nav class="rel" aria-labelledby="rel-t"><h2 id="rel-t">Pour aller plus loin</h2><ul>{rel}<li><a href="/lieux/">Tous les lieux</a></li></ul></nav>
 </article>
 {newsletter('lieu')}
@@ -1473,7 +1507,7 @@ def build_og():
     def add(path, bg, title, sub=""):
         key = path.strip("/").replace("/", "-") or "accueil"
         OG[path] = og.make(ROOT, key, bg, title, sub)
-    add("/", "/assets/img/site/beleriand-2400.webp", "Les légendes de Tolkien racontées en entier", "Récits, cartes, glossaire et questions")
+    add("/", "/assets/img/site/beleriand-2400.webp", "Les légendes de Tolkien racontées et expliquées", "Récits, cartes, glossaire et questions")
     for st in STORIES:
         if st.get("slug"):
             add(f"/histoires/{st['slug']}/", st["img_dir"] + st["hero"] + "-1600.webp", st["title"], H1_SUB.get(st["slug"], ""))
@@ -1516,12 +1550,12 @@ if __name__ == "__main__":
 """, "Mentions légales du site Les Chroniques d'Arda.")
     eps = "".join(f'<li><a href="/histoires/{x["slug"]}/">{html.escape(x["title"])}</a></li>' for x in STORIES if x.get("slug") in PODCAST_EP)
     simple("/podcast/", "Le podcast des Chroniques d'Arda", f"""
-<p>Les grandes légendes de Tolkien racontées en entier, comme au coin du feu : une histoire complète par épisode, d'après les livres et sans jargon. Idéal en voiture, en marchant ou avant de dormir.</p>
+<p>Les grandes légendes de Tolkien racontées et expliquées, comme au coin du feu : une histoire complète par épisode, d'après les livres et sans jargon. Idéal en voiture, en marchant ou avant de dormir.</p>
 <p><strong>Écouter sur :</strong> {podcast_links()}.</p>
 <h2>Les épisodes</h2><ol>{eps}</ol>
 <p>Chaque épisode a son récit écrit et illustré sur ce site, avec la carte des voyages et les personnages.</p>
 <p class="small">Un nouvel épisode sort après chaque vidéo de <a href="{YT}" rel="noopener">la chaîne YouTube</a>. Flux RSS pour les autres applications : <a href="{PODCAST_RSS}" rel="noopener">{PODCAST_RSS}</a>. Narration réalisée avec une voix de synthèse.</p>
-""", "Le podcast des Chroniques d'Arda : les légendes de Tolkien racontées en entier (Sauron, Beren et Lúthien, Galadriel, Húrin), sur Spotify, Apple Podcasts, Deezer et Amazon Music.")
+""", "Le podcast des Chroniques d'Arda : les légendes de Tolkien racontées et expliquées (Sauron, Beren et Lúthien, Galadriel, Húrin), sur Spotify, Apple Podcasts, Deezer et Amazon Music.")
     guide()
     histoires_hub()
     guides_hub()

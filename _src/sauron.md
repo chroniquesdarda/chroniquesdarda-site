@@ -26,7 +26,7 @@ Des milliers d'années passent. Melkor, devenu Morgoth, s'est retranché dans sa
 
 On le surnomme le maître des loups-garous. Il s'empare d'une tour elfique sur une île du fleuve Sirion, et la transforme en repaire de cauchemar : l'Île des Loups-Garous. C'est là qu'il affronte le roi elfe Finrod, dans un duel de chansons… et qu'il le vainc. C'est là aussi qu'il connaît sa première humiliation : face à une Elfe, Lúthien, et à son chien, Huan, il doit abandonner sa tour et s'enfuir sous la forme d'un vampire.
 
-Cette histoire est racontée en entier dans notre récit de [Beren et Lúthien](/histoires/beren-et-luthien/). Puis vient la fin du Premier Âge. Les Valar quittent enfin l'Ouest et lancent contre Morgoth la Guerre de la Colère. Le Nord entier est ravagé. Angband tombe. Morgoth est enchaîné, et jeté hors du monde, dans le Vide. Et Sauron ?
+Cette histoire est racontée en détail dans notre récit de [Beren et Lúthien](/histoires/beren-et-luthien/). Puis vient la fin du Premier Âge. Les Valar quittent enfin l'Ouest et lancent contre Morgoth la Guerre de la Colère. Le Nord entier est ravagé. Angband tombe. Morgoth est enchaîné, et jeté hors du monde, dans le Vide. Et Sauron ?
 
 Sauron a peur. Alors il fait quelque chose d'inattendu. Il prend une apparence magnifique, se présente devant le héraut des Valar… et se repent. Mais quand on lui ordonne de partir vers l'Ouest pour y être jugé, il refuse. Il s'enfuit. Et il disparaît en Terre du Milieu. Son maître est vaincu. Lui… est libre.
 
