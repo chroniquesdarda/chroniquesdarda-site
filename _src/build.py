@@ -192,7 +192,7 @@ STORIES = [
             ("Qui était Sauron avant de devenir le Seigneur des Ténèbres ?", "Un Maia, un esprit de la création, nommé Mairon, « l'Admirable ». Il servait Aulë, le forgeron des Valar, avant d'être séduit par Melkor."),
             ("Sauron et Morgoth sont-ils la même personne ?", "Non. Morgoth (Melkor) est le premier Seigneur des Ténèbres, l'un des Valar. Sauron n'est que son lieutenant au Premier Âge ; il ne devient le grand ennemi qu'après la chute de Morgoth, au Second Âge."),
             ("Qui a forgé les Anneaux de Pouvoir ?", "Les forgerons elfes d'Eregion, menés par Celebrimbor, avec l'aide d'Annatar, c'est-à-dire Sauron. Celebrimbor forge seul les Trois Anneaux des Elfes. Sauron forge seul l'Anneau Unique, en Mordor."),
-            ("Pourquoi Sauron est-il représenté comme un Œil ?", "Depuis la chute de Númenor, il ne peut plus prendre de belle apparence. Dans <i>Le Seigneur des Anneaux</i>, on ne le voit jamais : il est perçu comme un Œil sans paupière, l'image de son regard qui fouille le monde à la recherche de l'Anneau."),
+            ("Pourquoi Sauron est-il représenté comme un Œil ?", "Depuis la chute de Númenor, il ne peut plus prendre de belle apparence. Dans <i>Le Seigneur des Anneaux</i>, on ne le voit jamais : il est perçu comme un Œil sans paupière, l'image de son regard qui fouille le monde à la recherche de l'Anneau. Mais dans les livres, l'Œil est surtout un symbole : Sauron a bien un corps (Gollum parle de sa main noire à qui il manque un doigt). L'œil enflammé posé au sommet de la tour est une image des films."),
             ("Comment Sauron est-il vaincu ?", "Deux fois. À la fin du Second Âge, Isildur lui tranche le doigt qui porte l'Anneau. À la fin du Troisième Âge, l'Anneau est détruit dans la Montagne du Destin, et Sauron disparaît pour toujours."),
             ("Où lire l'histoire de Sauron ?", "Dans <i>Le Silmarillion</i> (« Akallabêth » et « Les Anneaux de Pouvoir et le Troisième Âge »), dans <i>Le Seigneur des Anneaux</i> et ses appendices, et dans <i>Contes et légendes inachevés</i>."),
         ],
@@ -426,6 +426,7 @@ def foot():
       <li><a href="/podcast/">Le podcast</a> ({podcast_links(", ")})</li>
       <li><a href="mailto:contact@chroniquesdarda.fr">contact@chroniquesdarda.fr</a></li>
       <li><a href="/a-propos/">À propos</a></li>
+      <li><a href="/a-propos/#methode">Notre méthode</a></li>
       <li><a href="/mentions-legales/">Mentions légales</a></li></ul></nav>
   </div>
   <p class="foot-legal small">Site de passionné, indépendant, non affilié au Tolkien Estate, à Middle-earth Enterprises, à Warner Bros. ni à Amazon. Résumés et commentaires rédigés avec nos propres mots : ce site ne reproduit pas les livres de Tolkien. Illustrations générées par IA, cartes et textes originaux.
@@ -942,21 +943,35 @@ def guide():
 
 def about():
     body = f"""
-<p class="lede-plain">Les Chroniques d'Arda racontent et expliquent les grandes légendes de J.R.R. Tolkien, en français, en suivant les personnages sur la carte. Une vidéo et un récit écrit par légende.</p>
+<p class="lede-plain">Les Chroniques d'Arda résument et expliquent les grandes légendes de J.R.R. Tolkien, en français, en suivant les personnages sur la carte. Une vidéo et un récit écrit par légende, pour donner envie d'ouvrir les livres.</p>
 <h2>Ce que nous faisons</h2>
-<p>Chaque chronique reprend une histoire complète, souvent tirée du <i>Silmarillion</i> ou des <i>Contes et légendes inachevés</i>, que beaucoup de lecteurs du <i>Seigneur des Anneaux</i> n'ont jamais ouverts : Beren et Lúthien, Túrin, la chute de Gondolin, l'histoire de Sauron ou de Galadriel. Le récit suit les déplacements sur une carte, avec les noms des lieux et les dates de la chronologie.</p>
-<h2>Notre méthode</h2>
-<p>Nos sources sont les livres de Tolkien, jamais les films ni les séries. Les noms suivent les traductions françaises publiées chez Christian Bourgois. Chaque article indique ses sources en bas de page.</p>
+<p>Chaque chronique reprend une légende, souvent tirée du <i>Silmarillion</i> ou des <i>Contes et légendes inachevés</i>, que beaucoup de lecteurs du <i>Seigneur des Anneaux</i> n'ont jamais ouverts : Beren et Lúthien, Túrin, la chute de Gondolin, l'histoire de Sauron ou de Galadriel. Le récit suit les déplacements sur une carte, avec les noms des lieux et les dates de la <a href="/chronologie-des-ages/">chronologie</a>.</p>
+<h2 id="methode">Notre méthode</h2>
+<ul>
+<li><strong>Les livres d'abord.</strong> Nos sources sont les textes de Tolkien : <i>Le Hobbit</i>, <i>Le Seigneur des Anneaux</i> et ses appendices, <i>Le Silmarillion</i>, les <i>Contes et légendes inachevés</i> et les volumes édités par Christopher Tolkien. Jamais les films ni les séries. Quand les livres se contredisent ou ne disent rien, nous l'écrivons.</li>
+<li><strong>Les noms français.</strong> Les noms suivent les traductions publiées chez Christian Bourgois (Bilbon, Fondcombe, Sylvebarbe…), avec le nom elfique quand il aide.</li>
+<li><strong>Avec nos propres mots.</strong> Nous résumons et nous expliquons : aucun passage des livres n'est reproduit. Pour lire l'œuvre elle-même, il faut les livres, et nous indiquons lesquels en bas de chaque page.</li>
+<li><strong>Des sources en bas de page.</strong> Chaque récit et chaque fiche indiquent les livres et chapitres d'où viennent les faits.</li>
+<li><strong>Relu, puis corrigé.</strong> Les textes sont écrits avec l'aide d'outils d'IA, puis vérifiés contre les livres : dates, généalogies et lieux. Nous corrigeons dès qu'une erreur nous est signalée, et nous le notons ci-dessous.</li>
+</ul>
 <h2>Ce qui est fait avec l'intelligence artificielle</h2>
-<p>Nous le disons clairement : la voix des vidéos et les illustrations sont générées par IA, et les textes sont écrits avec l'aide d'outils d'IA, puis vérifiés contre les livres. Les cartes sont dessinées pour la chaîne. Aucune image des films, de la série ou d'illustrateurs connus n'est utilisée.</p>
+<p>Nous le disons clairement : la voix des vidéos est une voix de synthèse, et les illustrations sont générées par IA. Elles servent d'ambiance, pas de représentation officielle des personnages. Les cartes et les textes sont réalisés pour le projet. Aucune image des films, de la série ou d'illustrateurs connus n'est utilisée.</p>
+<h2 id="corrections">Journal des corrections</h2>
+<p>Une erreur repérée ? Écrivez-nous à <a href="mailto:contact@chroniquesdarda.fr">contact@chroniquesdarda.fr</a> ou en commentaire sous une vidéo : nous corrigeons et nous le notons ici.</p>
+<ul>
+<li><strong>10 décembre 2026</strong> : l'Œil de Sauron précisé : dans les livres, c'est surtout un symbole, Sauron ayant un corps ; l'œil enflammé au sommet de la tour est une image des films (merci au spectateur qui l'a signalé sur YouTube). Et aussi : la fondation de l'Arnor et du Gondor datée de 3320 (l'année suivant la chute de Númenor) ; Lúthien présentée comme fille de Thingol et de la Maia Melian ; la fondation de la Moria placée aux Jours Anciens ; la construction d'Isengard non datée, faute de date dans les livres ; Fangorn située à l'est d'Isengard.</li>
+</ul>
 <h2>Ce que nous ne sommes pas</h2>
 <p>Un site de passionné, indépendant : nous ne sommes affiliés ni au Tolkien Estate, ni à Middle-earth Enterprises, ni aux éditeurs. Les liens vers Amazon sont des liens affiliés, signalés comme tels.</p>
 <h2>Nous suivre et nous écrire</h2>
-<p>Les vidéos sont sur <a href="{YT}" rel="noopener">YouTube</a>, les extraits sur <a href="https://www.tiktok.com/@chroniquesdarda" rel="noopener">TikTok</a> et <a href="https://www.instagram.com/leschroniquesdarda/" rel="noopener">Instagram</a>. Une erreur dans un récit, une légende à proposer : <a href="mailto:contact@chroniquesdarda.fr">contact@chroniquesdarda.fr</a>.</p>
+<p>Les vidéos sont sur <a href="{YT}" rel="noopener">YouTube</a>, les extraits sur <a href="https://www.tiktok.com/@chroniquesdarda" rel="noopener">TikTok</a> et <a href="https://www.instagram.com/leschroniquesdarda/" rel="noopener">Instagram</a>, les récits audio sur le <a href="/podcast/">podcast</a>. Une erreur dans un récit, une légende à proposer : <a href="mailto:contact@chroniquesdarda.fr">contact@chroniquesdarda.fr</a>.</p>
 """
-    page = head("À propos des Chroniques d'Arda", "Qui sont Les Chroniques d'Arda, d'où viennent nos récits de Tolkien, et ce qui est fait avec l'IA.", "/a-propos/",
+    title = "À propos et notre méthode | Les Chroniques d'Arda"
+    desc = "Qui sont Les Chroniques d'Arda : nos sources (les livres de Tolkien), notre méthode, ce qui est fait avec l'IA et le journal des corrections."
+    META["/a-propos/"] = (title, desc)
+    page = head(title, desc, "/a-propos/",
                 "/assets/img/site/beleriand-1200.webp", ld({"@context": "https://schema.org", "@type": "AboutPage", "url": SITE + "/a-propos/", "about": {"@id": SITE + "/#org"}}))
-    page += f'<main id="contenu" class="plain"><h1>À propos</h1>{body}</main>' + foot()
+    page += f'<main id="contenu" class="plain"><h1>À propos et notre méthode</h1>{body}</main>' + foot()
     write("/a-propos/", page)
 
 
