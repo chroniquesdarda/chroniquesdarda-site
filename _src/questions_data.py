@@ -28,7 +28,7 @@ QUESTIONS = [
     {
         "slug": "difference-entre-sauron-et-morgoth",
         "q": "Quelle différence entre Sauron et Morgoth ?",
-        "title": "Sauron et Morgoth : quelle différence ?",
+        "title": "Morgoth vs Sauron : quelle différence ?",
         "desc": "Morgoth est le premier Seigneur des Ténèbres, l'égal des Valar. Sauron est son ancien lieutenant, un Maia moins puissant. La différence expliquée simplement.",
         "img": "/assets/img/lore/morgoth-silmarils-1600.webp", "img_alt": "Morgoth en armure noire tient les Silmarils brûlants",
         "answer": "Morgoth (Melkor) est le premier Seigneur des Ténèbres, l'un des Ainur les plus puissants, l'égal des Valar. Sauron est un Maia, un esprit de rang inférieur, qui fut son lieutenant au Premier Âge. Sauron ne devient le grand ennemi qu'après la chute de Morgoth, chassé hors du monde à la fin du Premier Âge.",
