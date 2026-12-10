@@ -32,7 +32,7 @@ LIEUX = [
 
     {"slug": "fangorn", "name": "La forêt de Fangorn", "kicker": "le domaine des Ents", "img": "fangorn",
      "img_alt": "Un Ent immense à la barbe de mousse porte deux hobbits sur ses bras dans une forêt dorée",
-     "where": "À l'extrémité sud des Monts Brumeux, à la lisière nord-ouest du Rohan, juste au nord d'Isengard.",
+     "where": "À l'extrémité sud des Monts Brumeux, à la lisière nord-ouest du Rohan, à l'est et au nord-est d'Isengard.",
      "answer": "Fangorn est une immense forêt ancienne au sud des Monts Brumeux, à la lisière du Rohan. C'est le domaine des Ents, les bergers des arbres, et de leur doyen Sylvebarbe. Merry et Pippin s'y réfugient et convainquent les Ents de marcher sur Isengard.",
      "paras": [
          "<strong>Un reste des forêts d'autrefois.</strong> Fangorn est l'un des derniers fragments des grandes forêts qui couvraient l'Eriador aux Jours Anciens. L'air y est lourd, les arbres vieux et méfiants : les Hommes du Rohan évitent d'y entrer.",
@@ -40,7 +40,7 @@ LIEUX = [
          "<strong>La marche sur Isengard.</strong> Après la fuite de Merry et Pippin, Sylvebarbe réunit l'Entmoot. Les Ents découvrent les arbres abattus par Saroumane pour nourrir ses forges et décident de partir en guerre. Ils ravagent Isengard en une nuit, puis détournent l'Isen pour noyer la place. <a href=\"/histoires/saroumane/\">Lire l'histoire de Saroumane</a>.",
          "<strong>Le retour de Gandalf.</strong> C'est aussi à la lisière de Fangorn qu'Aragorn, Legolas et Gimli retrouvent Gandalf, revenu en Gandalf le Blanc après son combat contre le Balrog. <a href=\"/glossaire/gandalf/\">Lire la fiche Gandalf</a>.",
      ],
-     "faq": [("Où se trouve la forêt de Fangorn ?", "À l'extrémité sud des Monts Brumeux, en bordure du Rohan, au nord d'Isengard. Elle s'étend sur des dizaines de lieues le long des montagnes."),
+     "faq": [("Où se trouve la forêt de Fangorn ?", "À l'extrémité sud des Monts Brumeux, en bordure du Rohan, à l'est d'Isengard. Elle s'étend sur des dizaines de lieues le long des montagnes."),
              ("Que sont devenues les Ents-femmes ?", "Tolkien ne le dit jamais. Elles s'étaient installées dans les terres à l'est de l'Anduin, ravagées pendant la guerre contre Sauron. Sylvebarbe espère les retrouver un jour, mais les Ents ne les reverront sans doute pas.")],
      "related": ["/histoires/saroumane/", "/glossaire/gandalf/", "/questions/qui-est-tom-bombadil/"]},
 
@@ -77,7 +77,7 @@ LIEUX = [
      "where": "Sous les Monts Brumeux, entre l'Eregion à l'ouest et la vallée de l'Anduin à l'est.",
      "answer": "La Moria (Khazad-dûm pour les Nains) est l'immense cité souterraine creusée par les Nains sous les Monts Brumeux. Abandonnée après le réveil d'un Balrog, elle est traversée par la Communauté de l'Anneau, et Gandalf y tombe sur le pont de Khazad-dûm.",
      "paras": [
-         "<strong>La plus grande cité des Nains.</strong> Khazad-dûm est fondée au Premier Âge par Durin l'Immortel, l'aîné des pères des Nains. Pendant des millénaires, ses descendants y creusent des salles, des escaliers et des mines, enrichis par le mithril, le « vrai-argent » qu'on ne trouve nulle part ailleurs. <a href=\"/questions/qui-est-durin/\">Qui est Durin ?</a>",
+         "<strong>La plus grande cité des Nains.</strong> Khazad-dûm est fondée aux Jours Anciens par Durin l'Immortel, l'aîné des pères des Nains. Pendant des millénaires, ses descendants y creusent des salles, des escaliers et des mines, enrichis par le mithril, le « vrai-argent » qu'on ne trouve nulle part ailleurs. <a href=\"/questions/qui-est-durin/\">Qui est Durin ?</a>",
          "<strong>L'amitié avec les Elfes.</strong> Au Second Âge, les Nains de la Moria travaillent avec les forgerons elfes de l'Eregion, voisins à l'ouest. Les Portes de Durin, qui s'ouvrent au mot « ami », sont un souvenir de cette alliance. <a href=\"/personnages/celebrimbor/\">Lire la fiche Celebrimbor</a>.",
          "<strong>Le Fléau de Durin.</strong> En 1980 du Troisième Âge, en creusant trop profond à la recherche du mithril, les Nains réveillent un Balrog caché depuis la fin du Premier Âge. Il tue le roi Durin VI, puis son fils : les Nains fuient. Dès lors, on appelle la cité la Moria, « le Gouffre Noir ». <a href=\"/histoires/balrogs/\">Lire l'histoire des Balrogs</a>.",
          "<strong>Le pont de Khazad-dûm.</strong> En janvier 3019, la Communauté y découvre le tombeau de Balin, tué en tentant de reprendre la cité. Poursuivie par les Orques et le Balrog, elle s'enfuit par le pont étroit où Gandalf se dresse face au monstre : « Vous ne pouvez pas passer ! ». Ils tombent ensemble dans l'abîme. <a href=\"/glossaire/gandalf/\">Lire la fiche Gandalf</a>.",
@@ -118,7 +118,7 @@ LIEUX = [
      "where": "À l'extrémité sud des Monts Brumeux, au nord du Gouffre de Helm, à l'ouest du Rohan.",
      "answer": "Isengard est la forteresse bâtie par les Hommes du Gondor au sud des Monts Brumeux, autour de la tour noire d'Orthanc. Saroumane s'y installe au Troisième Âge et la transforme en arsenal pour ses armées d'Orques, avant que les Ents ne la détruisent.",
      "paras": [
-         "<strong>Une forteresse du Gondor.</strong> Isengard est bâtie au Second Âge par les Hommes de Númenor, comme une sentinelle à la frontière du Gondor. Au centre d'un grand cercle de remparts se dresse Orthanc, une tour de roche noire si dure qu'aucune arme ne peut l'entamer. Elle abrite un palantír, une pierre de vision.",
+         "<strong>Une forteresse du Gondor.</strong> Isengard est bâtie par les Dúnedain du Gondor au temps de sa puissance, comme une sentinelle à la frontière du Gondor. Au centre d'un grand cercle de remparts se dresse Orthanc, une tour de roche noire si dure qu'aucune arme ne peut l'entamer. Elle abrite un palantír, une pierre de vision.",
          "<strong>Confiée à Saroumane.</strong> En 2759 du Troisième Âge, l'Intendant du Gondor confie les clés d'Orthanc à Saroumane, chef des magiciens. Il s'y installe pour de bon et, peu à peu, la considère comme sa propre forteresse.",
          "<strong>La chute d'un sage.</strong> Saroumane utilise le palantír d'Orthanc pour espionner Sauron, mais c'est Sauron qui le prend au piège. Il fait abattre les arbres et creuser des forges pour élever une armée d'Orques et d'Hommes, qu'il lance contre le Rohan. Il retient même Gandalf prisonnier au sommet de la tour. <a href=\"/histoires/saroumane/\">Lire l'histoire de Saroumane</a>.",
          "<strong>La colère des Ents.</strong> Pendant que son armée attaque le Gouffre de Helm, les Ents de Fangorn ravagent Isengard et noient la place sous les eaux de l'Isen. Saroumane reste enfermé dans Orthanc, qui ne tombe pas. <a href=\"/lieux/fangorn/\">Lire la page sur Fangorn</a>.",

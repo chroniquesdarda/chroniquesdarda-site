@@ -282,7 +282,7 @@ TREES = [
         "w": 1000, "h": 640,
         "nodes": {
             "beren": ("Beren", "Homme", 120, 40, "/histoires/beren-et-luthien/"),
-            "luthien": ("Lúthien", "Elfe et Maia", 320, 40, "/histoires/beren-et-luthien/"),
+            "luthien": ("Lúthien", "fille de Thingol et Melian", 320, 40, "/histoires/beren-et-luthien/"),
             "tuor": ("Tuor", "Homme", 680, 40, "/personnages/tuor/"),
             "idril": ("Idril", "fille de Turgon", 880, 40, "/personnages/idril/"),
             "dior": ("Dior", "héritier de Thingol", 220, 150, "/personnages/dior/"),

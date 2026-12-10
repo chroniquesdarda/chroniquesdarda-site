@@ -308,7 +308,7 @@ CHRONO = [
         ("vers 1600", "Sauron forge l'Anneau Unique ; les Elfes retirent leurs anneaux.", "/glossaire/anneaux-de-pouvoir/"),
         ("1697", "Destruction de l'Eregion, mort de Celebrimbor ; Elrond fonde Fondcombe.", "/personnages/celebrimbor/"),
         ("3262", "Ar-Pharazôn emmène Sauron captif à Númenor.", "/glossaire/numenor/"),
-        ("3319", "Chute de Númenor ; Élendil fonde l'Arnor et le Gondor.", "/glossaire/numenor/"),
+        ("3319", "Chute de Númenor ; Élendil et ses fils gagnent la Terre du Milieu et fondent l'Arnor et le Gondor l'année suivante.", "/glossaire/numenor/"),
         ("3441", "La Dernière Alliance renverse Sauron ; Isildur prend l'Anneau.", "/glossaire/derniere-alliance/"),
     ]),
     ("Le Troisième Âge", "3 021 ans : jusqu'à la Guerre de l'Anneau", [
