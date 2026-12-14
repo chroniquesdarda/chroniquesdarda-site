@@ -428,6 +428,7 @@ def foot():
       <li><a href="https://www.facebook.com/profile.php?id=61597556481162" rel="noopener">Facebook</a></li>
       <li><a href="/podcast/">Le podcast</a> ({podcast_links(", ")})</li>
       <li><a href="mailto:contact@chroniquesdarda.fr">contact@chroniquesdarda.fr</a></li>
+      <li><a href="/guides/idees-cadeaux-tolkien/">Idées cadeaux de Noël</a></li>
       <li><a href="/a-propos/">À propos</a></li>
       <li><a href="/a-propos/#methode">Notre méthode</a></li>
       <li><a href="/mentions-legales/">Mentions légales</a></li></ul></nav>
