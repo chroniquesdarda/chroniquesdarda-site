@@ -73,6 +73,7 @@ Chaque récit commence par un résumé « L'essentiel », puis suit l'histoire c
 - [D'Elrond à Aragorn](https://chroniquesdarda.fr/genealogie/elrond-et-aragorn/): Comment Aragorn et Arwen sont-ils liés ? L'arbre de Beren et Lúthien à Elrond et Elros, puis des rois de Númenor jusqu'à Aragorn et Eldarion.
 
 ## Guides
+- [Idées cadeaux Tolkien](https://chroniquesdarda.fr/guides/idees-cadeaux-tolkien/): quels livres, cartes et jeux offrir à un fan de Tolkien ou à un débutant.
 - [Par où commencer Tolkien ? L'ordre de lecture conseillé](https://chroniquesdarda.fr/guides/par-ou-commencer-tolkien/): quel livre de Tolkien lire en premier, l'ordre conseillé et les traductions françaises.
 - [Chronologie des Âges](https://chroniquesdarda.fr/chronologie-des-ages/): les dates clés des Années des Arbres au Troisième Âge.
 - [Glossaire de Tolkien](https://chroniquesdarda.fr/glossaire/): définitions courtes des noms de l'univers de Tolkien (Valar, Noldor, Silmarils, Nazgûl…).

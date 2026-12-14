@@ -290,6 +290,9 @@ META.update({
  "/glossaire/balrogs/": ("Les Balrogs : les démons de feu de Morgoth", "Qui sont les Balrogs : des Maiar de feu passés à Morgoth, Gothmog, Ecthelion et Glorfindel, le Fléau de Durin et le combat de Gandalf."),
  "/glossaire/gondolin/": ("Gondolin : la cité cachée et sa chute (Tolkien)", "L'histoire de Gondolin : la cité cachée de Turgon, Tuor et Idril, la trahison de Maeglin, l'assaut des dragons et la fuite d'Eärendil."),
  "/glossaire/earendil/": ("Eärendil : le marin devenu l'étoile du soir", "L'histoire d'Eärendil : fils de Tuor et d'Idril, il traverse la mer avec un Silmaril, obtient l'aide des Valar et devient l'étoile du soir."),
+ "/lieux/mordor/": ("Le Mordor : où il se trouve et toute son histoire (Tolkien)", "Où se trouve le Mordor, la Porte Noire, la Montagne du Destin, Barad-dûr : la géographie et l'histoire du pays de Sauron, d'après les livres de Tolkien."),
+ "/personnages/celebrimbor/": ("Celebrimbor : le forgeron des Anneaux trahi par Sauron", "Qui est Celebrimbor : petit-fils de Fëanor, forgeron d'Eregion, il forge les Anneaux avec Annatar, cache les Trois et meurt sous les coups de Sauron."),
+ "/personnages/fingolfin/": ("Fingolfin : le roi elfe qui a défié Morgoth en duel", "Qui est Fingolfin : fils de Finwë, demi-frère de Fëanor, il traverse le Helcaraxë, devient Haut-Roi des Noldor et blesse Morgoth sept fois en duel."),
  "/glossaire/musique-des-ainur/": ("La Musique des Ainur : la création selon Tolkien", "L'Ainulindalë expliqué : Ilúvatar, les Ainur et la Grande Musique, la discorde de Melkor, la Vision, et les Valar Manwë, Varda, Ulmo, Aulë."),
 })
 ABOUT = {'les-enfants-de-hurin': ('Les Enfants de Húrin', 'des Enfants de Húrin'), 'beren-et-luthien': ('Beren et Lúthien', 'de Beren et Lúthien'), 'sauron': ('Sauron', "de l'histoire de Sauron"), 'galadriel': ('Galadriel', "de l'histoire de Galadriel"), 'gollum': ('Gollum', "de l'histoire de Gollum"), 'morgoth': ('Morgoth', ''), 'feanor': ('Fëanor', ''), 'silmarils': ('les Silmarils', ''), 'anneaux-de-pouvoir': ('les Anneaux de Pouvoir', ''), 'numenor': ('Númenor', ''), 'balrogs': ('les Balrogs', ''), 'gondolin': ('Gondolin', ''), 'earendil': ('Eärendil', ''), 'musique-des-ainur': ('la Musique des Ainur', ''), 'valar': ('les Valar', ''), 'maiar': ('les Maiar', ''), 'nazgul': ('les Nazgûl', ''), 'gandalf': ('Gandalf', ''), 'saroumane': ('Saroumane', ''), 'derniere-alliance': ('la Dernière Alliance', '')}
@@ -843,7 +846,8 @@ def histoires_hub():
     write(path, page)
 
 
-GUIDES = [("/guides/par-ou-commencer-tolkien/", "Par où commencer Tolkien ?", "L'ordre de lecture conseillé, livre par livre."),
+GUIDES = [("/guides/idees-cadeaux-tolkien/", "Idées cadeaux Tolkien pour Noël 2026", "Livres, cartes et jeux, du débutant au passionné."),
+          ("/guides/par-ou-commencer-tolkien/", "Par où commencer Tolkien ?", "L'ordre de lecture conseillé, livre par livre."),
           ("/guides/le-silmarillion-resume-chapitre-par-chapitre/", "Le Silmarillion résumé chapitre par chapitre", "Le fil conducteur pour lire ou relire Le Silmarillion."),
           ("/guides/anneaux-de-pouvoir-saison-3-ce-que-disent-les-livres/", "Les Anneaux de Pouvoir saison 3 : ce que disent les livres", "Le Second Âge selon Tolkien, pour suivre la série."),
           ("/chronologie-des-ages/", "La chronologie des Âges", "Des Arbres de Valinor à la fin de l'Anneau."),
@@ -941,6 +945,92 @@ def guide():
     write(path, page)
 
 
+# ---------------------------------------------------------------- guide cadeaux
+CADEAUX = [
+    ("Pour découvrir Tolkien", [
+        ("Le Hobbit, édition illustrée", "le+hobbit+tolkien+illustre",
+         "Le cadeau idéal pour un futur lecteur, enfant comme adulte : une aventure courte, et l'édition illustrée donne envie de l'ouvrir."),
+        ("Le Seigneur des Anneaux, édition en un volume ou coffret", "le+seigneur+des+anneaux+tolkien+coffret",
+         "Le classique à offrir à qui ne connaît que les films. Traduction de Daniel Lauzon ou de Francis Ledoux : voir <a href=\"/guides/par-ou-commencer-tolkien/\">laquelle choisir</a>."),
+        ("Lettres du Père Noël", "lettres+du+pere+noel+tolkien",
+         "Les lettres illustrées que Tolkien écrivait chaque année à ses enfants au nom du Père Noël. Le cadeau de saison par excellence, à lire en famille."),
+    ]),
+    ("Pour ceux qui ont lu Le Seigneur des Anneaux", [
+        ("Le Silmarillion", "le+silmarillion+tolkien",
+         "Les légendes des temps anciens : Morgoth, les Silmarils, Beren et Lúthien, Númenor. Offrez-le avec notre <a href=\"/guides/le-silmarillion-resume-chapitre-par-chapitre/\">résumé chapitre par chapitre</a> pour ne pas s'y perdre."),
+        ("Les Enfants de Húrin", "les+enfants+de+hurin+tolkien",
+         "Un vrai roman du Premier Âge, sombre et complet, plus facile d'accès que Le Silmarillion. <a href=\"/histoires/les-enfants-de-hurin/\">Notre récit</a> en donne un avant-goût sans tout dévoiler."),
+        ("Contes et légendes inachevés", "contes+et+legendes+inacheves+tolkien",
+         "Pour les fans de Galadriel, de Númenor et des magiciens : c'est là que le Second Âge prend vie."),
+    ]),
+    ("Pour les passionnés", [
+        ("La Chute de Númenor", "la+chute+de+numenor+tolkien",
+         "Tous les textes de Tolkien sur le Second Âge réunis en un volume : l'île des Hommes, Sauron et les Anneaux de Pouvoir."),
+        ("La Nature de la Terre du Milieu", "la+nature+de+la+terre+du+milieu+tolkien",
+         "Les réflexions de Tolkien sur son propre monde : l'âge des Elfes, la réincarnation, la géographie. Pour ceux qui ont déjà tout lu."),
+        ("Un atlas ou une carte de la Terre du Milieu", "atlas+terre+du+milieu",
+         "Pour suivre les voyages de Frodon, de Túrin ou de Galadriel. Nos <a href=\"/lieux/\">fiches des lieux</a> font le lien avec chaque récit."),
+    ]),
+    ("Hors des livres", [
+        ("Jeux de société de la Terre du Milieu", "jeu+de+societe+seigneur+des+anneaux",
+         "Jeux coopératifs, de cartes ou de stratégie : de quoi revivre la quête de l'Anneau autour d'une table pendant les fêtes."),
+        ("Constructions et maquettes", "lego+seigneur+des+anneaux",
+         "Les grandes maquettes à construire inspirées du Seigneur des Anneaux font des cadeaux spectaculaires pour les adultes fans."),
+        ("Puzzles et calendriers", "puzzle+seigneur+des+anneaux",
+         "Une valeur sûre et moins chère, pour un petit cadeau ou un complément."),
+    ]),
+]
+
+CADEAUX_FAQ = [
+    ("Quel livre de Tolkien offrir à quelqu'un qui n'a vu que les films ?", "<i>Le Hobbit</i> s'il veut une lecture courte et légère, <i>Le Seigneur des Anneaux</i> s'il a aimé les films et veut retrouver l'histoire en plus riche. Gardez <i>Le Silmarillion</i> pour plus tard : il est plus dense."),
+    ("Quel livre offrir à un fan qui a déjà lu Le Seigneur des Anneaux ?", "<i>Les Enfants de Húrin</i> pour un vrai roman, <i>Le Silmarillion</i> pour toutes les légendes anciennes, ou <i>La Chute de Númenor</i> pour le Second Âge, celui de la série <i>Les Anneaux de Pouvoir</i>."),
+    ("Que lire avant le film The Hunt for Gollum ?", "Notre <a href=\"/histoires/gollum/\">récit de toute l'histoire de Gollum</a>, puis <i>Le Seigneur des Anneaux</i> et les <i>Contes et légendes inachevés</i>, qui racontent la traque de l'Anneau."),
+]
+
+
+def cadeaux():
+    path = "/guides/idees-cadeaux-tolkien/"
+    title = "Idées cadeaux Tolkien 2026 : livres, cartes et jeux"
+    desc = "Quoi offrir à un fan de Tolkien à Noël : livres pour débuter ou pour passionnés, Lettres du Père Noël, cartes, jeux et maquettes. Notre sélection."
+    META[path] = (title, desc)
+    secs = []
+    for h, items in CADEAUX:
+        li = "".join(f"""<li class="book">
+  <div class="book-head"><h3>{html.escape(t)}</h3></div>
+  <p>{why}</p>
+  <p><a class="book-link" href="{amazon(q)}" rel="sponsored noopener">Voir les offres</a></p>
+</li>""" for t, q, why in items)
+        sid = re.sub(r"[^a-z]+", "-", h.lower().replace("é", "e").replace("è", "e")).strip("-")
+        secs.append(f'<h2 id="{sid}">{html.escape(h)}</h2><ol class="reading">{li}</ol>')
+    lds = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "inLanguage": "fr",
+           "datePublished": "2026-12-14", "dateModified": "2026-12-14", "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"},
+           "mainEntityOfPage": SITE + path, "image": SITE + "/assets/img/site/beleriand-1200.webp"}
+    extra = ld(lds) + faq_ld(CADEAUX_FAQ) + crumbs([("Accueil", "/"), ("Guides", "/guides/"), ("Idées cadeaux Tolkien", path)])
+    page = head(title + " | Les Chroniques d'Arda", desc, path, "/assets/img/site/beleriand-1200.webp", extra)
+    page += f"""<main id="contenu" class="guide">
+<header class="guide-head">
+  <img class="guide-bg" src="/assets/img/site/beleriand-1200.webp" width="1200" height="522" alt="" fetchpriority="high">
+  <div class="guide-title">
+    {crumbs_nav([("Accueil", "/"), ("Guides", "/guides/"), ("Idées cadeaux Tolkien", path)])}
+    <h1>Idées cadeaux Tolkien&nbsp;<span class="h1-sub">pour Noël 2026</span></h1>
+    <p class="lede">Un fan de la Terre du Milieu à gâter, ou quelqu'un à faire entrer dans l'univers&nbsp;? Voici notre sélection, du premier livre au cadeau de collectionneur.</p>
+  </div>
+</header>
+<div class="prose">
+  <p>Le bon cadeau dépend de ce que la personne connaît déjà. Pour un débutant, mieux vaut une histoire accessible qu'un livre dense ; pour un passionné, les textes moins connus du Premier et du Second Âge font plus d'effet qu'une énième édition du <i>Seigneur des Anneaux</i>. Nous avons classé nos idées dans cet ordre.</p>
+  {''.join(secs)}
+  <p class="small">Les liens « Voir les offres » mènent à Amazon et sont des liens affiliés : la chaîne touche une petite commission, sans surcoût pour vous. Les prix et les délais changent vite en décembre : vérifiez la date de livraison avant de commander.</p>
+  <h2 id="decouvrir">Un cadeau qui ne coûte rien</h2>
+  <p>Envoyez à la personne nos chroniques en vidéo et à lire, carte à l'appui : <a href="/histoires/beren-et-luthien/">Beren et Lúthien</a>, <a href="/histoires/sauron/">Sauron</a>, <a href="/histoires/galadriel/">Galadriel</a>, <a href="/histoires/les-enfants-de-hurin/">Les Enfants de Húrin</a> et <a href="/histoires/gollum/">Gollum</a>, ou <a href="/podcast/">le podcast</a> pour les écouter.</p>
+</div>
+{faq_html(CADEAUX_FAQ, sujet="les cadeaux Tolkien")}
+{newsletter('guide')}
+</main>
+"""
+    page += foot()
+    write(path, page)
+
+
 def about():
     body = f"""
 <p class="lede-plain">Les Chroniques d'Arda résument et expliquent les grandes légendes de J.R.R. Tolkien, en français, en suivant les personnages sur la carte. Une vidéo et un récit écrit par légende, pour donner envie d'ouvrir les livres.</p>
@@ -989,7 +1079,7 @@ def llms():
     from personnages_data import PERSONNAGES as _P
     lines += ["", "## Personnages"] + [f"- [Qui est {c['name']} ?]({SITE}/personnages/{c['slug']}/): {c['role']}." for c in _P]
     lines += ["", "## Arbres généalogiques"] + [f"- [{t['h1']}]({SITE}/genealogie/{t['slug']}/): {t['desc']}" for t in _T]
-    lines += ["", "## Guides", f"- [Par où commencer Tolkien ? L'ordre de lecture conseillé]({SITE}/guides/par-ou-commencer-tolkien/): quel livre de Tolkien lire en premier, l'ordre conseillé et les traductions françaises.",
+    lines += ["", "## Guides", f"- [Idées cadeaux Tolkien]({SITE}/guides/idees-cadeaux-tolkien/): quels livres, cartes et jeux offrir à un fan de Tolkien ou à un débutant.", f"- [Par où commencer Tolkien ? L'ordre de lecture conseillé]({SITE}/guides/par-ou-commencer-tolkien/): quel livre de Tolkien lire en premier, l'ordre conseillé et les traductions françaises.",
               f"- [Chronologie des Âges]({SITE}/chronologie-des-ages/): les dates clés des Années des Arbres au Troisième Âge.",
               f"- [Glossaire de Tolkien]({SITE}/glossaire/): définitions courtes des noms de l'univers de Tolkien (Valar, Noldor, Silmarils, Nazgûl…).",
               "", "## Vidéos", f"- [Chaîne YouTube Les Chroniques d'Arda]({YT}): les mêmes légendes racontées en vidéo, carte à l'appui.",
@@ -1005,7 +1095,7 @@ def write(path, content):
 
 
 def sitemap():
-    urls = (["/", "/guides/par-ou-commencer-tolkien/", "/chronologie-des-ages/", "/glossaire/"] + [f"/histoires/{s['slug']}/" for s in STORIES if s.get("slug")]
+    urls = (["/", "/guides/par-ou-commencer-tolkien/", "/guides/idees-cadeaux-tolkien/", "/chronologie-des-ages/", "/glossaire/"] + [f"/histoires/{s['slug']}/" for s in STORIES if s.get("slug")]
             + [f"/glossaire/{f['slug']}/" for f in FICHES] + ["/questions/"] + [f"{q.get('base', '/questions/')}{q['slug']}/" for q in QUESTIONS]
             + [f"/genealogie/{t['slug']}/" for t in TREES] + ["/personnages/"] + [f"/personnages/{c['slug']}/" for c in PERSONNAGES] + ["/histoires/", "/guides/"] + [f"/univers/{u['slug']}/" for u in UNIVERS] + ["/lieux/"] + [f"/lieux/{c['slug']}/" for c in LIEUX] + ["/podcast/", "/a-propos/", "/mentions-legales/"])
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
@@ -1386,6 +1476,8 @@ def personnage(c):
     if len(title) > 60:
         title = f"Qui est {c['name']} ? (Tolkien)"
     desc = short_desc(c["answer"])
+    if path in META:
+        title, desc = META[path]
     META[path] = (title, desc)
     body = []
     for x in c["paras"]:
@@ -1464,6 +1556,8 @@ def lieu(c):
     path = f"/lieux/{c['slug']}/"
     title = f"{c['name']} : situation et histoire (Tolkien)"
     desc = short_desc(c["answer"])
+    if path in META:
+        title, desc = META[path]
     META[path] = (title, desc)
     body = autolink([f"<p>{x}</p>" for x in c["paras"]], path)
     hero = LIEUX_DIR + c["img"] + "-1600.webp"
@@ -1572,6 +1666,7 @@ if __name__ == "__main__":
 <p class="small">Un nouvel épisode sort après chaque vidéo de <a href="{YT}" rel="noopener">la chaîne YouTube</a>. Flux RSS pour les autres applications : <a href="{PODCAST_RSS}" rel="noopener">{PODCAST_RSS}</a>. Narration réalisée avec une voix de synthèse.</p>
 """, "Le podcast des Chroniques d'Arda : les légendes de Tolkien racontées et expliquées (Sauron, Beren et Lúthien, Galadriel, Húrin), sur Spotify, Apple Podcasts, Deezer et Amazon Music.")
     guide()
+    cadeaux()
     histoires_hub()
     guides_hub()
     for u in UNIVERS:
