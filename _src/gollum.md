@@ -38,7 +38,7 @@ Bilbon gagne, en demandant : « Qu'est-ce que j'ai dans ma poche ? ». Gollum co
 
 [[img:voleur|Gollum hurle de rage dans un tunnel sombre, un petit hobbit s'enfuit vers la lumière|« Voleur ! » : Gollum découvre que son précieux a disparu.]]
 
-## ch5 | La traque de Gollum, du Mordor à Aragorn
+## ch5 | La traque de Gollum, du Mordor à Aragorn (l'histoire du film)
 
 Quelques années plus tard, Gollum quitte enfin les montagnes pour retrouver le voleur. Il cherche « Sacquet » et « la Comté », deux noms qui ne lui disent rien. Sa route le mène vers le sud et, attiré par l'ombre, jusqu'au Mordor. Là, il est capturé. Sous la torture, il livre à Sauron ce qu'il sait : l'Anneau a été retrouvé, et il est entre les mains d'un hobbit nommé Sacquet, dans un pays appelé la Comté.
 
@@ -52,7 +52,7 @@ Sauron le relâche, peut-être pour qu'il le mène à l'Anneau. Mais Gandalf aus
 
 [[img:evasion|Des orques attaquent de nuit un campement d'elfes dans la forêt, une petite silhouette s'enfuit dans un arbre|Gollum s'échappe pendant l'attaque des Orques.]]
 
-Cette chasse à travers les Terres Sauvages, racontée en partie dans Le Seigneur des Anneaux et dans Contes et légendes inachevés, est au cœur du film The Hunt for Gollum, annoncé en France pour le 15 décembre 2027.
+Cette chasse à travers les Terres Sauvages, racontée en partie dans Le Seigneur des Anneaux et dans Contes et légendes inachevés, est au cœur du film La Traque de Gollum (The Hunt for Gollum), annoncé en France pour le 15 décembre 2027 (titre et date français encore à confirmer).
 
 ## ch6 | Le guide de Frodon
 
