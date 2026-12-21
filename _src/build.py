@@ -14,7 +14,7 @@ PODCAST = [("Spotify", "https://open.spotify.com/show/7sJGSADaHwQPho7zvbRfig"),
            ("Deezer", "https://www.deezer.com/fr/show/1003843862"),
            ("Amazon Music", "https://music.amazon.fr/podcasts/8ce5ff29-a29a-4bff-9be0-ed26efae231a/les-chroniques-darda--les-lgendes-de-tolkien")]
 PODCAST_RSS = "https://anchor.fm/s/11b1da300/podcast/rss"
-PODCAST_EP = ["sauron", "beren-et-luthien", "galadriel", "les-enfants-de-hurin"]
+PODCAST_EP = ["sauron", "beren-et-luthien", "galadriel", "les-enfants-de-hurin", "gollum"]
 
 
 # Pages fortes (récits) et pages de soutien : chaque soutien renvoie vers sa page forte,
@@ -241,7 +241,7 @@ STORIES = [
         "description": "L'histoire complète de Gollum selon Tolkien : Sméagol et Déagol, le meurtre, cinq siècles sous les Monts Brumeux, Bilbon, la traque, Frodon et la Montagne du Destin. Avant le film La Traque de Gollum (The Hunt for Gollum).",
         "lede": "Avant d'être Gollum, il avait un nom, une famille et une rivière. Voici comment Sméagol est devenu la créature du lac souterrain, et pourquoi, sans lui, l'Anneau n'aurait jamais été détruit.",
         "card": "/assets/img/site/carte-gollum.webp", "card_pitch": "De Sméagol, au bord du fleuve, au feu de la Montagne du Destin.",
-        "youtube": None, "minutes": 9, "teaser": ("Sauron", "/histoires/sauron/", "PbWE4yIYC0g", "le Seigneur des Ténèbres qui a fait parler Gollum"),
+        "youtube": "Gm_6GIZzn7c", "duration": "PT11M27S", "minutes": 11, "upload": "2026-12-23T18:00:00+01:00",
         "src": "gollum.md", "img_dir": "/assets/img/gollum/", "hero": "hero", "hero_alt": "Gollum, les yeux exorbités, serre l'Anneau d'or entre ses doigts",
         "books": [("Le Hobbit", "le+hobbit+tolkien", "Le jeu des énigmes avec Bilbon, au chapitre 5."),
                   ("Le Seigneur des Anneaux", "le+seigneur+des+anneaux+tolkien+livre", "« L'Ombre du passé », puis le voyage avec Frodon et Sam."),
@@ -290,7 +290,7 @@ META.update({
  "/glossaire/balrogs/": ("Les Balrogs : les démons de feu de Morgoth", "Qui sont les Balrogs : des Maiar de feu passés à Morgoth, Gothmog, Ecthelion et Glorfindel, le Fléau de Durin et le combat de Gandalf."),
  "/glossaire/gondolin/": ("Gondolin : la cité cachée et sa chute (Tolkien)", "L'histoire de Gondolin : la cité cachée de Turgon, Tuor et Idril, la trahison de Maeglin, l'assaut des dragons et la fuite d'Eärendil."),
  "/glossaire/earendil/": ("Eärendil : le marin devenu l'étoile du soir", "L'histoire d'Eärendil : fils de Tuor et d'Idril, il traverse la mer avec un Silmaril, obtient l'aide des Valar et devient l'étoile du soir."),
- "/lieux/mordor/": ("Le Mordor : où il se trouve et toute son histoire (Tolkien)", "Où se trouve le Mordor, la Porte Noire, la Montagne du Destin, Barad-dûr : la géographie et l'histoire du pays de Sauron, d'après les livres de Tolkien."),
+ "/lieux/mordor/": ("Mordor : signification, lieux et histoire du pays de Sauron", "Mordor veut dire « Pays Noir ». Où il se trouve, pourquoi Sauron s'y installe, la Porte Noire, Barad-dûr, la Montagne du Destin : l'essentiel."),
  "/personnages/celebrimbor/": ("Celebrimbor : le forgeron des Anneaux trahi par Sauron", "Qui est Celebrimbor : petit-fils de Fëanor, forgeron d'Eregion, il forge les Anneaux avec Annatar, cache les Trois et meurt sous les coups de Sauron."),
  "/personnages/fingolfin/": ("Fingolfin : le roi elfe qui a défié Morgoth en duel", "Qui est Fingolfin : fils de Finwë, demi-frère de Fëanor, il traverse le Helcaraxë, devient Haut-Roi des Noldor et blesse Morgoth sept fois en duel."),
  "/glossaire/musique-des-ainur/": ("La Musique des Ainur : la création selon Tolkien", "L'Ainulindalë expliqué : Ilúvatar, les Ainur et la Grande Musique, la discorde de Melkor, la Vision, et les Valar Manwë, Varda, Ulmo, Aulë."),
