@@ -272,8 +272,6 @@ STORIES = [
         ],
         "sources": "Le Hobbit, chapitre 5 ; Le Seigneur des Anneaux (« L'Ombre du passé », livres IV et VI, appendice B) ; Contes et légendes inachevés, « La traque de l'Anneau ».",
     },
-    {"slug": None, "title": "S'endormir en Terre du Milieu", "kicker": "42 minutes, voix douce", "card": "/assets/img/site/carte-sommeil.webp",
-     "card_pitch": "Trois légendes racontées lentement, sur une carte qui dérive dans la nuit.", "youtube": "mdtmrv7_mqY"},
 ]
 
 # Carte du voyage de Túrin : coordonnées dans l'espace 1902 px de la carte peinte,
