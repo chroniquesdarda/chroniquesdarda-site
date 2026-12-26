@@ -70,6 +70,11 @@ def amazon(q):
     return f"https://www.amazon.fr/s?k={q}&tag={TAG}"
 
 
+def aff(label, q):
+    """Lien Amazon avec la mention d'affiliation juste à côté."""
+    return f'<a href="{amazon(q)}" rel="sponsored noopener">{html.escape(label)}</a> <span class="aff">(lien affilié)</span>'
+
+
 # ---------------------------------------------------------------- récits
 STORIES = [
     {
@@ -410,7 +415,8 @@ def foot():
     </div>
     <nav class="foot-col" aria-label="Les récits"><p class="foot-h">Les récits</p><ul><li><a href="/univers/seigneurs-des-tenebres/">Les Seigneurs des Ténèbres</a></li><li><a href="/univers/grandes-legendes/">Les grandes légendes</a></li><li><a href="/univers/heros-et-sages/">Les héros et les sages</a></li>{rec}</ul></nav>
     <nav class="foot-col" aria-label="Comprendre Tolkien"><p class="foot-h">Comprendre Tolkien</p><ul>
-      <li><a href="/guides/par-ou-commencer-tolkien/">Par où commencer Tolkien</a></li>
+      <li><a href="/guides/par-ou-commencer-tolkien/">Livres de Tolkien : liste et ordre</a></li>
+      <li><a href="/lieux/carte-terre-du-milieu/">Carte de la Terre du Milieu</a></li>
       <li><a href="/chronologie-des-ages/">Chronologie des Âges</a></li>
       <li><a href="/glossaire/">Glossaire</a></li>
       <li><a href="/guides/anneaux-de-pouvoir-saison-3-ce-que-disent-les-livres/">Anneaux de Pouvoir saison 3 : les livres</a></li>
@@ -426,7 +432,7 @@ def foot():
       <li><a href="https://www.facebook.com/profile.php?id=61597556481162" rel="noopener">Facebook</a></li>
       <li><a href="/podcast/">Le podcast</a> ({podcast_links(", ")})</li>
       <li><a href="mailto:contact@chroniquesdarda.fr">contact@chroniquesdarda.fr</a></li>
-      <li><a href="/guides/idees-cadeaux-tolkien/">Idées cadeaux de Noël</a></li>
+      <li><a href="/guides/idees-cadeaux-tolkien/">Idées cadeaux Seigneur des Anneaux</a></li>
       <li><a href="/a-propos/">À propos</a></li>
       <li><a href="/a-propos/#methode">Notre méthode</a></li>
       <li><a href="/mentions-legales/">Mentions légales</a></li></ul></nav>
@@ -686,7 +692,7 @@ def article(story):
   <aside class="books" aria-labelledby="books-t">
     <h2 id="books-t">Quel livre lire sur {html.escape(ABOUT[story['slug']][0])} ?</h2>
     <ul>{books}</ul>
-    <p class="small">Liens affiliés Amazon : la chaîne touche une petite commission, sans surcoût pour vous. Choisissez l'édition qui vous plaît, poche, illustrée ou coffret. Pas sûr de l'ordre ? Voir <a href="/guides/par-ou-commencer-tolkien/">par où commencer Tolkien</a>.</p>
+    <p class="small">Liens affiliés Amazon : la chaîne touche une petite commission, sans surcoût pour vous. Quelle édition choisir : <a href="/guides/seigneur-des-anneaux-quelle-edition/">Le Seigneur des Anneaux</a>, <a href="/guides/silmarillion-quelle-edition/">Le Silmarillion</a>, <a href="/guides/hobbit-quelle-edition/">Le Hobbit</a>. Pas sûr de l'ordre ? Voir <a href="/guides/par-ou-commencer-tolkien/">par où commencer Tolkien</a>.</p>
     {src}
   </aside>
 </article>
@@ -848,8 +854,11 @@ def histoires_hub():
     write(path, page)
 
 
-GUIDES = [("/guides/idees-cadeaux-tolkien/", "Idées cadeaux Tolkien pour Noël 2026", "Livres, cartes et jeux, du débutant au passionné."),
-          ("/guides/par-ou-commencer-tolkien/", "Par où commencer Tolkien ?", "L'ordre de lecture conseillé, livre par livre."),
+from achats_data import ACHATS, CARTE, LIVRES
+GUIDES = [("/guides/par-ou-commencer-tolkien/", "Livres de Tolkien : liste et ordre de lecture", "Par où commencer, puis tous les principaux livres."),
+          ("/lieux/carte-terre-du-milieu/", "Carte de la Terre du Milieu en français", "Où se trouve chaque lieu, et ce qui s'y passe.")] + [
+          (a["path"], a["title"], a["card"]) for a in ACHATS] + [
+          ("/guides/idees-cadeaux-tolkien/", "Cadeau Seigneur des Anneaux : nos idées", "Livres, cartes et jeux, du débutant au passionné."),
           ("/guides/le-silmarillion-resume-chapitre-par-chapitre/", "Le Silmarillion résumé chapitre par chapitre", "Le fil conducteur pour lire ou relire Le Silmarillion."),
           ("/guides/anneaux-de-pouvoir-saison-3-ce-que-disent-les-livres/", "Les Anneaux de Pouvoir saison 3 : ce que disent les livres", "Le Second Âge selon Tolkien, pour suivre la série."),
           ("/chronologie-des-ages/", "La chronologie des Âges", "Des Arbres de Valinor à la fin de l'Anneau."),
@@ -898,7 +907,7 @@ READING = [
 
 GUIDE_FAQ = [
     ("Faut-il lire Le Silmarillion avant Le Seigneur des Anneaux ?", "Non. Même si son histoire se passe avant, <i>Le Silmarillion</i> est plus dense et se savoure mieux quand on connaît déjà la Terre du Milieu. Commencez par <i>Le Hobbit</i> et <i>Le Seigneur des Anneaux</i>, dans l'ordre de publication."),
-    ("Quelle traduction du Seigneur des Anneaux choisir ?", "Les deux sont disponibles. La traduction de Daniel Lauzon (2014-2016) est plus proche du texte anglais et de la terminologie de Tolkien ; celle de Francis Ledoux est la version historique, que beaucoup de lecteurs ont découverte. Pour une première lecture, l'une comme l'autre fonctionne."),
+    ("Quelle traduction du Seigneur des Anneaux choisir ?", "Celle de Daniel Lauzon (2014-2016), que reprennent les éditions vendues neuves aujourd'hui. Celle de Francis Ledoux, la version historique, se trouve surtout d'occasion. L'essentiel est de garder la même d'un tome à l'autre. Voir <a href=\"/guides/seigneur-des-anneaux-quelle-edition/\">quelle édition choisir</a>."),
     ("Le Hobbit est-il un livre pour enfants ?", "Tolkien l'a d'abord écrit pour ses enfants, et son ton est plus léger que celui du <i>Seigneur des Anneaux</i>. Mais il se lit à tout âge, et c'est la meilleure introduction pour un adulte comme pour un enfant à qui on le lit à voix haute."),
     ("Quel livre lire pour comprendre la série Les Anneaux de Pouvoir ?", "La série s'inspire du Second Âge. Les appendices du <i>Seigneur des Anneaux</i> en donnent le cadre ; <i>Le Silmarillion</i> (« Akallabêth » et « Les Anneaux de Pouvoir et le Troisième Âge ») et <i>Contes et légendes inachevés</i> racontent Númenor, Galadriel et la forge des Anneaux."),
     ("Peut-on écouter Tolkien en français ?", "Oui : <i>Le Hobbit</i> et <i>Le Seigneur des Anneaux</i> existent en version audio en français (<a href=\"https://www.amazon.fr/s?k=tolkien+version+audio&amp;tag=chroniquesdar-21\" rel=\"sponsored noopener\">voir les versions audio</a>, lien affilié). Vérifiez la traduction utilisée avant d'acheter. Pour les légendes plus anciennes, notre <a href=\"/podcast/\">podcast</a> raconte Sauron, Beren et Lúthien, Galadriel, Húrin et Gollum."),
@@ -906,27 +915,41 @@ GUIDE_FAQ = [
 ]
 
 
+EDITIONS = {"Le Hobbit": ' · <a href="/guides/hobbit-quelle-edition/">Quelle édition choisir ?</a>',
+            "Le Seigneur des Anneaux": ' · <a href="/guides/seigneur-des-anneaux-quelle-edition/">Quelle édition choisir ?</a>',
+            "Le Silmarillion": ' · <a href="/guides/silmarillion-quelle-edition/">Quelle édition choisir ?</a>'}
+
+
+def liste_livres():
+    out = ""
+    for h, items in LIVRES:
+        tr = "".join(f"<tr><td><i>{html.escape(t)}</i></td><td>{y}</td><td>{html.escape(w)}</td><td>{aff('Voir', q)}</td></tr>" for t, y, w, q in items)
+        out += f'<h3>{html.escape(h)}</h3><div class="tscroll"><table class="vtable"><thead><tr><th>Livre</th><th>Parution</th><th>De quoi ça parle</th><th>Éditions</th></tr></thead><tbody>{tr}</tbody></table></div>'
+    return out
+
+
 def guide():
     path = "/guides/par-ou-commencer-tolkien/"
-    title = "Par où commencer Tolkien ? L'ordre de lecture conseillé"
-    desc = "Dans quel ordre lire Tolkien : Le Hobbit, Le Seigneur des Anneaux, Les Enfants de Húrin, Le Silmarillion… Le parcours conseillé, livre par livre, avec les traductions françaises."
+    title = "Livres de Tolkien : liste et ordre de lecture"
+    desc = "La liste des livres de Tolkien en français et l'ordre de lecture conseillé : par où commencer, quoi lire ensuite et quelles traductions choisir."
+    META[path] = (title, desc)
     items = "".join(f"""<li class="book">
   <div class="book-head"><h3>{html.escape(t)}</h3><span class="book-meta">{y}, {lvl.lower()}</span></div>
   <p>{why}</p>
-  <p><a class="book-link" href="{amazon(q)}" rel="sponsored noopener">Voir les éditions</a></p>
+  <p><a class="book-link" href="{amazon(q)}" rel="sponsored noopener">Voir les éditions</a> <span class="aff">(lien affilié)</span>{EDITIONS.get(t, "")}</p>
 </li>""" for t, y, lvl, q, why in READING)
     lds = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "inLanguage": "fr",
            "datePublished": DATE_BUILD, "dateModified": DATE_BUILD, "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"},
            "mainEntityOfPage": SITE + path, "image": SITE + "/assets/img/site/beleriand-1200.webp"}
-    itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": "Ordre de lecture conseillé des livres de Tolkien",
+    itemlist = {"@context": "https://schema.org", "@type": "ItemList", "name": "Livres de Tolkien : ordre de lecture conseillé",
                 "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {"@type": "Book", "name": t, "author": {"@type": "Person", "name": "J.R.R. Tolkien"}}} for i, (t, *_ ) in enumerate(READING)]}
-    extra = ld(lds) + ld(itemlist) + faq_ld(GUIDE_FAQ) + crumbs([("Accueil", "/"), ("Par où commencer Tolkien", path)])
+    extra = ld(lds) + ld(itemlist) + faq_ld(GUIDE_FAQ) + crumbs([("Accueil", "/"), ("Guides", "/guides/"), ("Livres de Tolkien", path)])
     page = head(title + " | Les Chroniques d'Arda", desc, path, "/assets/img/site/beleriand-1200.webp", extra)
     page += f"""<main id="contenu" class="guide">
 <header class="guide-head">
   <img class="guide-bg" src="/assets/img/site/beleriand-1200.webp" width="1200" height="522" alt="" fetchpriority="high">
   <div class="guide-title">
-    <h1>Par où commencer Tolkien&nbsp;?</h1>
+    <h1>Livres de Tolkien<span class="h1-sub">liste et ordre de lecture</span></h1>
     <p class="lede">Commencez par <i>Le Hobbit</i>, puis <i>Le Seigneur des Anneaux</i>. Pour les grandes légendes des temps anciens, passez ensuite par <i>Les Enfants de Húrin</i>, plus facile d'accès, avant d'ouvrir <i>Le Silmarillion</i>.</p>
   </div>
 </header>
@@ -935,6 +958,9 @@ def guide():
   <h2 id="ordre">L'ordre de lecture conseillé</h2>
   <ol class="reading">{items}</ol>
   <p class="small">Les liens « Voir les éditions » mènent à Amazon et sont des liens affiliés : la chaîne touche une petite commission, sans surcoût pour vous. Tous ces livres sont publiés en français chez Christian Bourgois, souvent aussi en poche.</p>
+  <h2 id="liste">La liste des livres de Tolkien</h2>
+  <p>Voici ses principaux livres traduits en français, avec la date de l'édition originale. Beaucoup ont paru après sa mort, en 1973, grâce au travail de son fils Christopher. Vous n'avez pas besoin de tout lire : les quatre premiers livres du parcours ci-dessus donnent déjà l'essentiel.</p>
+  {liste_livres()}
   <h2 id="chronologique">Ordre de publication ou ordre chronologique&nbsp;?</h2>
   <p>On peut lire Tolkien dans l'ordre des événements, en commençant par la création du monde dans <i>Le Silmarillion</i>. C'est tentant, mais c'est le livre le plus dense : beaucoup de lecteurs s'y découragent. L'ordre de publication fait l'inverse. Il part d'une aventure simple et ouvre peu à peu sur un passé immense, exactement comme les personnages découvrent les légendes au fil du <i>Seigneur des Anneaux</i>.</p>
   <h2 id="decouvrir">Découvrir les légendes avant de lire</h2>
@@ -952,11 +978,9 @@ def guide():
 CADEAUX = [
     ("Pour découvrir Tolkien", [
         ("Le Hobbit, édition illustrée", "le+hobbit+tolkien+illustre",
-         "Le cadeau idéal pour un futur lecteur, enfant comme adulte : une aventure courte, et l'édition illustrée donne envie de l'ouvrir."),
+         "Le cadeau idéal pour un futur lecteur, enfant comme adulte : une aventure courte, et l'édition illustrée donne envie de l'ouvrir. Voir <a href=\"/guides/hobbit-quelle-edition/\">laquelle prendre selon l'âge</a>."),
         ("Le Seigneur des Anneaux, édition en un volume ou coffret", "le+seigneur+des+anneaux+tolkien+coffret",
-         "Le classique à offrir à qui ne connaît que les films. Traduction de Daniel Lauzon ou de Francis Ledoux : voir <a href=\"/guides/par-ou-commencer-tolkien/\">laquelle choisir</a>."),
-        ("Lettres du Père Noël", "lettres+du+pere+noel+tolkien",
-         "Les lettres illustrées que Tolkien écrivait chaque année à ses enfants au nom du Père Noël. Le cadeau de saison par excellence, à lire en famille."),
+         "Le classique à offrir à qui ne connaît que les films. Poche, illustré ou relié : voir <a href=\"/guides/seigneur-des-anneaux-quelle-edition/\">quelle édition choisir</a>."),
     ]),
     ("Pour ceux qui ont lu Le Seigneur des Anneaux", [
         ("Le Silmarillion", "le+silmarillion+tolkien",
@@ -972,20 +996,27 @@ CADEAUX = [
         ("La Nature de la Terre du Milieu", "la+nature+de+la+terre+du+milieu+tolkien",
          "Les réflexions de Tolkien sur son propre monde : l'âge des Elfes, la réincarnation, la géographie. Pour ceux qui ont déjà tout lu."),
         ("Un atlas ou une carte de la Terre du Milieu", "atlas+terre+du+milieu",
-         "Pour suivre les voyages de Frodon, de Túrin ou de Galadriel. Nos <a href=\"/lieux/\">fiches des lieux</a> font le lien avec chaque récit."),
+         "Pour suivre les voyages de Frodon, de Túrin ou de Galadriel. Voir <a href=\"/lieux/carte-terre-du-milieu/\">notre carte et les ouvrages officiels</a>."),
     ]),
     ("Hors des livres", [
+        ("Les films en version longue", "seigneur+des+anneaux+trilogie+version+longue",
+         "En 4K, en Blu-ray ou en DVD, avec ou sans bonus : <a href=\"/guides/seigneur-des-anneaux-version-longue/\">quel coffret choisir</a>."),
         ("Jeux de société de la Terre du Milieu", "jeu+de+societe+seigneur+des+anneaux",
-         "Jeux coopératifs, de cartes ou de stratégie : de quoi revivre la quête de l'Anneau autour d'une table pendant les fêtes."),
+         "Jeux coopératifs, de cartes ou de stratégie : de quoi revivre la quête de l'Anneau autour d'une table."),
         ("Constructions et maquettes", "lego+seigneur+des+anneaux",
          "Les grandes maquettes à construire inspirées du Seigneur des Anneaux font des cadeaux spectaculaires pour les adultes fans."),
         ("Puzzles et calendriers", "puzzle+seigneur+des+anneaux",
          "Une valeur sûre et moins chère, pour un petit cadeau ou un complément."),
     ]),
+    ("Pour Noël", [
+        ("Lettres du Père Noël", "lettres+du+pere+noel+tolkien",
+         "Les lettres illustrées que Tolkien écrivait chaque année à ses enfants au nom du Père Noël. À lire en famille en décembre."),
+    ]),
 ]
 
 CADEAUX_FAQ = [
     ("Quel livre de Tolkien offrir à quelqu'un qui n'a vu que les films ?", "<i>Le Hobbit</i> s'il veut une lecture courte et légère, <i>Le Seigneur des Anneaux</i> s'il a aimé les films et veut retrouver l'histoire en plus riche. Gardez <i>Le Silmarillion</i> pour plus tard : il est plus dense."),
+    ("Quel cadeau offrir à un fan du Seigneur des Anneaux ?", "Pour un lecteur, une belle édition illustrée ou un livre qu'il n'a pas encore. Pour quelqu'un qui préfère les films, un coffret en version longue. Pour un passionné qui a tout lu, l'<i>Atlas de la Terre du Milieu</i>."),
     ("Quel livre offrir à un fan qui a déjà lu Le Seigneur des Anneaux ?", "<i>Les Enfants de Húrin</i> pour un vrai roman, <i>Le Silmarillion</i> pour toutes les légendes anciennes, ou <i>La Chute de Númenor</i> pour le Second Âge, celui de la série <i>Les Anneaux de Pouvoir</i>."),
     ("Que lire avant le film La Traque de Gollum ?", "Notre <a href=\"/histoires/gollum/\">récit de toute l'histoire de Gollum</a>, puis <i>Le Seigneur des Anneaux</i> et les <i>Contes et légendes inachevés</i>, qui racontent la traque de l'Anneau."),
 ]
@@ -993,36 +1024,36 @@ CADEAUX_FAQ = [
 
 def cadeaux():
     path = "/guides/idees-cadeaux-tolkien/"
-    title = "Idées cadeaux Tolkien 2026 : livres, cartes et jeux"
-    desc = "Quoi offrir à un fan de Tolkien à Noël : livres pour débuter ou pour passionnés, Lettres du Père Noël, cartes, jeux et maquettes. Notre sélection."
+    title = "Cadeau Seigneur des Anneaux : idées pour chaque fan"
+    desc = "Quel cadeau pour un fan du Seigneur des Anneaux ? Livres, coffrets, atlas, jeux et maquettes, classés du débutant au passionné, pour toute occasion."
     META[path] = (title, desc)
     secs = []
     for h, items in CADEAUX:
         li = "".join(f"""<li class="book">
   <div class="book-head"><h3>{html.escape(t)}</h3></div>
   <p>{why}</p>
-  <p><a class="book-link" href="{amazon(q)}" rel="sponsored noopener">Voir les offres</a></p>
+  <p><a class="book-link" href="{amazon(q)}" rel="sponsored noopener">Voir les offres</a> <span class="aff">(lien affilié)</span></p>
 </li>""" for t, q, why in items)
         sid = re.sub(r"[^a-z]+", "-", h.lower().replace("é", "e").replace("è", "e")).strip("-")
         secs.append(f'<h2 id="{sid}">{html.escape(h)}</h2><ol class="reading">{li}</ol>')
     lds = {"@context": "https://schema.org", "@type": "Article", "headline": title, "description": desc, "inLanguage": "fr",
-           "datePublished": "2026-12-14", "dateModified": "2026-12-14", "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"},
+           "datePublished": "2026-12-14", "dateModified": "2026-12-26", "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"},
            "mainEntityOfPage": SITE + path, "image": SITE + "/assets/img/site/beleriand-1200.webp"}
-    extra = ld(lds) + faq_ld(CADEAUX_FAQ) + crumbs([("Accueil", "/"), ("Guides", "/guides/"), ("Idées cadeaux Tolkien", path)])
+    extra = ld(lds) + faq_ld(CADEAUX_FAQ) + crumbs([("Accueil", "/"), ("Guides", "/guides/"), ("Cadeau Seigneur des Anneaux", path)])
     page = head(title + " | Les Chroniques d'Arda", desc, path, "/assets/img/site/beleriand-1200.webp", extra)
     page += f"""<main id="contenu" class="guide">
 <header class="guide-head">
   <img class="guide-bg" src="/assets/img/site/beleriand-1200.webp" width="1200" height="522" alt="" fetchpriority="high">
   <div class="guide-title">
-    {crumbs_nav([("Accueil", "/"), ("Guides", "/guides/"), ("Idées cadeaux Tolkien", path)])}
-    <h1>Idées cadeaux Tolkien&nbsp;<span class="h1-sub">pour Noël 2026</span></h1>
-    <p class="lede">Un fan de la Terre du Milieu à gâter, ou quelqu'un à faire entrer dans l'univers&nbsp;? Voici notre sélection, du premier livre au cadeau de collectionneur.</p>
+    {crumbs_nav([("Accueil", "/"), ("Guides", "/guides/"), ("Cadeau Seigneur des Anneaux", path)])}
+    <h1>Cadeau Seigneur des Anneaux<span class="h1-sub">nos idées, du débutant au passionné</span></h1>
+    <p class="lede">Un anniversaire, une fête, ou l'envie de faire entrer quelqu'un en Terre du Milieu&nbsp;? Voici nos idées, du premier livre au cadeau de collectionneur.</p>
   </div>
 </header>
 <div class="prose">
   <p>Le bon cadeau dépend de ce que la personne connaît déjà. Pour un débutant, mieux vaut une histoire accessible qu'un livre dense ; pour un passionné, les textes moins connus du Premier et du Second Âge font plus d'effet qu'une énième édition du <i>Seigneur des Anneaux</i>. Nous avons classé nos idées dans cet ordre.</p>
   {''.join(secs)}
-  <p class="small">Les liens « Voir les offres » mènent à Amazon et sont des liens affiliés : la chaîne touche une petite commission, sans surcoût pour vous. Les prix et les délais changent vite en décembre : vérifiez la date de livraison avant de commander.</p>
+  <p class="small">Les liens « Voir les offres » mènent à Amazon et sont des liens affiliés : la chaîne touche une petite commission, sans surcoût pour vous. Nous n'avons pas testé les produits cités. Vérifiez le prix, la langue et le délai de livraison avant de commander.</p>
   <h2 id="decouvrir">Un cadeau qui ne coûte rien</h2>
   <p>Envoyez à la personne nos chroniques en vidéo et à lire, carte à l'appui : <a href="/histoires/beren-et-luthien/">Beren et Lúthien</a>, <a href="/histoires/sauron/">Sauron</a>, <a href="/histoires/galadriel/">Galadriel</a>, <a href="/histoires/les-enfants-de-hurin/">Les Enfants de Húrin</a> et <a href="/histoires/gollum/">Gollum</a>, ou <a href="/podcast/">le podcast</a> pour les écouter.</p>
 </div>
@@ -1082,7 +1113,7 @@ def llms():
     from personnages_data import PERSONNAGES as _P
     lines += ["", "## Personnages"] + [f"- [Qui est {c['name']} ?]({SITE}/personnages/{c['slug']}/): {c['role']}." for c in _P]
     lines += ["", "## Arbres généalogiques"] + [f"- [{t['h1']}]({SITE}/genealogie/{t['slug']}/): {t['desc']}" for t in _T]
-    lines += ["", "## Guides", f"- [Idées cadeaux Tolkien]({SITE}/guides/idees-cadeaux-tolkien/): quels livres, cartes et jeux offrir à un fan de Tolkien ou à un débutant.", f"- [Par où commencer Tolkien ? L'ordre de lecture conseillé]({SITE}/guides/par-ou-commencer-tolkien/): quel livre de Tolkien lire en premier, l'ordre conseillé et les traductions françaises.",
+    lines += ["", "## Guides", f"- [Cadeau Seigneur des Anneaux]({SITE}/guides/idees-cadeaux-tolkien/): quels livres, cartes et jeux offrir à un fan de Tolkien ou à un débutant.", f"- [Livres de Tolkien : liste et ordre de lecture]({SITE}/guides/par-ou-commencer-tolkien/): quel livre de Tolkien lire en premier, l'ordre conseillé, la liste des livres et les traductions françaises."] + [f"- [{a['title']}]({SITE}{a['path']}): {a['desc']}" for a in ACHATS + [CARTE]] + [
               f"- [Chronologie des Âges]({SITE}/chronologie-des-ages/): les dates clés des Années des Arbres au Troisième Âge.",
               f"- [Glossaire de Tolkien]({SITE}/glossaire/): définitions courtes des noms de l'univers de Tolkien (Valar, Noldor, Silmarils, Nazgûl…).",
               "", "## Vidéos", f"- [Chaîne YouTube Les Chroniques d'Arda]({YT}): les mêmes légendes racontées en vidéo, carte à l'appui.",
@@ -1097,19 +1128,23 @@ def write(path, content):
     open(p, "w", encoding="utf-8").write(content)
 
 
+LASTMOD = {"/guides/par-ou-commencer-tolkien/": "2026-12-26", "/guides/idees-cadeaux-tolkien/": "2026-12-26", "/guides/": "2026-12-23", "/lieux/": "2026-12-26",
+           CARTE["path"]: CARTE["date"], **{a["path"]: a["date"] for a in ACHATS}}
+
+
 def sitemap():
     urls = (["/", "/guides/par-ou-commencer-tolkien/", "/guides/idees-cadeaux-tolkien/", "/chronologie-des-ages/", "/glossaire/"] + [f"/histoires/{s['slug']}/" for s in STORIES if s.get("slug")]
             + [f"/glossaire/{f['slug']}/" for f in FICHES] + ["/questions/"] + [f"{q.get('base', '/questions/')}{q['slug']}/" for q in QUESTIONS]
-            + [f"/genealogie/{t['slug']}/" for t in TREES] + ["/personnages/"] + [f"/personnages/{c['slug']}/" for c in PERSONNAGES] + ["/histoires/", "/guides/"] + [f"/univers/{u['slug']}/" for u in UNIVERS] + ["/lieux/"] + [f"/lieux/{c['slug']}/" for c in LIEUX] + ["/podcast/", "/a-propos/", "/mentions-legales/"])
+            + [f"/genealogie/{t['slug']}/" for t in TREES] + ["/personnages/"] + [f"/personnages/{c['slug']}/" for c in PERSONNAGES] + ["/histoires/", "/guides/"] + [f"/univers/{u['slug']}/" for u in UNIVERS] + ["/lieux/", CARTE["path"]] + [a["path"] for a in ACHATS] + [f"/lieux/{c['slug']}/" for c in LIEUX] + ["/podcast/", "/a-propos/", "/mentions-legales/"])
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
     for u in urls:
         p = os.path.join(ROOT, u.strip("/"), "index.html") if u != "/" else os.path.join(ROOT, "index.html")
         imgs = []
-        for m in re.findall(r'<img[^>]+src="(/assets/img/(?:hurin|beren|sauron|galadriel|gollum|lore|lieux|site/beleriand)[^"]+?(?:-1600|-2400)?\.webp)"', open(p, encoding="utf-8").read()):
+        for m in re.findall(r'<img[^>]+src="(/assets/img/(?:hurin|beren|sauron|galadriel|gollum|lore|lieux|carte|site/beleriand)[^"]+?(?:-1600|-2400)?\.webp)"', open(p, encoding="utf-8").read()):
             if m not in imgs and "-800" not in m:
                 imgs.append(m)
         im = "".join(f"<image:image><image:loc>{SITE}{x}</image:loc></image:image>" for x in imgs)
-        xml += f"  <url><loc>{SITE}{u}</loc><lastmod>{DATE_BUILD}</lastmod>{im}</url>\n"
+        xml += f"  <url><loc>{SITE}{u}</loc><lastmod>{LASTMOD.get(u, DATE_BUILD)}</lastmod>{im}</url>\n"
     xml += "</urlset>\n"
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(xml)
     bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User",
@@ -1275,6 +1310,13 @@ from questions_data import QUESTIONS, TREES
 
 
 def title_of(url):
+    for a in ACHATS:
+        if url == a["path"]:
+            return a["title"]
+    fixes = {CARTE["path"]: "La carte de la Terre du Milieu", "/lieux/": "Les lieux de la Terre du Milieu",
+             "/guides/par-ou-commencer-tolkien/": "Livres de Tolkien : liste et ordre de lecture", "/guides/idees-cadeaux-tolkien/": "Idées cadeaux Seigneur des Anneaux"}
+    if url in fixes:
+        return fixes[url]
     for q in QUESTIONS:
         if url == f"{q.get('base', '/questions/')}{q['slug']}/":
             return q["q"]
@@ -1604,7 +1646,7 @@ def lieux_hub():
 <div class="plain">
   {crumbs_nav([("Accueil", "/"), ("Lieux", path)])}
   <h1>Les lieux de la Terre du Milieu<span class="h1-sub">où ils se trouvent, ce qui s'y passe</span></h1>
-  <p class="lede-plain">De la Comté au Mordor, les lieux qui reviennent dans les récits, expliqués simplement. Pour suivre les voyages sur la carte, lisez les <a href="/histoires/">récits complets</a> ; pour situer les événements dans le temps, la <a href="/chronologie-des-ages/">chronologie des Âges</a>.</p>
+  <p class="lede-plain">De la Comté au Mordor, les lieux qui reviennent dans les récits, expliqués simplement. Pour suivre les voyages sur la carte, ouvrez <a href="/lieux/carte-terre-du-milieu/">la carte de la Terre du Milieu en français</a> ou lisez les <a href="/histoires/">récits complets</a> ; pour situer les événements dans le temps, la <a href="/chronologie-des-ages/">chronologie des Âges</a>.</p>
   <div class="minis">{cards}</div>
 </div>
 {newsletter('lieux')}
@@ -1612,6 +1654,65 @@ def lieux_hub():
 """
     page += foot()
     write(path, page)
+
+
+def buy_tables(t):
+    """Tableaux d'achat : chaque cellule porte le nom de sa colonne, pour l'affichage en fiches sur mobile."""
+    def one(m):
+        tab = m.group(0)
+        heads = re.findall(r"<th>(.*?)</th>", tab)
+        if not heads[-1].startswith("Où l"):
+            return tab
+        def row(r):
+            it = iter(heads)
+            return re.sub(r"<td>", lambda _: f'<td data-l="{html.escape(next(it))}">', r.group(0))
+        return re.sub(r"<tr><td>.*?</tr>", row, tab, flags=re.S).replace('class="vtable"', 'class="vtable buy"')
+    return re.sub(r"<table.*?</table>", one, t, flags=re.S)
+
+
+def aff_links(t):
+    t = re.sub(r"(?<=[\w»]) ([?!:;])(?=[^<>]*</h[23]>)", "\u00a0\\1", buy_tables(t))
+    return re.sub(r"\[\[aff:([^|\]]+)\|([^\]]+)\]\]", lambda m: aff(m.group(2), m.group(1)), t)
+
+
+def page_achat(a, carte=False):
+    """Guide d'achat, ou page de la carte (carte=True)."""
+    path = a["path"]
+    parent = ("Lieux", "/lieux/") if carte else ("Guides", "/guides/")
+    name = "Carte de la Terre du Milieu" if carte else a["crumb"]
+    META[path] = (a["title"], a["desc"])
+    img = "/assets/img/carte/terre-du-milieu-2400.webp" if carte else a["img"] + "-1600.webp"
+    trail = [("Accueil", "/"), parent, (name, path)]
+    lds = {"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["desc"], "inLanguage": "fr", "image": SITE + img,
+           "datePublished": a["date"], "dateModified": a["date"], "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": SITE + path}
+    rel = "".join(f'<li><a href="{u}">{html.escape(title_of(u))}</a></li>' for u in a["related"])
+    page = head(a["title"], a["desc"], path, img, ld(lds) + faq_ld(a["faq"]) + crumbs(trail))
+    if carte:
+        import carte as _c
+        hot = "".join(f'<a href="{u}" aria-label="{html.escape(t.title() if t.isupper() else t)}" style="left:{x:.2f}%;top:{y:.2f}%;width:{w:.2f}%;height:{h:.2f}%"></a>' for t, u, x, y, w, h in _c.boxes())
+        h1 = 'Carte de la Terre du Milieu<span class="h1-sub">en français, lieu par lieu</span>'
+        top = f"""<figure class="mapfr"><div class="mapfr-in" tabindex="0" role="group" aria-label="Carte de la Terre du Milieu, défilable">
+  <div class="mapfr-pan"><img src="/assets/img/carte/terre-du-milieu-1200.webp" srcset="/assets/img/carte/terre-du-milieu-1200.webp 1200w, /assets/img/carte/terre-du-milieu-2400.webp 2400w" sizes="(max-width:900px) 900px, 1200px" width="1200" height="800" alt="Carte de la Terre du Milieu en français : la Comté, Fondcombe, la Moria, la Lothlórien, le Rohan, le Gondor et le Mordor" fetchpriority="high" decoding="async">{hot}</div></div>
+  <figcaption>Touchez un nom doré ou « Mordor » pour ouvrir la page du lieu, quand elle existe. Sur cette peinture, le Brandevin part d'une baie ; dans les livres, il naît au lac Evendim. <a href="/assets/img/carte/terre-du-milieu-2400.webp">Voir la carte en grand</a>.</figcaption></figure>"""
+    else:
+        h1 = f'{html.escape(a["h1"])}<span class="h1-sub">{html.escape(a["sub"])}</span>'
+        top = ""
+    page += f"""<main id="contenu" class="guide achat">
+<article class="plain qpage">
+  {crumbs_nav(trail)}
+  <h1>{h1}</h1>
+  <div class="answer"><p class="answer-k">En bref</p><p>{a['answer']}</p></div>
+</article>
+{top}
+<article class="plain qpage suite">
+  <div class="prose">{aff_links(a['body'])}</div>
+  {faq_html(a['faq'])}
+  <nav class="rel" aria-labelledby="rel-t"><h2 id="rel-t">Pour aller plus loin</h2><ul>{rel}</ul></nav>
+</article>
+{newsletter('lieu' if carte else 'guide')}
+</main>
+"""
+    write(path, page + foot())
 
 
 def build_og():
@@ -1635,7 +1736,11 @@ def build_og():
     add("/glossaire/", LORE_DIR + "morgoth-silmarils-1600.webp", "Glossaire de Tolkien", "Les noms du Silmarillion et du Seigneur des Anneaux")
     add("/chronologie-des-ages/", "/assets/img/site/beleriand-2400.webp", "La chronologie des Âges", "Des Arbres de Valinor à la fin de l'Anneau")
     add("/questions/", LORE_DIR + "ainur-vision-1600.webp", "Les questions sur Tolkien", "Des réponses courtes, d'après les livres")
-    add("/guides/par-ou-commencer-tolkien/", "/assets/img/site/beleriand-2400.webp", "Par où commencer Tolkien ?", "L'ordre de lecture conseillé")
+    add("/guides/par-ou-commencer-tolkien/", "/assets/img/site/beleriand-2400.webp", "Livres de Tolkien", "La liste et l'ordre de lecture")
+    add("/guides/idees-cadeaux-tolkien/", "/assets/img/lieux/comte-1600.webp", "Cadeau Seigneur des Anneaux", "Nos idées, du débutant au passionné")
+    for a in ACHATS:
+        add(a["path"], a["img"] + "-1600.webp", a["h1"], a["sub"][0].upper() + a["sub"][1:])
+    add(CARTE["path"], "/assets/img/carte/terre-du-milieu-2400.webp", "Carte de la Terre du Milieu", "En français, lieu par lieu")
 
 
 if __name__ == "__main__":
@@ -1689,6 +1794,9 @@ if __name__ == "__main__":
     for c in LIEUX:
         lieu(c)
     lieux_hub()
+    for a in ACHATS:
+        page_achat(a)
+    page_achat(CARTE, carte=True)
     about()
     llms()
     sitemap()

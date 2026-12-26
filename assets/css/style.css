@@ -334,3 +334,21 @@ figure.tall img{width:100%;height:auto}
 .soc span{color:var(--mist);font-size:.98rem}
 
 .where{margin:-.6rem 0 1.4rem;color:var(--mist);font-size:1.05rem}
+
+/* guides d'achat et carte */
+.aff{font-size:.85em;color:var(--mist);white-space:nowrap}
+.tscroll{overflow-x:auto;margin:0 0 1rem}
+.achat .tscroll table,.prose .tscroll table{min-width:36rem}
+.achat .plain{max-width:52rem}
+.achat .plain h1{margin-bottom:1rem}
+.achat .suite{padding-top:1rem}
+.achat .prose h2{font-size:clamp(1.45rem,2.6vw,1.9rem)}
+.prose h3{color:var(--parch);font-size:1.2rem;margin:1.8rem 0 .5rem}
+.achat article:first-of-type{padding-bottom:0}
+.mapfr{max-width:75rem;margin:1rem auto 0;padding:0 1.25rem}
+.mapfr-in{overflow-x:auto;border:1px solid rgba(217,178,106,.35)}
+.mapfr-pan{position:relative;min-width:900px}
+.mapfr-pan img{display:block;width:100%;height:auto}
+.mapfr-pan a{position:absolute;border-radius:3px}
+.mapfr-pan a:hover,.mapfr-pan a:focus-visible{outline:2px solid var(--gold);background:rgba(217,178,106,.18)}
+@media (max-width:640px){.achat .tscroll .buy{min-width:0}.buy thead{display:none}.buy,.buy tbody,.buy tr,.buy td{display:block}.buy tr{padding:.8rem 0;border-bottom:1px solid rgba(217,178,106,.35)}.vtable.buy td{border:0;padding:.15rem 0;font-size:1.05rem}.buy td:empty{display:none}.buy td:nth-child(n+3)::before{content:attr(data-l) " : ";color:var(--mist);font-style:italic}.buy td:last-child::before{display:block}}
