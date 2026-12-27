@@ -59,7 +59,7 @@ LIEUX = [
      "related": ["/personnages/aragorn/", "/histoires/nazgul/", "/glossaire/numenor/"]},
 
     {"slug": "mordor", "name": "Le Mordor", "kicker": "le pays de Sauron", "img": "mordor",
-     "img_alt": "Une tour noire et un volcan en éruption sous un ciel rouge, au-dessus d'une plaine de cendres",
+     "img_alt": "Barad-dûr et la Montagne du Destin en éruption sous un ciel rouge, au-dessus d'une plaine de cendres",
      "where": "Au sud-est de la Terre du Milieu, à l'est du Gondor, enfermé entre les Ephel Dúath (Montagnes de l'Ombre) et l'Ered Lithui (Montagnes de Cendre).",
      "answer": "Le Mordor est le royaume de Sauron, à l'est du Gondor : un pays de cendres enfermé par deux chaînes de montagnes. Il y bâtit la tour de Barad-dûr et forge l'Anneau Unique dans le feu de la Montagne du Destin, où Frodon doit le détruire.",
      "paras": [

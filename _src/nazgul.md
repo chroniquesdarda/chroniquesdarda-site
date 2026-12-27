@@ -16,7 +16,7 @@ Pourquoi les Hommes ? Parce que les Hommes ont peur de la mort. Et ces anneaux p
 
 Sauron les offre à neuf hommes puissants. Des rois de l'Est et du Sud. Des sorciers. Trois d'entre eux sont de grands seigneurs de Númenor, le royaume des Hommes de la mer.
 
-[[img:neuf-rois|Un seigneur rayonnant aux cheveux d'or présente neuf anneaux à des rois richement vêtus|Sauron, sous le visage d'Annatar, offre les Neuf Anneaux.]]
+[[img:neuf-rois|Une main tend un anneau d'or à un roi agenouillé, huit autres rois couronnés attendent autour de lui|Sauron offre les Neuf Anneaux aux rois des Hommes.]]
 
 Au début, tout leur sourit. Leurs royaumes s'enrichissent. Leurs ennemis tombent. Ils vivent bien plus longtemps que les autres hommes. Ils deviennent capables de voir des choses invisibles aux yeux des mortels.
 
@@ -24,7 +24,7 @@ Mais les anneaux travaillent en silence. Ils ont été forgés avec l'aide de Sa
 
 Un à un, les neuf rois commencent à s'effacer. Leur corps devient transparent, puis invisible. Ils glissent peu à peu dans le monde des ombres. Ils ne vieillissent plus, mais ils ne vivent plus vraiment non plus. Ils voient le monde comme à travers un brouillard gris.
 
-[[img:hero|Neuf silhouettes spectrales encapuchonnées, l'une tenant un anneau d'or, dans une brume grise|Les neuf rois devenus les Spectres de l'Anneau.]]
+[[img:hero|Neuf rois couronnés qui s'effacent en ombres grises dans la brume|Les neuf rois devenus les Spectres de l'Anneau.]]
 
 Et leur volonté se dissout dans celle de Sauron.
 

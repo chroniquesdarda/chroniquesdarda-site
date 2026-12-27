@@ -473,7 +473,7 @@ def fig(story, spec, first=False):
     name, alt, cap = spec.split("|")
     d = story["img_dir"]
     from PIL import Image as _I
-    w0, h0 = _I.open(os.path.join(ROOT, d.strip("/"), f"{name}-1600.webp")).size
+    w0, h0 = _I.open(os.path.join(ROOT, img_fix(f"{d}{name}-1600.webp").strip("/"))).size
     if h0 > w0:
         return (f'<figure class="tall"><img src="{d}{name}-1600.webp" srcset="{d}{name}-800.webp 800w, {d}{name}-1600.webp {w0}w" '
                 f'sizes="(max-width: 700px) 100vw, 34rem" width="{w0}" height="{h0}" alt="{html.escape(alt)}" loading="lazy" decoding="async">'
@@ -1122,7 +1122,36 @@ def llms():
     open(os.path.join(ROOT, "llms.txt"), "w", encoding="utf-8").write("\n".join(lines))
 
 
+# Images corrigées (contrôle du 27/12/2026). Les fichiers sous /assets/ sont gardés un an en cache :
+# une image corrigée porte un nouveau nom, et les anciens chemins sont redirigés ici.
+IMG_FIX = {
+    "galadriel/silmarils": "feanor/hero", "lore/feanor-silmarils": "feanor/hero",
+    "lore/feanor-forge": "feanor/forge",
+    "lore/nazgul-spectres": "lore/nazgul-spectres-9", "nazgul/hero": "lore/nazgul-spectres-9",
+    "nazgul/neuf-rois": "lore/neuf-rois-anneau", "lore/nazgul-neuf-rois": "lore/neuf-rois-anneau",
+    "lore/neuf-rois": "lore/neuf-rois-anneau", "nazgul/anneaux": "lore/neuf-rois-anneau", "sauron/neuf-rois": "lore/neuf-rois-anneau",
+    "lore/ainur-aule": "lore/aule-sept-peres",
+    "lore/nazgul-fin": "lore/nazgul-fin-8", "nazgul/fin": "lore/nazgul-fin-8",
+    "lore/gondolin-tuor": "lore/tuor-idril", "lore/gondolin-maeglin": "lore/maeglin-captif",
+    "lore/gondolin-idril-earendil": "lore/idril-passage", "lore/gondolin-miniature": "lore/gondolin-incendie",
+    "feanor/serment": "lore/serment-sept-fils", "galadriel/serment": "lore/serment-sept-fils", "lore/feanor-serment": "lore/serment-sept-fils",
+    "balrogs/feanor": "balrogs/feanor-encercle", "feanor/alqualonde": "feanor/alqualonde-nuit", "feanor/losgar": "feanor/losgar-nuit",
+    "galadriel/alqualonde": "lore/alqualonde-nuit", "lore/alqualonde": "lore/alqualonde-nuit",
+    "galadriel/losgar": "lore/losgar-nuit", "lore/losgar": "lore/losgar-nuit",
+    "lore/fingolfin": "lore/fingolfin-duel", "morgoth/fingolfin": "lore/fingolfin-duel",
+    "lore/saroumane-ents": "lore/ents-isengard", "saroumane/ents": "lore/ents-isengard", "saroumane/fin": "lore/saroumane-fin",
+    "gollum/evasion": "gollum/evasion-arbre", "gollum/marais": "gollum/escalier",
+    "lieux/mordor": "lieux/mordor-gorgoroth",
+}
+
+
+def img_fix(s):
+    return re.sub(r"/assets/img/([a-z]+/[a-z0-9-]+?)-(800|1600)\.webp",
+                  lambda m: f"/assets/img/{IMG_FIX.get(m[1], m[1])}-{m[2]}.webp", s)
+
+
 def write(path, content):
+    content = img_fix(content)
     p = os.path.join(ROOT, path.strip("/"), "index.html") if path != "/" else os.path.join(ROOT, "index.html")
     os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, "w", encoding="utf-8").write(content)
@@ -1719,7 +1748,8 @@ def build_og():
     import og
     def add(path, bg, title, sub=""):
         key = path.strip("/").replace("/", "-") or "accueil"
-        OG[path] = og.make(ROOT, key, bg, title, sub)
+        fixed = img_fix(bg)
+        OG[path] = og.make(ROOT, key + ("-2" if fixed != bg else ""), fixed, title, sub)
     add("/", "/assets/img/site/beleriand-2400.webp", "Les légendes de Tolkien racontées et expliquées", "Récits, cartes, glossaire et questions")
     for st in STORIES:
         if st.get("slug"):

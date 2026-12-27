@@ -14,7 +14,6 @@ Vers l'an 1000 du Troisième Âge, les Valar s'inquiètent. Sauron reprend des f
 
 Le premier à débarquer, c'est Saroumane. Grand, les cheveux noirs, la voix d'une beauté incroyable. Il porte une robe blanche. Il est le chef de l'ordre.
 
-[[img:arrivee|Des magiciens en robes de couleurs différentes débarquent sur un quai, l'un vêtu de blanc à leur tête|L'arrivée des Istari aux Havres Gris.]]
 
 Gandalf arrive après lui. Plus petit, plus humble, vêtu de gris, appuyé sur un bâton. Mais Círdan, le seigneur des Havres, devine quelque chose que Saroumane ignore. Il remet à Gandalf l'un des trois anneaux des Elfes : Narya, l'Anneau de Feu.
 
@@ -120,6 +119,6 @@ Mais Gríma, humilié une fois de trop, se jette sur son maître et lui tranche 
 
 Du corps de Saroumane s'élève une brume grise, qui prend la forme d'un homme. Elle se tourne vers l'Ouest, vers les Valar qui l'avaient envoyé. Mais un vent froid souffle de l'Ouest. Et la brume se dissipe, sans un bruit.
 
-[[img:fin|Une brume grise en forme d'homme s'élève au-dessus d'un corps dans la campagne au crépuscule|La brume de Saroumane se dissipe dans le vent d'ouest.]]
+[[img:fin|Une forme de brume s'élève d'un corps couvert d'un drap devant un trou de hobbit|La brume de Saroumane se dissipe dans le vent d'ouest.]]
 
 Il n'y a pas de retour pour lui.

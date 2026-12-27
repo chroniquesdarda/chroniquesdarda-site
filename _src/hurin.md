@@ -138,7 +138,7 @@ Nienor court dans les bois, à l'aveugle, jusqu'à Brethil. Une nuit d'orage, el
 
 C'est là que Túrin la trouve.
 
-[[img:tertre-nienor|Nienor sans mémoire, endormie sur le tertre de Finduilas|Sans mémoire, Nienor s'effondre sur le tertre de Finduilas.]]
+[[img:tertre-nienor|Túrin découvre Nienor étendue sur le tertre de Finduilas, sous l'orage|Sans mémoire, Nienor s'effondre sur le tertre de Finduilas.]]
 
 Elle ne se souvient de rien, pas même de son nom. Il l'appelle Níniel : la Vierge des Larmes. Les Hommes de Brethil l'accueillent. Elle réapprend à parler, à vivre. Et peu à peu, entre Túrin et elle, naît l'amour.
 
@@ -196,7 +196,7 @@ Ils se retrouvent, après vingt-huit ans. Elle lui demande une seule chose : com
 
 Húrin l'enterre à l'ouest de la pierre. Et il grave en dessous : Ici repose aussi Morwen Eledhwen.
 
-[[img:hurin-libere|Húrin vieilli, appuyé sur un bâton, devant la pierre dressée au bord du ravin|Vingt-huit ans plus tard, Húrin retrouve Morwen devant la pierre.]]
+[[img:hurin-libere|Húrin vieilli marche seul dans une plaine désolée, appuyé sur un bâton|Vingt-huit ans plus tard, Húrin libéré, seul sur les routes.]]
 
 Le ravin s'appelle désormais Cabed Naeramarth : le Saut du Destin Effroyable.
 

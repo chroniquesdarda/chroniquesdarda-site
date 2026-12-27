@@ -323,7 +323,7 @@ QUESTIONS += [
         "q": "Le Silmarillion résumé chapitre par chapitre",
         "title": "Le Silmarillion : résumé chapitre par chapitre",
         "desc": "Le Silmarillion résumé chapitre par chapitre : la Musique des Ainur, les Valar, Fëanor et les Silmarils, Beren et Lúthien, Húrin, Gondolin et Númenor.",
-        "img": "/assets/img/lore/feanor-silmarils-1600.webp", "img_alt": "Fëanor tient les trois Silmarils qui brillent de la lumière des Arbres",
+        "img": "/assets/img/lore/feanor-silmarils-1600.webp", "img_alt": "Fëanor tient un Silmaril, les deux autres brillent sur son enclume",
         "answer": "Le Silmarillion raconte l'histoire du monde de Tolkien avant le Seigneur des Anneaux, de sa création jusqu'à la fin du Second Âge. Il compte cinq parties : l'Ainulindalë (la création par la musique), le Valaquenta (les Valar et les Maiar), le Quenta Silmarillion (24 chapitres sur la guerre des Elfes contre Morgoth pour reprendre les Silmarils), l'Akallabêth (la chute de Númenor) et « Les Anneaux de Pouvoir et le Troisième Âge ».",
         "sections": [
             ("Avant de commencer : comment lire le Silmarillion", [
@@ -407,7 +407,7 @@ QUESTIONS += [
             ]),
             ("Les Sept et les Neuf", [
                 "Sauron distribue ensuite les anneaux qu'il a repris : les Neuf aux Hommes, qui deviendront les Nazgûl, et les Sept aux Nains. Selon les Nains de la lignée de Durin, l'anneau de leur roi ne venait pas de Sauron, mais des forgerons elfes eux-mêmes. <a href=\"/questions/que-deviennent-les-sept-anneaux-des-nains/\">Que deviennent les Sept Anneaux des Nains ?</a> et <a href=\"/glossaire/nazgul/\">la fiche des Nazgûl</a>.",
-                ("img", "anneaux-sept-neuf", "Un seigneur encapuchonné tend des anneaux à des rois nains et humains", "Les Sept et les Neuf."),
+                ("img", "neuf-rois", "Une main tend un anneau d'or à un roi agenouillé, huit autres rois couronnés attendent autour de lui", "Les Neuf, offerts aux rois des Hommes."),
             ]),
             ("Galadriel, Celeborn et Elrond", [
                 "Dans les livres, Galadriel et Celeborn sont mariés depuis le Premier Âge : ils se sont rencontrés à Doriath. Au Second Âge, ils vivent un temps en Eregion. Gil-galad envoie Elrond au secours de l'Eregion avec une armée ; il arrive trop tard, rassemble les survivants et fonde Fondcombe, qu'il tiendra jusqu'à la fin du Troisième Âge. <a href=\"/histoires/galadriel/\">Lire toute l'histoire de Galadriel</a> et <a href=\"/personnages/elrond/\">la fiche Elrond</a>.",
@@ -477,7 +477,7 @@ QUESTIONS += [
         "q": "Que deviennent les Sept Anneaux des Nains ?",
         "title": "Que deviennent les Sept Anneaux des Nains ?",
         "desc": "Les Sept Anneaux des Nains n'ont pas asservi leurs porteurs : quatre ont été détruits par des dragons, trois repris par Sauron. L'histoire selon Tolkien.",
-        "img": "/assets/img/lore/anneaux-sept-neuf-1600.webp", "img_alt": "Un seigneur encapuchonné tend des anneaux à des rois nains et humains",
+        "img": "/assets/img/lore/thror-moria-1600.webp", "img_alt": "Thrór, roi des Nains, porteur d'un des Sept, entre seul dans la Moria",
         "answer": "Les Sept Anneaux ont été donnés aux rois des Nains au Second Âge. Ils ne les ont pas rendus esclaves de Sauron, mais ont attisé leur amour de l'or. Quatre ont été consumés par des dragons ; les trois autres ont été repris par Sauron, le dernier en 2845 du Troisième Âge, au roi nain Thráin, prisonnier de Dol Guldur.",
         "sections": [
             ("Pourquoi les Nains ont résisté", [

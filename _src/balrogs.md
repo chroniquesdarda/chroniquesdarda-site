@@ -108,7 +108,7 @@ Le Balrog s'avance, enveloppé d'ombre. Il lève son fouet. Gandalf lève son b�
 
 Il frappe le pont de son bâton. Le pont se brise. Le Balrog tombe.
 
-[[img:pont|Un magicien vêtu de blanc, bâton levé, face à un démon de feu au fouet enflammé sur un pont de pierre|« Vous ne passerez pas ! » sur le pont de Khazad-dûm.]]
+[[img:pont|Un magicien en gris, bâton levé, face à un démon de feu au fouet enflammé sur un pont de pierre|« Vous ne passerez pas ! » sur le pont de Khazad-dûm.]]
 
 Mais dans sa chute, son fouet s'enroule autour des genoux de Gandalf. Et le magicien bascule avec lui dans l'abîme.
 

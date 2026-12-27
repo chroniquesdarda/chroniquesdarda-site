@@ -90,7 +90,7 @@ Et Morgoth sort.
 
 Il est immense, en armure noire, avec un bouclier sans blason et un énorme marteau, Grond, le Marteau des Enfers. Chaque coup creuse un cratère dans le sol. Fingolfin, lui, est rapide comme l'éclair. Il esquive. Il frappe. Sept fois, il blesse Morgoth, et Morgoth pousse sept cris qui résonnent dans tout le nord.
 
-[[img:fingolfin|Un roi elfe à la cape bleue, épée levée, face à un géant en armure noire armé d'un marteau devant des portes noires|Fingolfin défie Morgoth aux portes d'Angband.]]
+[[img:fingolfin|Un guerrier elfe aux cheveux noirs, bouclier bleu orné d'une étoile, esquive le marteau d'un géant noir couronné|Fingolfin défie Morgoth aux portes d'Angband.]]
 
 Mais le roi s'épuise. Il trébuche. Morgoth pose son pied sur sa gorge. Dans un dernier geste, Fingolfin lui tranche le pied. Puis il meurt.
 

@@ -12,7 +12,7 @@ PERSONNAGES = [
      ],
      "related": ["/glossaire/feanor/", "/personnages/fingolfin/", "/personnages/finarfin/"]},
     {"slug": "fingolfin", "name": "Fingolfin", "role": "Haut-Roi des Noldor", "img": "fingolfin",
-     "img_alt": "Un roi elfe en armure d'argent affronte un géant noir devant une forteresse",
+     "img_alt": "Un guerrier elfe aux cheveux noirs, bouclier bleu orné d'une étoile, esquive le marteau d'un géant noir couronné",
      "answer": "Fingolfin est le deuxième fils de Finwë et le demi-frère de Fëanor. Abandonné par lui sur la rive de Valinor, il traverse les glaces du Helcaraxë avec son peuple et devient Haut-Roi des Noldor en Terre du Milieu. Il meurt en 456 du Premier Âge, en duel contre Morgoth.",
      "paras": [
          "Quand Fëanor brûle les navires à Losgar, Fingolfin et la plus grande partie des Noldor sont laissés sur l'autre rive. Plutôt que de faire demi-tour, il les mène à pied à travers le Helcaraxë, les Glaces Broyées, au prix de nombreuses vies. Il arrive en Terre du Milieu au premier lever de la Lune.",
@@ -65,7 +65,7 @@ PERSONNAGES = [
      ],
      "related": ["/questions/comment-meurt-celebrimbor/", "/guides/anneaux-de-pouvoir-saison-3-ce-que-disent-les-livres/", "/glossaire/anneaux-de-pouvoir/"]},
     {"slug": "idril", "name": "Idril", "role": "fille de Turgon, mère d'Eärendil", "img": "gondolin-idril-earendil",
-     "img_alt": "Une femme elfe et un homme protègent un enfant dans la neige d'un col de montagne",
+     "img_alt": "Une femme elfe blonde, torche levée, guide un enfant et des réfugiés dans un tunnel",
      "answer": "Idril Celebrindal, « Pieds d'Argent », est la fille unique de Turgon, roi de Gondolin. Elle épouse Tuor, un Homme, et leur fils est Eärendil. Pressentant la trahison, elle fait creuser un passage secret qui sauve les survivants à la chute de Gondolin.",
      "paras": [
          "Idril a le don de pressentir l'avenir. Elle se méfie de son cousin Maeglin, qui l'aime en secret, et prépare en cachette une issue sous la montagne.",
@@ -74,7 +74,7 @@ PERSONNAGES = [
      ],
      "related": ["/personnages/tuor/", "/glossaire/earendil/", "/glossaire/gondolin/"]},
     {"slug": "tuor", "name": "Tuor", "role": "messager d'Ulmo, père d'Eärendil", "img": "gondolin-tuor",
-     "img_alt": "Deux voyageurs découvrent une cité lumineuse au bout d'un ravin",
+     "img_alt": "Un homme aux cheveux blonds et une elfe voilée se tiennent les mains lors de leur mariage",
      "answer": "Tuor est un Homme, fils de Huor et cousin de Túrin. Envoyé par le Vala Ulmo à Gondolin pour avertir le roi Turgon, il épouse sa fille Idril. Leur fils Eärendil sauvera la Terre du Milieu. Tuor est, selon la tradition, le seul Homme admis parmi les Elfes.",
      "paras": [
          "Orphelin, élevé par les Elfes gris puis réduit en esclavage, Tuor s'échappe et gagne la côte. À Vinyamar, Ulmo lui apparaît, sortant de la mer, et lui ordonne d'aller à Gondolin. Guidé par l'Elfe Voronwë, il trouve la cité cachée.",

@@ -50,7 +50,7 @@ Sauron le relâche, peut-être pour qu'il le mène à l'Anneau. Mais Gandalf aus
 
 [[img:halls-elfes|Un roi elfe sur son trône de bois dans une grande salle souterraine|Gollum, prisonnier du roi des Elfes de la Forêt Noire.]]
 
-[[img:evasion|Des orques attaquent de nuit un campement d'elfes dans la forêt, une petite silhouette s'enfuit dans un arbre|Gollum s'échappe pendant l'attaque des Orques.]]
+[[img:evasion|Gollum, perché sur une branche, tandis que des Elfes et des Orques se battent dans la forêt|Gollum s'échappe pendant l'attaque des Orques.]]
 
 Cette chasse à travers les Terres Sauvages, racontée en partie dans Le Seigneur des Anneaux et dans Contes et légendes inachevés, est au cœur du film La Traque de Gollum (The Hunt for Gollum), annoncé en France pour le 15 décembre 2027 (titre et date français encore à confirmer).
 
@@ -62,7 +62,7 @@ Gollum retrouve la trace de l'Anneau dans les Mines de la Moria, où passe la Co
 
 Gollum jure sur le précieux de servir son maître. Pendant un temps, Sméagol semble revenir : il guide les hobbits à travers les Marais Morts, jusqu'à la Porte Noire, puis vers le passage secret de Cirith Ungol. Mais Gollum n'a pas disparu. Les deux voix se disputent en lui. Quand Faramir le capture au bassin interdit d'Henneth Annûn, il se sent trahi par son maître. Et à Cirith Ungol, il conduit les hobbits dans l'antre de l'araignée géante Arachne, en espérant récupérer l'Anneau sur leurs restes.
 
-[[img:marais|Une silhouette maigre guide des voyageurs à travers un marais brumeux où flottent des lueurs|À travers les Marais Morts, guidés par Gollum.]]
+[[img:marais|Deux hobbits montent un escalier taillé dans la montagne, Gollum les attend en haut devant une grotte tendue de toiles|Gollum conduit Frodon et Sam vers l'antre d'Arachne.]]
 
 ## ch7 | Le feu de la Montagne du Destin
 

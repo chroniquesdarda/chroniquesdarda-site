@@ -12,7 +12,7 @@ Elle est la fille d'un prince elfe, Finarfin, et la petite-fille du grand roi Fi
 
 Un Elfe en est fasciné. Son oncle, Fëanor, le plus grand artisan de tous les temps. Selon certains récits, il lui demande trois fois une mèche de ses cheveux. Et trois fois, Galadriel refuse. Elle a vu en lui quelque chose de sombre. Plus tard, Fëanor crée les trois joyaux les plus précieux du monde, les Silmarils, qui contiennent la lumière des Arbres.
 
-[[img:silmarils|Trois joyaux lumineux éclairant des visages d'elfes|Les Silmarils de Fëanor, qui contiennent la lumière des Arbres.]]
+[[img:silmarils|Un forgeron elfe tient un joyau lumineux, deux autres brillent sur son enclume|Les Silmarils de Fëanor, qui contiennent la lumière des Arbres.]]
 
 Mais Galadriel a un rêve. Elle veut quitter Valinor. Elle veut voir les vastes terres de l'Est, et y régner sur un royaume à elle.
 

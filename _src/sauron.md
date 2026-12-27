@@ -56,7 +56,7 @@ Ils retirent leurs anneaux. Ils les cachent. Le piège n'a pas fonctionné. Alor
 
 Les Sept, il les donne aux seigneurs des Nains, mais les Nains résistent à son emprise : ils deviennent seulement plus avides d'or. Les Neuf, il les offre à des rois des Hommes. Ceux-là ne résistent pas. Un à un, ils deviennent ses esclaves. Des ombres. Des spectres. Les Nazgûl.
 
-[[img:neuf-rois|Un seigneur encapuchonné remet neuf anneaux à des rois des Hommes|Les Neuf, offerts aux rois des Hommes.]]
+[[img:neuf-rois|Une main tend un anneau d'or à un roi agenouillé, huit autres rois couronnés attendent autour de lui|Les Neuf, offerts aux rois des Hommes.]]
 
 ## ch4 | La chute de Númenor
 

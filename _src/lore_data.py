@@ -32,7 +32,7 @@ FICHES = [
                 ("img", "morgoth-bragollach", "Des fleuves de feu dévalent une plaine dans la nuit, des cavaliers fuient", "La Bataille de la Flamme Soudaine, en 455 du Premier Âge."),
                 ("img", "angband", "Les portes de fer d'Angband sous des montagnes de feu", "Angband, la forteresse de fer."),
                 "Désespéré, le grand roi Fingolfin chevauche seul jusqu'aux portes d'Angband et défie Morgoth en duel. Il le blesse sept fois avant de tomber. L'aigle Thorondor emporte son corps, et laisse au visage de Morgoth une balafre qui ne guérira jamais.",
-                ("img", "fingolfin", "Un roi elfe en armure d'argent affronte un géant noir armé d'une masse devant une forteresse", "Le duel de Fingolfin et de Morgoth."),
+                ("img", "fingolfin", "Un guerrier elfe aux cheveux noirs, bouclier bleu orné d'une étoile, esquive le marteau d'un géant noir couronné", "Le duel de Fingolfin et de Morgoth."),
                 ("img", "thorondor", "Un aigle géant aux ailes dorées fond sur un seigneur en armure noire", "Thorondor, le roi des Aigles, marque le visage de Morgoth."),
                 "Seuls Beren et Lúthien entreront dans sa salle du trône et en ressortiront : Lúthien l'endort par son chant, et Beren arrache un Silmaril de sa couronne. L'histoire est racontée dans <a href=\"/histoires/beren-et-luthien/\">notre récit de Beren et Lúthien</a>. Les malheurs de la famille de Húrin, qu'il a maudite, sont dans <a href=\"/histoires/les-enfants-de-hurin/\">Les Enfants de Húrin</a>.",
             ]),
@@ -69,7 +69,7 @@ FICHES = [
         "sections": [
             ("L'esprit de feu", [
                 "Son nom signifie « esprit de feu ». Sa mère, Míriel, s'épuise en le mettant au monde et quitte la vie. Fëanor grandit fier, ardent, d'une habileté sans égale : on lui attribue l'écriture des Elfes, les premières gemmes faites de main d'Elfe et, selon la tradition, les palantíri, les pierres de vision.",
-                ("img", "feanor-forge", "Un forgeron elfe aux cheveux noirs lève un joyau lumineux dans sa forge", "Fëanor, le plus grand artisan des Elfes."),
+                ("img", "feanor-forge", "Un forgeron elfe aux cheveux noirs taille un joyau lumineux dans sa forge", "Fëanor, le plus grand artisan des Elfes."),
                 "Son chef-d'œuvre, ce sont les Silmarils : trois joyaux d'une matière que lui seul connaît, qui enferment la lumière mêlée des Deux Arbres. Les Valar les bénissent, et ils brûlent toute main impure qui les touche.",
                 ("img", "feanor-silmarils", "Trois joyaux lumineux éclairant le visage d'un forgeron elfe", "Fëanor et les Silmarils."),
             ]),
@@ -170,9 +170,8 @@ FICHES = [
             ]),
             ("Les Sept, les Neuf et les Trois", [
                 "Les Sept sont donnés aux rois des Nains. Ils ne les asservissent pas, mais attisent leur soif d'or. Quatre sont détruits par des dragons, les autres repris par Sauron.",
-                ("img", "anneaux-sept-neuf", "Un seigneur encapuchonné tend des anneaux à des rois nains et humains", "Les Sept et les Neuf, offerts aux Nains et aux Hommes."),
                 "Les Neuf sont offerts à des rois et des sorciers des Hommes. Ils leur donnent une vie sans fin, puis les rendent invisibles et esclaves de l'Unique : ils deviennent les Nazgûl, les Spectres de l'Anneau.",
-                ("img", "neuf-rois", "Un seigneur encapuchonné remet neuf anneaux à des rois des Hommes", "Les Neuf, offerts aux rois des Hommes."),
+                ("img", "neuf-rois", "Une main tend un anneau d'or à un roi agenouillé, huit autres rois couronnés attendent autour de lui", "Les Neuf, offerts aux rois des Hommes."),
                 "Les Trois restent aux Elfes : Narya, l'Anneau de Feu, donné par Círdan à Gandalf ; Nenya, l'Anneau de l'Eau, porté par Galadriel ; Vilya, l'Anneau de l'Air, porté par Elrond. Ils servent à préserver, pas à dominer.",
             ]),
             ("Le destin de l'Unique", [
@@ -346,9 +345,9 @@ FICHES += [
         "sections": [
             ("Neuf rois des Hommes", [
                 "Après la forge de l'Anneau Unique, Sauron distribue les Neuf Anneaux à des hommes puissants : des rois, des sorciers, des guerriers, dont trois seigneurs de Númenor. Ils deviennent riches et redoutés. Mais leurs anneaux les consument lentement.",
-                ("img", "nazgul-neuf-rois", "Un seigneur encapuchonné tend des anneaux d'or à des rois agenouillés", "Les Neuf Anneaux offerts aux rois des Hommes."),
+                ("img", "nazgul-neuf-rois", "Une main tend un anneau d'or à un roi agenouillé, huit autres rois couronnés attendent autour de lui", "Les Neuf Anneaux offerts aux rois des Hommes."),
                 "Un à un, ils deviennent invisibles, sauf aux yeux de ceux qui portent un anneau, et entrent dans le monde des ombres. Vers l'an 2251 du Second Âge, on les voit apparaître pour la première fois : les Úlairi, les Spectres de l'Anneau. Leur volonté n'est plus que celle de Sauron.",
-                ("img", "nazgul-spectres", "Une file de rois couronnés qui s'effacent en ombres grises dans le brouillard", "Les rois deviennent des spectres."),
+                ("img", "nazgul-spectres", "Neuf rois couronnés qui s'effacent en ombres grises dans le brouillard", "Les rois deviennent des spectres."),
             ]),
             ("Le Roi-Sorcier d'Angmar", [
                 "Le plus grand des Neuf, le Roi-Sorcier, fonde vers l'an 1300 du Troisième Âge le royaume d'Angmar, au nord des Monts Brumeux. Pendant des siècles, il fait la guerre aux héritiers d'Élendil, jusqu'à détruire en 1974 le dernier royaume du Nord, l'Arthedain.",
@@ -452,7 +451,6 @@ FICHES += [
         "sections": [
             ("Le chef de l'ordre", [
                 "Saroumane arrive le premier des Istari, vers l'an 1000 du Troisième Âge, vêtu de blanc. Il vient du peuple d'Aulë le forgeron, comme Sauron autrefois. Il est le plus savant des magiciens, et le plus fier.",
-                ("img", "saroumane-arrivee", "Un magicien blanc et d'autres en robes colorées débarquent sur un quai", "L'arrivée des Istari aux Havres Gris."),
                 "Quand le Conseil Blanc se réunit en 2463 pour lutter contre l'ombre, c'est lui qu'on choisit pour le présider, contre l'avis de Galadriel, qui aurait préféré Gandalf.",
                 ("img", "saroumane-conseil", "Un magicien blanc debout parle devant des seigneurs elfes assis autour d'une table", "Saroumane préside le Conseil Blanc."),
             ]),
@@ -589,7 +587,7 @@ FICHES += [
                 "La plupart des Balrogs périssent pendant la Guerre de la Colère. Quelques-uns se cachent au plus profond de la terre. Au Troisième Âge, les Nains de la Moria creusent trop profond à la recherche du mithril et réveillent l'un d'eux. Il tue le roi Durin, et les Nains fuient leur cité : on l'appelle le Fléau de Durin.",
                 ("img", "balrog-moria", "Des nains effrayés devant une immense silhouette de feu dans les profondeurs de la Moria", "Le Balrog se réveille dans la Moria."),
                 "En janvier 3019, la Communauté de l'Anneau traverse la Moria. Sur le pont étroit de Khazad-dûm, Gandalf se dresse face au Balrog pour couvrir la fuite des autres. Le pont se brise, le Balrog tombe et entraîne Gandalf avec lui. Ils combattent jusqu'au sommet du Zirakzigil, où Gandalf le jette à bas avant de mourir. <a href=\"/glossaire/gandalf/\">Lire la fiche Gandalf</a>.",
-                ("img", "balrog-pont", "Un magicien lumineux se dresse sur un pont étroit face à un démon de feu", "Gandalf sur le pont de Khazad-dûm."),
+                ("img", "balrog-pont", "Un magicien en gris se dresse sur un pont étroit face à un démon de feu", "Gandalf sur le pont de Khazad-dûm."),
                 ("img", "balrog-sommet", "Un magicien et un démon de feu s'affrontent au sommet d'une montagne enneigée sous l'orage", "Le combat au sommet du Zirakzigil."),
             ]),
         ],
@@ -610,7 +608,7 @@ FICHES += [
         "seo_title": "Gondolin : l'histoire de la cité cachée et de sa chute (Tolkien)",
         "description": "L'histoire de Gondolin : la cité cachée de Turgon, l'arrivée de Tuor, la trahison de Maeglin, l'assaut des dragons et des Balrogs et la fuite d'Idril et d'Eärendil.",
         "lede": "La plus belle cité des Elfes en Terre du Milieu, cachée pendant près de quatre siècles dans un cercle de montagnes. Il a suffi d'un traître pour que Morgoth la trouve.",
-        "hero": "gondolin-miniature", "hero_alt": "Un dragon de feu survole une cité blanche en flammes",
+        "hero": "gondolin-miniature", "hero_alt": "Une cité blanche en flammes dans la nuit",
         "essentiel": [
             "Gondolin est la cité cachée du roi elfe Turgon, fils de Fingolfin, bâtie sur les conseils d'Ulmo dans une vallée entourée de montagnes.",
             "Pendant près de quatre cents ans, Morgoth ignore où elle se trouve. Tuor, un Homme envoyé par Ulmo, y arrive et épouse Idril, la fille du roi. Leur fils est Eärendil.",
@@ -624,18 +622,17 @@ FICHES += [
             ]),
             ("Tuor et Idril", [
                 "Ulmo envoie à Gondolin un Homme, Tuor, cousin de Túrin, pour avertir Turgon que la cité est condamnée. Turgon refuse de partir, mais accueille Tuor, qui épouse sa fille Idril. Leur fils Eärendil naît dans la cité. <a href=\"/genealogie/elrond-et-aragorn/\">Voir l'arbre généalogique d'Eärendil</a>.",
-                ("img", "gondolin-tuor", "Deux voyageurs découvrent une cité lumineuse au bout d'un ravin", "Tuor arrive à Gondolin."),
+                ("img", "gondolin-tuor", "Un homme aux cheveux blonds et une elfe voilée se tiennent les mains lors de leur mariage", "Le mariage de Tuor et d'Idril."),
             ]),
             ("La trahison de Maeglin", [
                 "Maeglin, fils d'Aredhel, la sœur du roi, aime Idril sans espoir et hait Tuor. Capturé par les Orques alors qu'il sort de la cité, il est conduit devant Morgoth et achète sa vie en révélant le chemin de Gondolin. Il rentre comme si de rien n'était.",
-                ("img", "gondolin-maeglin", "Un elfe sombre parle à voix basse devant une silhouette géante en armure noire", "Maeglin trahit Gondolin devant Morgoth."),
+                ("img", "gondolin-maeglin", "Un elfe aux cheveux noirs, ligoté, emmené par des orques loin d'une cité blanche", "Maeglin capturé par les Orques."),
             ]),
             ("La chute", [
                 "En 510, une nuit de fête, Morgoth lance sur Gondolin des dragons de feu et des créatures de fer, menés par des Balrogs. La cité brûle. Ecthelion tue Gothmog, le seigneur des Balrogs, et meurt avec lui ; Turgon meurt dans sa tour. <a href=\"/glossaire/balrogs/\">Lire la fiche des Balrogs</a>.",
-                ("img", "gondolin-dragons-fer", "Un dragon crache le feu sur les murailles d'une cité blanche", "L'assaut des dragons de Morgoth."),
                 "Idril avait fait creuser en secret un passage sous la montagne. Avec Tuor et le petit Eärendil, elle mène les survivants hors de la cité. Dans le col de Cirith Thoronath, Glorfindel se sacrifie pour les protéger d'un Balrog. Les rescapés atteignent les bouches du Sirion.",
-                ("img", "gondolin-fuite", "Des réfugiés elfes s'échappent par un tunnel éclairé de lanternes", "La fuite par le passage secret d'Idril."),
-                ("img", "gondolin-idril-earendil", "Une femme elfe et un homme protègent un enfant dans la neige d'un col de montagne", "Idril, Tuor et le petit Eärendil."),
+                ("img", "gondolin-idril-earendil", "Une femme elfe blonde, torche levée, guide un enfant et des réfugiés dans un tunnel", "Idril et le petit Eärendil dans le passage secret."),
+                ("img", "gondolin-fuite", "Des réfugiés montent un sentier de montagne enneigé avec des lanternes, la cité brûle derrière eux", "La fuite des survivants dans la montagne."),
             ]),
         ],
         "faq": [
@@ -725,7 +722,7 @@ FICHES += [
                 "Certains Ainur choisissent d'entrer dans le monde pour le préparer à l'arrivée des Enfants. Les plus puissants sont les Valar. Manwë, roi d'Arda, règne sur les vents. Ulmo règne sur toutes les eaux. Aulë façonne la terre et crée en secret les Nains. Varda allume les étoiles, sous lesquelles les Elfes s'éveilleront. <a href=\"/questions/qui-sont-les-valar/\">Qui sont les Valar ?</a>",
                 ("img", "ainur-manwe", "Un seigneur en manteau bleu assis sur une montagne, un aigle à ses côtés", "Manwë, roi des Valar."),
                 ("img", "ainur-ulmo", "Un seigneur immense surgit des vagues, une conque à la main", "Ulmo, seigneur des eaux."),
-                ("img", "ainur-aule", "Un forgeron barbu façonne de petites silhouettes de pierre", "Aulë crée les Nains."),
+                ("img", "ainur-aule", "Un forgeron barbu penché sur sept Nains de pierre endormis", "Aulë crée les Nains."),
                 ("img", "ainur-varda", "Une dame vêtue de lumière allume les étoiles dans le ciel", "Varda allume les étoiles."),
                 ("img", "ainur-reveil", "Des elfes s'éveillent au bord d'un lac et lèvent les yeux vers les étoiles", "L'éveil des Elfes sous les étoiles."),
             ]),
@@ -784,7 +781,7 @@ _VALAR = [
      ("ainur-ulmo", "Un seigneur immense surgit des vagues, une conque à la main", "Ulmo, seigneur des eaux.")),
     ("aule", "Aulë", "la matière, la terre et l'artisanat", "Yavanna",
      "Aulë le forgeron façonne les terres et les montagnes. Impatient de voir naître les Enfants d'Ilúvatar, il crée en secret les Nains ; Ilúvatar accepte de leur donner la vie, mais les fait dormir jusqu'après l'éveil des Elfes. Les Noldor, peuple d'artisans, sont ses élèves. Deux de ses Maiar tourneront mal : Sauron, autrefois appelé Mairon, et Saroumane. <a href=\"/histoires/sauron/\">Lire l'histoire de Sauron</a>.",
-     ("ainur-aule", "Un forgeron barbu façonne de petites silhouettes de pierre", "Aulë crée les Nains.")),
+     ("ainur-aule", "Un forgeron barbu penché sur sept Nains de pierre endormis", "Aulë crée les Nains.")),
     ("yavanna", "Yavanna", "tout ce qui pousse sur la terre", "Aulë",
      "Yavanna Kementári, la Reine de la Terre, est à l'origine des plantes et des arbres. C'est son chant qui fait naître les Deux Arbres de Valinor, Telperion et Laurelin. Inquiète pour ses forêts face aux Nains d'Aulë, elle obtient d'Ilúvatar des gardiens pour les arbres : les Ents. Elle supplie Fëanor de briser les Silmarils pour rallumer les Arbres, et il refuse. <a href=\"/glossaire/silmarils/\">Lire la fiche des Silmarils</a>.",
      ("morgoth-arbres", "Deux arbres immenses, l'un argenté et l'autre doré", "Les Deux Arbres, chantés par Yavanna.")),
@@ -878,7 +875,6 @@ FICHES += [
             ]),
             ("Les cinq magiciens", [
                 "Au Troisième Âge, les Valar envoient cinq Maiar en Terre du Milieu sous l'apparence de vieillards : Curumo (Saroumane), serviteur d'Aulë ; Olórin (Gandalf), qui vivait à Lórien ; Aiwendil (Radagast), serviteur de Yavanna ; et les deux magiciens bleus, Alatar et Pallando, serviteurs d'Oromë. <a href=\"/glossaire/gandalf/\">Lire la fiche Gandalf</a>.",
-                ("img", "saroumane-arrivee", "Des magiciens en robes de couleurs débarquent sur un quai", "L'arrivée des magiciens aux Havres Gris."),
             ]),
             ("Les Maiar de l'ombre", [
                 "Dès l'origine, Melkor attire à lui des Maiar. Le plus grand est Mairon, serviteur d'Aulë, qui devient Sauron. D'autres, des esprits de feu, deviennent les Balrogs. <a href=\"/histoires/sauron/\">Lire l'histoire de Sauron</a> et <a href=\"/glossaire/balrogs/\">la fiche des Balrogs</a>.",
