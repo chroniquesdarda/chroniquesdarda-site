@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Pose les noms français sur notre carte peinte (_src/carte-base.webp, sans texte).
-Usage : python3 _src/carte.py -> assets/img/carte/terre-du-milieu-{2400,1200}.webp
+Usage : python3 _src/carte.py -> assets/img/carte/terre-du-milieu-v2-{2400,1200}.webp
 Coordonnées dans l'espace 1536 x 1024 de la carte peinte. link : page du lieu (zone cliquable)."""
 import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -108,8 +108,8 @@ def render():
     im.paste(txt, (0, 0), txt)
     d = os.path.join(ROOT, "assets/img/carte")
     os.makedirs(d, exist_ok=True)
-    im.save(os.path.join(d, "terre-du-milieu-2400.webp"), quality=82, method=6)
-    im.resize((1200, 800), Image.LANCZOS).save(os.path.join(d, "terre-du-milieu-1200.webp"), quality=82, method=6)
+    im.save(os.path.join(d, "terre-du-milieu-v2-2400.webp"), quality=82, method=6)
+    im.resize((1200, 800), Image.LANCZOS).save(os.path.join(d, "terre-du-milieu-v2-1200.webp"), quality=82, method=6)
 
 
 if __name__ == "__main__":

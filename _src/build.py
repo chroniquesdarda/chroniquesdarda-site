@@ -1771,7 +1771,7 @@ def page_achat(a, carte=False):
     parent = ("Lieux", "/lieux/") if carte else ("Guides", "/guides/")
     name = "Carte de la Terre du Milieu" if carte else a["crumb"]
     META[path] = (a["title"], a["desc"])
-    img = "/assets/img/carte/terre-du-milieu-2400.webp" if carte else a["img"] + "-1600.webp"
+    img = "/assets/img/carte/terre-du-milieu-v2-2400.webp" if carte else a["img"] + "-1600.webp"
     trail = [("Accueil", "/"), parent, (name, path)]
     lds = {"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["desc"], "inLanguage": "fr", "image": SITE + img,
            "datePublished": a["date"], "dateModified": a["date"], "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": SITE + path}
@@ -1782,8 +1782,8 @@ def page_achat(a, carte=False):
         hot = "".join(f'<a href="{u}" aria-label="{html.escape(t.title() if t.isupper() else t)}" style="left:{x:.2f}%;top:{y:.2f}%;width:{w:.2f}%;height:{h:.2f}%"></a>' for t, u, x, y, w, h in _c.boxes())
         h1 = 'Carte de la Terre du Milieu<span class="h1-sub">en français, lieu par lieu</span>'
         top = f"""<figure class="mapfr"><div class="mapfr-in" tabindex="0" role="group" aria-label="Carte de la Terre du Milieu, défilable">
-  <div class="mapfr-pan"><img src="/assets/img/carte/terre-du-milieu-1200.webp" srcset="/assets/img/carte/terre-du-milieu-1200.webp 1200w, /assets/img/carte/terre-du-milieu-2400.webp 2400w" sizes="(max-width:900px) 900px, 1200px" width="1200" height="800" alt="Carte de la Terre du Milieu en français : la Comté, Fondcombe, la Moria, la Lothlórien, le Rohan, le Gondor et le Mordor" fetchpriority="high" decoding="async">{hot}</div></div>
-  <figcaption>Touchez un nom doré ou « Mordor » pour ouvrir la page du lieu, quand elle existe. Sur cette peinture, le Brandevin part d'une baie ; dans les livres, il naît au lac Evendim. <a href="/assets/img/carte/terre-du-milieu-2400.webp">Voir la carte en grand</a>.</figcaption></figure>"""
+  <div class="mapfr-pan"><img src="/assets/img/carte/terre-du-milieu-v2-1200.webp" srcset="/assets/img/carte/terre-du-milieu-v2-1200.webp 1200w, /assets/img/carte/terre-du-milieu-v2-2400.webp 2400w" sizes="(max-width:900px) 900px, 1200px" width="1200" height="800" alt="Carte de la Terre du Milieu en français : la Comté, Fondcombe, la Moria, la Lothlórien, le Rohan, le Gondor et le Mordor" fetchpriority="high" decoding="async">{hot}</div></div>
+  <figcaption>Touchez un nom doré ou « Mordor » pour ouvrir la page du lieu, quand elle existe. <a href="/assets/img/carte/terre-du-milieu-v2-2400.webp">Voir la carte en grand</a>.</figcaption></figure>"""
     else:
         h1 = f'{html.escape(a["h1"])}<span class="h1-sub">{html.escape(a["sub"])}</span>'
         top = ""
@@ -1831,7 +1831,7 @@ def build_og():
     add("/guides/idees-cadeaux-tolkien/", "/assets/img/lieux/comte-1600.webp", "Cadeau Seigneur des Anneaux", "Nos idées, du débutant au passionné")
     for a in ACHATS:
         add(a["path"], a["img"] + "-1600.webp", a["h1"], a["sub"][0].upper() + a["sub"][1:])
-    add(CARTE["path"], "/assets/img/carte/terre-du-milieu-2400.webp", "Carte de la Terre du Milieu", "En français, lieu par lieu")
+    add(CARTE["path"], "/assets/img/carte/terre-du-milieu-v2-2400.webp", "Carte de la Terre du Milieu", "En français, lieu par lieu")
 
 
 if __name__ == "__main__":

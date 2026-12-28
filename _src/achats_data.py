@@ -213,7 +213,7 @@ CARTE = {
 <li><strong>Le Harad et Umbar</strong>, au sud, et les terres lointaines de l'est, dont Tolkien parle peu.</li>
 </ul>
 <h2 id="acheter">Où trouver une carte officielle ou un atlas</h2>
-<p>Notre carte est une peinture originale, réalisée pour le site avec l'aide de l'IA : les proportions sont simplifiées. Une différence à connaître : le Brandevin y part d'une baie du nord, alors que chez Tolkien il naît au lac Evendim. Pour les tracés exacts, voici les ouvrages de référence.</p>
+<p>Notre carte est une peinture originale, réalisée pour le site avec l'aide de l'IA : les proportions sont simplifiées. Pour les tracés exacts, voici les ouvrages de référence.</p>
 <div class="tscroll"><table class="vtable"><thead><tr><th>Pour qui</th><th>Produit</th><th>Ce qu'il contient</th><th>Où le trouver</th></tr></thead><tbody>
 <tr><td><strong>Passionné</strong></td><td>Atlas de la Terre du Milieu, Karen Wynn Fonstad (Bragelonne)</td><td>216 pages en grand format, plus de 100 cartes et plans en couleur, itinéraires et batailles des trois Âges</td><td>[[aff:9791028131456|Atlas]]</td></tr>
 <tr><td><strong>À déplier ou à encadrer</strong></td><td>La carte de la Terre du Milieu, John Howe et Brian Sibley (Christian Bourgois)</td><td>Une carte en français, d'après celle de Christopher Tolkien, avec un livret de 64 pages</td><td>[[aff:9782267045062|Carte et livret]]</td></tr>
