@@ -48,7 +48,7 @@ Et un nouvel ennemi apparaît. Au Deuxième Âge, un être lumineux se présente
 
 Elle a raison : Annatar, c'est Sauron.
 
-[[img:annatar|Annatar accueilli par les forgerons d'Eregion|Annatar, que Galadriel perce à jour.]]
+[[img:annatar|Annatar, de dos, face à un forgeron elfe méfiant|Annatar, que Galadriel perce à jour.]]
 
 Le chef des forgerons, Celebrimbor, forge trois anneaux qui échappent à Sauron. Et il en confie un à Galadriel : Nenya, l'Anneau de Diamant, l'Anneau de l'Eau. Quand Sauron révèle l'Anneau Unique, Galadriel conseille de cacher les Trois, et de ne jamais les utiliser tant que Sauron possède l'Unique. Elle traverse les Montagnes de Brume, et s'installe dans une forêt aux arbres immenses, aux feuilles d'or qui ne tombent qu'au printemps : Lothlórien.
 
@@ -80,6 +80,6 @@ La suite, vous la connaissez. Frodon détruit l'Anneau. Sauron s'effondre. Et Ga
 
 Elle monte sur le dernier navire, avec Elrond, Gandalf, Bilbon et Frodon. Celle qui avait été bannie pour toujours rentre chez elle.
 
-[[img:havres-gris|Un navire blanc aux Havres Gris au crépuscule|Le départ des Havres Gris.]]
+[[img:havres-gris|Trois hobbits sur un quai regardent des voyageurs embarquer sur un navire blanc au coucher du soleil|Le départ des Havres Gris.]]
 
 Le pardon qu'elle avait refusé par orgueil, elle l'a gagné par humilité. Galadriel a passé sa vie à vouloir un royaume. À la fin, c'est en renonçant au plus grand pouvoir du monde qu'elle est devenue la plus grande de tous. La chronique suivante raconte l'histoire la plus sombre de Tolkien, celle d'un héros maudit par Morgoth lui-même : [Les Enfants de Húrin](/histoires/les-enfants-de-hurin/).

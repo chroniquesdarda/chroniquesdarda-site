@@ -118,6 +118,6 @@ On l'emporte vers les montagnes. Avant de mourir, Fëanor aperçoit au loin les 
 
 Puis il meurt. Son esprit était si ardent que son corps tombe en cendres, emporté par le vent.
 
-[[img:cendres|Des elfes en deuil penchés sur une plaine de cendres au soleil couchant|Le corps de Fëanor tombe en cendres.]]
+[[img:cendres|Des elfes en deuil autour de cendres rougeoyantes, sous un ciel étoilé|Le corps de Fëanor tombe en cendres.]]
 
 Mais son serment, lui, continue de brûler. Pour le tenir, ses fils massacreront d'autres Elfes, encore et encore. Et à la fin, des trois Silmarils, l'un brillera dans le ciel, l'autre sombrera au fond de la mer, et le dernier disparaîtra dans le feu de la terre.

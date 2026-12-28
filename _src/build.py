@@ -172,7 +172,7 @@ STORIES = [
         "lede": "Avant d'être un Œil de feu au sommet d'une tour, il était un artisan admiré. Voici comment Mairon, l'esprit né pour bâtir le monde, est devenu celui qui voulait l'asservir.",
         "card": "/assets/img/site/carte-sauron.webp", "card_pitch": "De Mairon, l'artisan admiré, à l'Œil de Mordor.",
         "youtube": "PbWE4yIYC0g", "duration": "PT13M17S", "minutes": 13, "upload": "2026-11-26T09:00:05-08:00",
-        "src": "sauron.md", "img_dir": "/assets/img/sauron/", "hero": "hero", "hero_alt": "Sauron lève l'Anneau Unique dans le feu de la Montagne du Destin",
+        "src": "sauron.md", "img_dir": "/assets/img/sauron/", "hero": "hero", "hero_alt": "Une main noire tient l'Anneau Unique devant les flammes",
         "books": [("Le Silmarillion", "le+silmarillion+tolkien", "« Akallabêth » (Númenor) et « Les Anneaux de Pouvoir et le Troisième Âge »."),
                   ("Le Seigneur des Anneaux", "le+seigneur+des+anneaux+tolkien+livre", "La fin de Sauron, et ses appendices sur les Âges précédents."),
                   ("Contes et légendes inachevés", "contes+et+legendes+inacheves+tolkien", "Le Second Âge, Galadriel et l'histoire des Anneaux.")],
@@ -247,7 +247,7 @@ STORIES = [
         "lede": "Avant d'être Gollum, il avait un nom, une famille et une rivière. Voici comment Sméagol est devenu la créature du lac souterrain, et pourquoi, sans lui, l'Anneau n'aurait jamais été détruit.",
         "card": "/assets/img/site/carte-gollum.webp", "card_pitch": "De Sméagol, au bord du fleuve, au feu de la Montagne du Destin.",
         "youtube": "Gm_6GIZzn7c", "duration": "PT11M27S", "minutes": 11, "upload": "2026-12-23T18:00:00+01:00",
-        "src": "gollum.md", "img_dir": "/assets/img/gollum/", "hero": "hero", "hero_alt": "Gollum, les yeux exorbités, serre l'Anneau d'or entre ses doigts",
+        "src": "gollum.md", "img_dir": "/assets/img/gollum/", "hero": "hero", "hero_alt": "Gollum accroupi dans l'ombre au bord d'un lac souterrain, un anneau d'or au creux de la main",
         "books": [("Le Hobbit", "le+hobbit+tolkien", "Le jeu des énigmes avec Bilbon, au chapitre 5."),
                   ("Le Seigneur des Anneaux", "le+seigneur+des+anneaux+tolkien+livre", "« L'Ombre du passé », puis le voyage avec Frodon et Sam."),
                   ("Contes et légendes inachevés", "contes+et+legendes+inacheves+tolkien", "« La traque de l'Anneau » : Gollum au Mordor.")],
@@ -1128,8 +1128,6 @@ IMG_FIX = {
     "galadriel/silmarils": "feanor/hero", "lore/feanor-silmarils": "feanor/hero",
     "lore/feanor-forge": "feanor/forge",
     "lore/nazgul-spectres": "lore/nazgul-spectres-9", "nazgul/hero": "lore/nazgul-spectres-9",
-    "nazgul/neuf-rois": "lore/neuf-rois-anneau", "lore/nazgul-neuf-rois": "lore/neuf-rois-anneau",
-    "lore/neuf-rois": "lore/neuf-rois-anneau", "nazgul/anneaux": "lore/neuf-rois-anneau", "sauron/neuf-rois": "lore/neuf-rois-anneau",
     "lore/ainur-aule": "lore/aule-sept-peres",
     "lore/nazgul-fin": "lore/nazgul-fin-8", "nazgul/fin": "lore/nazgul-fin-8",
     "lore/gondolin-tuor": "lore/tuor-idril", "lore/gondolin-maeglin": "lore/maeglin-captif",
@@ -1142,12 +1140,75 @@ IMG_FIX = {
     "lore/saroumane-ents": "lore/ents-isengard", "saroumane/ents": "lore/ents-isengard", "saroumane/fin": "lore/saroumane-fin",
     "gollum/evasion": "gollum/evasion-arbre", "gollum/marais": "gollum/escalier",
     "lieux/mordor": "lieux/mordor-gorgoroth",
+    # images régénérées le 28/12/2026
+    "balrogs/gothmog": "balrogs/gothmog-ombre",
+    "lore/balrog-miniature": "balrogs/gothmog-ombre",
+    "balrogs/pont": "balrogs/pont-khazad-dum",
+    "lore/balrog-pont": "balrogs/pont-khazad-dum",
+    "balrogs/sommet": "balrogs/zirakzigil",
+    "lore/balrog-sommet": "balrogs/zirakzigil",
+    "feanor/cendres": "feanor/cendres-etoiles",
+    "lore/feanor-cendres": "feanor/cendres-etoiles",
+    "galadriel/annatar": "lore/annatar-de-dos",
+    "lore/annatar": "lore/annatar-de-dos",
+    "sauron/annatar": "lore/annatar-de-dos",
+    "galadriel/havres-gris": "lore/depart-havres-gris",
+    "lore/gandalf-havres": "lore/depart-havres-gris",
+    "galadriel/video-poster": "galadriel/portrait",
+    "site/carte-galadriel": "galadriel/portrait",
+    "gollum/halls-elfes": "gollum/roi-des-elfes",
+    "gollum/hero": "gollum/ombre",
+    "site/carte-gollum": "gollum/ombre",
+    "gollum/meurtre": "gollum/smeagol-deagol",
+    "gollum/montagne-du-destin": "gollum/crevasse-du-destin",
+    "sauron/montagne-du-destin": "gollum/crevasse-du-destin",
+    "lieux/erebor": "lieux/erebor-dale",
+    "lieux/minas-tirith": "lieux/minas-tirith-eperon",
+    "lieux/moria": "lieux/moria-neuf-marcheurs",
+    "lore/alliance-duel": "lore/duel-sauron",
+    "sauron/duel": "lore/duel-sauron",
+    "lore/alliance-isildur": "lore/isildur-narsil",
+    "sauron/isildur": "lore/isildur-narsil",
+    "lore/alliance-refus": "lore/isildur-refus",
+    "lore/anneau-unique": "lore/anneau-main",
+    "sauron/hero": "lore/anneau-main",
+    "lore/anneaux-guerre": "lore/chute-eregion",
+    "lore/forges": "lore/celebrimbor-forge",
+    "sauron/forges-eregion": "lore/celebrimbor-forge",
+    "lore/gandalf-portes": "lore/gandalf-roi-sorcier",
+    "lore/gondolin-dragons-fer": "lore/gondolin-dragon-sans-ailes",
+    "lore/nazgul-angmar": "lore/angmar-forteresse",
+    "nazgul/angmar": "lore/angmar-forteresse",
+    "lore/nazgul-eowyn": "lore/eowyn-roi-sorcier",
+    "nazgul/eowyn": "lore/eowyn-roi-sorcier",
+    "lore/nazgul-gue": "lore/gue-neuf-cavaliers",
+    "nazgul/gue": "lore/gue-neuf-cavaliers",
+    "lore/numenor-armenelos": "lore/armenelos-plaine",
+    "numenor/armenelos": "lore/armenelos-plaine",
+    "lore/saroumane-anneau-feu": "lore/cirdan-narya",
+    "saroumane/anneau-feu": "lore/cirdan-narya",
+    "lore/saroumane-arrivee": "lore/cinq-istari",
+    "saroumane/arrivee": "lore/cinq-istari",
+    "lore/saroumane-miniature": "lore/saroumane-multicolore",
+    "nazgul/neuf-rois": "lore/neuf-rois-couronnes",
+    "lore/nazgul-neuf-rois": "lore/neuf-rois-couronnes",
+    "lore/neuf-rois": "lore/neuf-rois-couronnes",
+    "nazgul/anneaux": "lore/neuf-rois-couronnes",
+    "sauron/neuf-rois": "lore/neuf-rois-couronnes",
+    "nazgul/racine": "nazgul/trois-hobbits",
+    "lore/nazgul-cavalier-comte": "nazgul/trois-hobbits",
+    "nazgul/cavalier": "nazgul/trois-hobbits",
+    "numenor/temple": "numenor/temple-coupole",
+    "saroumane/hero": "saroumane/palantir-robe",
+    "sauron/video-poster": "sauron/mordor-carte",
+    "site/carte-sauron": "sauron/mordor-carte",
+    "lore/saroumane-gandalf-prisonnier": "saroumane/prisonnier",
 }
 
 
 def img_fix(s):
-    return re.sub(r"/assets/img/([a-z]+/[a-z0-9-]+?)-(800|1600)\.webp",
-                  lambda m: f"/assets/img/{IMG_FIX.get(m[1], m[1])}-{m[2]}.webp", s)
+    return re.sub(r"/assets/img/([a-z]+/[a-z0-9-]+?)(-800|-1600|)\.webp",
+                  lambda m: f"/assets/img/{IMG_FIX.get(m[1], m[1])}{m[2]}.webp", s)
 
 
 def write(path, content):
@@ -1749,7 +1810,7 @@ def build_og():
     def add(path, bg, title, sub=""):
         key = path.strip("/").replace("/", "-") or "accueil"
         fixed = img_fix(bg)
-        OG[path] = og.make(ROOT, key + ("-2" if fixed != bg else ""), fixed, title, sub)
+        OG[path] = og.make(ROOT, key + ("-3" if fixed != bg else ""), fixed, title, sub)
     add("/", "/assets/img/site/beleriand-2400.webp", "Les légendes de Tolkien racontées et expliquées", "Récits, cartes, glossaire et questions")
     for st in STORIES:
         if st.get("slug"):

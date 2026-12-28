@@ -56,7 +56,7 @@ PERSONNAGES = [
      ],
      "related": ["/histoires/beren-et-luthien/", "/histoires/galadriel/", "/personnages/finarfin/"]},
     {"slug": "celebrimbor", "name": "Celebrimbor", "role": "forgeron des Trois Anneaux", "img": "forges",
-     "img_alt": "Des elfes et un être lumineux forgent des anneaux dans une grande forge",
+     "img_alt": "Un forgeron elfe martèle un anneau rougeoyant sous le regard d'un homme en cape, vu de dos",
      "answer": "Celebrimbor est le plus grand forgeron elfe du Second Âge, petit-fils de Fëanor. Seigneur des forgerons d'Eregion, il forge avec Annatar, c'est-à-dire Sauron, les Anneaux de Pouvoir, puis seul les Trois Anneaux des Elfes. Sauron le fait torturer et tuer vers 1697 du Second Âge.",
      "paras": [
          "Fils de Curufin, cinquième fils de Fëanor, Celebrimbor renie son père après les crimes de celui-ci et reste en Terre du Milieu. Il fonde avec d'autres Noldor le royaume d'Eregion, près des portes de la Moria.",

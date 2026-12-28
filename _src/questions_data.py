@@ -37,7 +37,7 @@ QUESTIONS = [
                 "Melkor est le plus doué des Ainur, les esprits qui ont chanté le monde. Il veut tout dominer et tout détruire : il abat les Lampes, empoisonne les Arbres de Valinor, vole les Silmarils. Toute l'histoire du <i>Silmarillion</i> est la guerre contre lui. Il est vaincu à la Guerre de la Colère et jeté dans le Vide. <a href=\"/glossaire/morgoth/\">Lire la fiche Morgoth</a>.",
             ]),
             ("Sauron, le serviteur devenu maître", [
-                "Sauron s'appelait Mairon, « l'Admirable », serviteur d'Aulë le forgeron. Séduit par Melkor, il devient son meilleur lieutenant. Après la chute de son maître, il reprend son œuvre à sa façon : moins de destruction pure, plus de domination organisée. C'est lui qui forge l'Anneau Unique au Second Âge. <a href=\"/histoires/sauron/\">Lire toute l'histoire de Sauron</a>.", ("img", "anneau-unique", "Sauron lève l'Anneau Unique dans le feu de la Montagne du Destin", "Sauron forge l'Anneau Unique."), 
+                "Sauron s'appelait Mairon, « l'Admirable », serviteur d'Aulë le forgeron. Séduit par Melkor, il devient son meilleur lieutenant. Après la chute de son maître, il reprend son œuvre à sa façon : moins de destruction pure, plus de domination organisée. C'est lui qui forge l'Anneau Unique au Second Âge. <a href=\"/histoires/sauron/\">Lire toute l'histoire de Sauron</a>.", ("img", "anneau-unique", "Une main noire tient l'Anneau Unique devant les flammes", "Sauron forge l'Anneau Unique."), 
             ]),
             ("En résumé", [
                 "Morgoth veut abîmer le monde ; Sauron veut le gouverner. Morgoth est l'ennemi du <i>Silmarillion</i> ; Sauron est celui du <i>Seigneur des Anneaux</i>. Gandalf le rappelle lui-même : Sauron n'est qu'un serviteur, ou un émissaire, de l'ancien ennemi.",
@@ -75,7 +75,7 @@ QUESTIONS = [
         "q": "Les Balrogs ont-ils des ailes ?",
         "title": "Les Balrogs ont-ils des ailes ? La réponse des livres",
         "desc": "Le débat le plus célèbre des lecteurs de Tolkien. Ce que dit exactement le texte sur le Balrog de la Moria, et pourquoi la question n'est pas tranchée.",
-        "img": "/assets/img/lore/balrog-pont-1600.webp", "img_alt": "Un magicien lumineux face à un démon de feu sur un pont étroit",
+        "img": "/assets/img/lore/balrog-pont-1600.webp", "img_alt": "Un magicien en gris, bâton levé, face à un démon de feu sur un pont étroit",
         "answer": "Personne ne peut le dire avec certitude. Dans <i>Le Seigneur des Anneaux</i>, Tolkien décrit l'ombre du Balrog de la Moria qui s'étend « comme deux vastes ailes ». On ne sait pas si c'est une image ou une description réelle. Un détail joue contre les ailes : le Balrog tombe dans l'abîme du pont de Khazad-dûm sans voler.",
         "sections": [
             ("Qu'est-ce qu'un Balrog ?", [
@@ -174,7 +174,7 @@ QUESTIONS = [
                 "Nenya, Vilya et Narya permettaient à Galadriel, Elrond et Gandalf de préserver leurs royaumes du passage du temps. Liés à l'Unique, ils perdent leur pouvoir quand il est détruit. Galadriel le savait en refusant l'Anneau. <a href=\"/glossaire/anneaux-de-pouvoir/\">Lire la fiche des Anneaux de Pouvoir</a>.",
             ]),
             ("L'appel de la mer", [
-                "Chez Tolkien, les Elfes qui entendent le cri des mouettes ne trouvent plus de repos : c'est le désir de la mer et de l'Ouest. Legolas le ressent à Pelargir. Les navires partent des Havres Gris, où Círdan le charpentier les construit. En 3021, Galadriel, Elrond, Gandalf, Bilbon et Frodon embarquent ensemble. <a href=\"/histoires/galadriel/\">Lire l'histoire de Galadriel</a>.", ("img", "gandalf-havres", "Un magicien et des hobbits sur un quai devant un navire blanc", "Le départ des Havres Gris."), 
+                "Chez Tolkien, les Elfes qui entendent le cri des mouettes ne trouvent plus de repos : c'est le désir de la mer et de l'Ouest. Legolas le ressent à Pelargir. Les navires partent des Havres Gris, où Círdan le charpentier les construit. En 3021, Galadriel, Elrond, Gandalf, Bilbon et Frodon embarquent ensemble. <a href=\"/histoires/galadriel/\">Lire l'histoire de Galadriel</a>.", ("img", "gandalf-havres", "Trois hobbits sur un quai regardent des voyageurs embarquer sur un navire blanc", "Le départ des Havres Gris."), 
             ]),
         ],
         "related": ["/histoires/galadriel/", "/glossaire/anneaux-de-pouvoir/", "/chronologie-des-ages/"],
@@ -208,7 +208,7 @@ QUESTIONS = [
         "q": "Pourquoi Frodon n'a-t-il pas jeté l'Anneau ?",
         "title": "Pourquoi Frodon n'a-t-il pas jeté l'Anneau ?",
         "desc": "Au bord de la Crevasse du Destin, Frodon refuse de détruire l'Anneau. Pour Tolkien, aucun être n'aurait pu le faire : ce n'est pas un échec de Frodon.",
-        "img": "/assets/img/gollum/montagne-du-destin-1600.webp", "img_alt": "Gollum brandit l'Anneau au bord de la crevasse de feu",
+        "img": "/assets/img/gollum/montagne-du-destin-1600.webp", "img_alt": "Gollum, de dos, brandit l'Anneau devant la crevasse de feu",
         "answer": "Parce qu'au cœur de la Montagne du Destin, là où l'Anneau a été forgé, son pouvoir était devenu trop grand pour quiconque. Tolkien l'a expliqué dans ses lettres : aucun être, pas même Gandalf, n'aurait pu le jeter à cet endroit. L'Anneau est détruit grâce à la pitié qu'ont eue Bilbon puis Frodon pour Gollum.",
         "sections": [
             ("La scène", [
@@ -390,12 +390,12 @@ QUESTIONS += [
         "q": "Les Anneaux de Pouvoir saison 3 : ce que racontent vraiment les livres",
         "title": "Anneaux de Pouvoir saison 3 : ce que disent les livres",
         "desc": "La saison 3 des Anneaux de Pouvoir face aux livres de Tolkien : la guerre des Elfes et de Sauron, l'Anneau Unique, Celebrimbor, les Neuf, les Sept et Númenor.",
-        "img": "/assets/img/lore/anneau-unique-1600.webp", "img_alt": "Sauron lève l'Anneau Unique dans le feu de la Montagne du Destin",
+        "img": "/assets/img/lore/anneau-unique-1600.webp", "img_alt": "Une main noire tient l'Anneau Unique devant les flammes",
         "answer": "Dans les livres, la saison 3 correspond à la Guerre des Elfes et de Sauron, entre 1693 et 1701 du Second Âge. Sauron a forgé l'Anneau Unique vers 1600, seul, dans la Montagne du Destin. Il ravage l'Eregion, tue Celebrimbor, reprend les Neuf et les Sept, puis est chassé par la flotte de Númenor. La série condense en quelques années des événements qui, chez Tolkien, s'étalent sur des siècles.",
         "sections": [
             ("La chronologie dans les livres", [
                 "Vers 1200 du Second Âge, Sauron se présente aux Elfes sous le nom d'Annatar. Vers 1500, les forgerons d'Eregion commencent les Anneaux de Pouvoir ; vers 1590, Celebrimbor forge seul les Trois. Vers 1600, Sauron forge l'Unique. En 1693, la guerre commence ; en 1697, l'Eregion est détruite et Elrond fonde Fondcombe. En 1700, une flotte de Númenor débarque, et en 1701 Sauron est chassé d'Eriador. <a href=\"/chronologie-des-ages/\">Voir la chronologie complète</a>.",
-                ("img", "annatar", "Annatar accueilli par les forgerons d'Eregion", "Annatar en Eregion, vers 1200 du Second Âge."),
+                ("img", "annatar", "Annatar, de dos, face à un forgeron elfe méfiant", "Annatar en Eregion, vers 1200 du Second Âge."),
             ]),
             ("L'Anneau Unique", [
                 "Dans les livres, Celebrimbor ne touche jamais à l'Unique. Sauron le forge seul, en secret, dans le feu de la Montagne du Destin, en y versant une grande part de sa propre puissance. Au moment où il le passe à son doigt, les Elfes l'entendent, comprennent qu'ils ont été trompés et retirent leurs anneaux. C'est ce qui déclenche la guerre. <a href=\"/questions/qui-a-forge-l-anneau-unique/\">Qui a forgé l'Anneau Unique ?</a>",
@@ -403,11 +403,11 @@ QUESTIONS += [
             ]),
             ("La chute de l'Eregion et la mort de Celebrimbor", [
                 "Sauron envahit l'Eregion pour reprendre tous les anneaux. Il s'empare de la maison des forgerons, prend les Neuf et les anneaux moindres, et fait torturer Celebrimbor, qui révèle où sont les Sept mais jamais où sont les Trois. Celebrimbor meurt, et son corps est porté comme une bannière par les Orques. <a href=\"/questions/comment-meurt-celebrimbor/\">Comment meurt Celebrimbor ?</a>",
-                ("img", "anneaux-guerre", "Un seigneur noir en armure face à un forgeron elfe captif dans une cité en flammes", "La chute de l'Eregion."),
+                ("img", "anneaux-guerre", "Un forgeron elfe captif entre deux orques, une silhouette noire se dresse dans la cité en flammes", "La chute de l'Eregion."),
             ]),
             ("Les Sept et les Neuf", [
                 "Sauron distribue ensuite les anneaux qu'il a repris : les Neuf aux Hommes, qui deviendront les Nazgûl, et les Sept aux Nains. Selon les Nains de la lignée de Durin, l'anneau de leur roi ne venait pas de Sauron, mais des forgerons elfes eux-mêmes. <a href=\"/questions/que-deviennent-les-sept-anneaux-des-nains/\">Que deviennent les Sept Anneaux des Nains ?</a> et <a href=\"/glossaire/nazgul/\">la fiche des Nazgûl</a>.",
-                ("img", "neuf-rois", "Une main tend un anneau d'or à un roi agenouillé, huit autres rois couronnés attendent autour de lui", "Les Neuf, offerts aux rois des Hommes."),
+                ("img", "neuf-rois", "Un seigneur encapuchonné, de dos, tend un anneau d'or à neuf rois couronnés", "Les Neuf, offerts aux rois des Hommes."),
             ]),
             ("Galadriel, Celeborn et Elrond", [
                 "Dans les livres, Galadriel et Celeborn sont mariés depuis le Premier Âge : ils se sont rencontrés à Doriath. Au Second Âge, ils vivent un temps en Eregion. Gil-galad envoie Elrond au secours de l'Eregion avec une armée ; il arrive trop tard, rassemble les survivants et fonde Fondcombe, qu'il tiendra jusqu'à la fin du Troisième Âge. <a href=\"/histoires/galadriel/\">Lire toute l'histoire de Galadriel</a> et <a href=\"/personnages/elrond/\">la fiche Elrond</a>.",
@@ -431,7 +431,7 @@ QUESTIONS += [
         "q": "Comment meurt Celebrimbor ?",
         "title": "Comment meurt Celebrimbor ? La réponse des livres",
         "desc": "Celebrimbor meurt en 1697 du Second Âge : capturé par Sauron, torturé, il refuse de révéler où sont les Trois Anneaux. Ce que racontent les livres de Tolkien.",
-        "img": "/assets/img/lore/anneaux-guerre-1600.webp", "img_alt": "Un seigneur noir en armure face à un forgeron elfe captif dans une cité en flammes",
+        "img": "/assets/img/lore/anneaux-guerre-1600.webp", "img_alt": "Un forgeron elfe captif entre deux orques, une silhouette noire se dresse dans la cité en flammes",
         "answer": "Celebrimbor meurt en 1697 du Second Âge, pendant la chute de l'Eregion. Capturé par Sauron, il est torturé : il révèle où sont les Sept Anneaux, mais refuse jusqu'au bout de dire où sont les Trois. Sauron le fait tuer, et son corps, criblé de flèches, est porté comme une bannière par les Orques.",
         "sections": [
             ("Le contexte", [
@@ -454,12 +454,12 @@ QUESTIONS += [
         "q": "Qui a forgé l'Anneau Unique ?",
         "title": "Qui a forgé l'Anneau Unique ? (Tolkien)",
         "desc": "Sauron a forgé seul l'Anneau Unique, vers l'an 1600 du Second Âge, dans le feu de la Montagne du Destin. Pourquoi, comment, et ce qu'il contient.",
-        "img": "/assets/img/lore/anneau-unique-1600.webp", "img_alt": "Sauron lève l'Anneau Unique dans le feu de la Montagne du Destin",
+        "img": "/assets/img/lore/anneau-unique-1600.webp", "img_alt": "Une main noire tient l'Anneau Unique devant les flammes",
         "answer": "Sauron a forgé l'Anneau Unique seul, vers l'an 1600 du Second Âge, dans le feu de la Montagne du Destin, au Mordor. Il y a versé une grande partie de sa propre puissance pour dominer les autres Anneaux de Pouvoir. C'est pourquoi l'Anneau ne peut être détruit que dans le feu où il est né.",
         "sections": [
             ("Pourquoi Sauron l'a forgé", [
                 "Sous le nom d'Annatar, Sauron a appris aux forgerons d'Eregion l'art des anneaux. Son but : que tous les anneaux dépendent d'un seul, le sien, pour asservir ceux qui les porteraient. <a href=\"/glossaire/anneaux-de-pouvoir/\">Lire la fiche des Anneaux de Pouvoir</a>.",
-                ("img", "forges", "Des elfes et un être lumineux forgent des anneaux dans une grande forge", "Les forges d'Eregion."),
+                ("img", "forges", "Un forgeron elfe martèle un anneau rougeoyant sous le regard d'un homme en cape, vu de dos", "Les forges d'Eregion."),
             ]),
             ("Ce que contient l'Anneau", [
                 "En le forgeant, Sauron y transfère une part de sa force. Tant que l'Anneau existe, Sauron ne peut pas être entièrement détruit ; quand il le porte, son pouvoir est immense. Sur l'Anneau est gravée une inscription en Noir Parler, la langue de Sauron, écrite en lettres elfiques, qui n'apparaît que dans le feu.",
@@ -510,7 +510,7 @@ QUESTIONS += [
             ]),
             ("Le Fléau de Durin", [
                 "En 1980 du Troisième Âge, les Nains creusent trop profond à la recherche du mithril et réveillent un Balrog. Il tue le roi Durin VI, puis son fils, et les Nains fuient la Moria. On appelle ce Balrog le Fléau de Durin ; Gandalf l'affronte sur le pont de Khazad-dûm. <a href=\"/glossaire/balrogs/\">Lire la fiche des Balrogs</a>.",
-                ("img", "balrog-pont", "Un magicien lumineux face à un démon de feu sur un pont étroit", "Gandalf face au Fléau de Durin."),
+                ("img", "balrog-pont", "Un magicien en gris, bâton levé, face à un démon de feu sur un pont étroit", "Gandalf face au Fléau de Durin."),
             ]),
         ],
         "related": ["/glossaire/balrogs/", "/questions/que-deviennent-les-sept-anneaux-des-nains/", "/glossaire/valar/"],

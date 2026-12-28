@@ -38,7 +38,7 @@ Sous la terre, dans les ruines d'Angband, les Balrogs l'entendent. Ils surgissen
 
 Désormais, les Balrogs sont sa garde rapprochée. Et leur chef est le plus redoutable de tous : Gothmog, le Seigneur des Balrogs.
 
-[[img:gothmog|Un démon de feu gigantesque mène une armée d'orques sur une plaine en flammes|Gothmog, le Seigneur des Balrogs.]]
+[[img:gothmog|Un démon d'ombre à la crinière de flammes brandit une épée ardente devant des elfes|Gothmog, le Seigneur des Balrogs.]]
 
 ## ch3 | La mort de Fëanor
 
@@ -108,12 +108,12 @@ Le Balrog s'avance, enveloppé d'ombre. Il lève son fouet. Gandalf lève son b�
 
 Il frappe le pont de son bâton. Le pont se brise. Le Balrog tombe.
 
-[[img:pont|Un magicien en gris, bâton levé, face à un démon de feu au fouet enflammé sur un pont de pierre|« Vous ne passerez pas ! » sur le pont de Khazad-dûm.]]
+[[img:pont|Un magicien en gris, bâton levé, face à un démon de feu à l'épée ardente sur un pont de pierre|« Vous ne passerez pas ! » sur le pont de Khazad-dûm.]]
 
 Mais dans sa chute, son fouet s'enroule autour des genoux de Gandalf. Et le magicien bascule avec lui dans l'abîme.
 
 Ils tombent longtemps. Ils plongent dans un lac souterrain glacé. Ils se battent dans les profondeurs, puis le Balrog s'enfuit vers le haut, par l'Escalier Sans Fin, et Gandalf le poursuit jusqu'au sommet de la montagne. Là-haut, au milieu de la tempête et des éclairs, ils se livrent un dernier combat.
 
-[[img:sommet|Un magicien combat un démon de feu au sommet d'une montagne sous les éclairs|Le dernier combat de Gandalf, au sommet de la montagne.]]
+[[img:sommet|Un magicien en gris, épée levée, combat un démon de feu au sommet d'une montagne sous les éclairs|Le dernier combat de Gandalf, au sommet de la montagne.]]
 
 Enfin, Gandalf jette le Balrog du haut de la montagne. Le démon s'écrase sur les rochers. Et Gandalf, à bout de forces, meurt à son tour. Mais il sera renvoyé, plus puissant qu'avant : Gandalf le Blanc.

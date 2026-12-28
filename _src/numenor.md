@@ -30,7 +30,7 @@ Les Númenoréens ne doivent jamais naviguer vers l'ouest, au point de perdre de
 
 Au début, personne ne s'en plaint. Les Númenoréens sont heureux. Et pendant des siècles, ils vont devenir le plus grand peuple de l'histoire des Hommes.
 
-[[img:armenelos|Une cité blanche au bord d'un port, des navires aux proues de cygne, des habitants vêtus de clair|Armenelos, la capitale de Númenor.]]
+[[img:armenelos|Une cité blanche au pied d'une haute montagne, au milieu d'une plaine verte|Armenelos, la capitale de Númenor.]]
 
 ## ch3 | L'âge d'or des marins
 
@@ -80,7 +80,7 @@ Le roi l'écoute.
 
 Au cœur de la capitale, Sauron fait construire un temple immense, surmonté d'un dôme d'argent. Bientôt, le dôme est noirci par la fumée. Car dans ce temple, on brûle des hommes. Des Fidèles, surtout, offerts en sacrifice à Melkor.
 
-[[img:temple|Un temple circulaire au dôme noirci par la fumée domine une cité portuaire sous un ciel rouge|Le temple de Melkor à Armenelos.]]
+[[img:temple|Un temple circulaire au dôme noirci par la fumée au milieu d'une ville blanche|Le temple de Melkor à Armenelos.]]
 
 Dans la cour du roi pousse un arbre sacré : Nimlôth, l'Arbre Blanc, descendant des arbres de lumière de Valinor. Sauron ordonne de l'abattre.
 

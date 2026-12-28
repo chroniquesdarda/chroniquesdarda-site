@@ -45,7 +45,7 @@ LIEUX = [
      "related": ["/histoires/saroumane/", "/glossaire/gandalf/", "/questions/qui-est-tom-bombadil/"]},
 
     {"slug": "minas-tirith", "name": "Minas Tirith", "kicker": "la cité blanche du Gondor", "img": "minas-tirith",
-     "img_alt": "Une cité blanche à sept niveaux adossée à une montagne, au lever du soleil",
+     "img_alt": "Une cité blanche à sept niveaux, coupée par un éperon rocheux, au-dessus d'un premier mur noir",
      "where": "Au Gondor, adossée au mont Mindolluin, la dernière des Montagnes Blanches, face au Mordor de l'autre côté du fleuve Anduin.",
      "answer": "Minas Tirith est la capitale du Gondor, une cité de pierre blanche bâtie en sept niveaux contre le mont Mindolluin. D'abord appelée Minas Anor, la « Tour du Soleil », elle devient la « Tour de Garde » face au Mordor. Elle subit en 3019 le plus grand siège de la Guerre de l'Anneau.",
      "paras": [
@@ -73,7 +73,7 @@ LIEUX = [
      "related": ["/histoires/sauron/", "/questions/pourquoi-les-aigles-n-ont-pas-emmene-frodon/", "/histoires/gollum/"]},
 
     {"slug": "la-moria", "name": "La Moria", "kicker": "l'ancien royaume des Nains", "img": "moria",
-     "img_alt": "Une immense salle souterraine de piliers et de statues de nains, éclairée de braises, traversée par des voyageurs",
+     "img_alt": "Neuf voyageurs traversent une immense salle de piliers noirs, éclairés par un seul bâton",
      "where": "Sous les Monts Brumeux, entre l'Eregion à l'ouest et la vallée de l'Anduin à l'est.",
      "answer": "La Moria (Khazad-dûm pour les Nains) est l'immense cité souterraine creusée par les Nains sous les Monts Brumeux. Abandonnée après le réveil d'un Balrog, elle est traversée par la Communauté de l'Anneau, et Gandalf y tombe sur le pont de Khazad-dûm.",
      "paras": [
@@ -128,7 +128,7 @@ LIEUX = [
      "related": ["/histoires/saroumane/", "/lieux/fangorn/", "/glossaire/saroumane/"]},
 
     {"slug": "erebor", "name": "Erebor", "kicker": "la Montagne Solitaire", "img": "erebor",
-     "img_alt": "Une montagne solitaire au-dessus d'une plaine et d'une ville sur pilotis, survolée par un dragon rouge et or",
+     "img_alt": "Une montagne solitaire d'où sort une rivière, au-dessus de ruines",
      "where": "Au nord-est de la Forêt Noire, au-dessus de la plaine du Long Lac et de la ville de Dale.",
      "answer": "Erebor, la Montagne Solitaire, est le royaume des Nains de la lignée de Durin, au nord-est de la Forêt Noire. Pris par le dragon Smaug, il est reconquis par Thorin et ses compagnons avec l'aide de Bilbon, dans Le Hobbit.",
      "paras": [

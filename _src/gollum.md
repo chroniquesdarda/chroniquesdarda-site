@@ -14,7 +14,7 @@ Le jour de son anniversaire, Sméagol part pêcher en barque avec son ami Déago
 
 Sméagol le regarde, et le désire aussitôt. Il le réclame comme cadeau d'anniversaire. Déagol refuse : il lui a déjà fait un cadeau, celui-ci, c'est lui qui l'a trouvé. Alors Sméagol l'étrangle. Il prend l'Anneau, cache le corps, et rentre chez lui comme si de rien n'était.
 
-[[img:meurtre|Une silhouette rampante dans les roseaux au crépuscule, près d'un corps étendu au bord de l'eau|Sméagol étrangle Déagol et prend l'Anneau.]]
+[[img:meurtre|Deux petits personnages aux cheveux bouclés se disputent un anneau d'or dans l'herbe, au bord d'un fleuve|Sméagol et Déagol se disputent l'Anneau.]]
 
 L'Anneau le rend invisible. Sméagol s'en sert pour découvrir les secrets de sa famille et voler ses voisins. Il devient méchant, solitaire, et prend l'habitude de faire un bruit affreux avec sa gorge : « gollum, gollum ». C'est ainsi qu'on finit par l'appeler. Sa grand-mère, pour avoir la paix, le chasse de la maison.
 
@@ -48,7 +48,7 @@ Sauron le relâche, peut-être pour qu'il le mène à l'Anneau. Mais Gandalf aus
 
 [[img:capture|Un rôdeur encapuchonné traîne une créature maigre au bout d'une corde dans un marais brumeux|Aragorn capture Gollum près des Marais Morts.]]
 
-[[img:halls-elfes|Un roi elfe sur son trône de bois dans une grande salle souterraine|Gollum, prisonnier du roi des Elfes de la Forêt Noire.]]
+[[img:halls-elfes|Un roi elfe aux cheveux d'or, couronné de feuilles rouges, sur son trône de bois|Gollum, prisonnier du roi des Elfes de la Forêt Noire.]]
 
 [[img:evasion|Gollum, perché sur une branche, tandis que des Elfes et des Orques se battent dans la forêt|Gollum s'échappe pendant l'attaque des Orques.]]
 
@@ -68,7 +68,7 @@ Gollum jure sur le précieux de servir son maître. Pendant un temps, Sméagol s
 
 Le 25 mars 3019, Frodon et Sam atteignent la Crevasse du Destin, au cœur de la Montagne. Gollum les a suivis jusque-là. Au bord du gouffre, Frodon ne peut plus jeter l'Anneau. Il le passe à son doigt, et le réclame pour lui. Alors Gollum se jette sur lui, lui arrache le doigt d'un coup de dents, avec l'Anneau.
 
-[[img:montagne-du-destin|Gollum brandit l'Anneau au bord de la crevasse de feu, Frodon à terre derrière lui|Au bord de la Crevasse du Destin, Gollum reprend son précieux.]]
+[[img:montagne-du-destin|Gollum, de dos, brandit l'Anneau devant la crevasse de feu, Frodon à genoux derrière lui|Au bord de la Crevasse du Destin, Gollum reprend son précieux.]]
 
 Il danse de joie au bord du précipice, les yeux fixés sur son trésor. Il fait un pas de trop, et tombe dans le feu avec l'Anneau. L'Anneau Unique est détruit. Sauron disparaît. Gandalf l'avait dit, des mois plus tôt : Gollum avait encore un rôle à jouer, en bien ou en mal. Sans la pitié de Bilbon, puis celle de Frodon, l'Anneau n'aurait jamais été détruit.
 

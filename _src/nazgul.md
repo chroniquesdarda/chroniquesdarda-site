@@ -16,7 +16,7 @@ Pourquoi les Hommes ? Parce que les Hommes ont peur de la mort. Et ces anneaux p
 
 Sauron les offre à neuf hommes puissants. Des rois de l'Est et du Sud. Des sorciers. Trois d'entre eux sont de grands seigneurs de Númenor, le royaume des Hommes de la mer.
 
-[[img:neuf-rois|Une main tend un anneau d'or à un roi agenouillé, huit autres rois couronnés attendent autour de lui|Sauron offre les Neuf Anneaux aux rois des Hommes.]]
+[[img:neuf-rois|Un seigneur encapuchonné, de dos, tend un anneau d'or à neuf rois couronnés|Sauron offre les Neuf Anneaux aux rois des Hommes.]]
 
 Au début, tout leur sourit. Leurs royaumes s'enrichissent. Leurs ennemis tombent. Ils vivent bien plus longtemps que les autres hommes. Ils deviennent capables de voir des choses invisibles aux yeux des mortels.
 
@@ -38,7 +38,7 @@ Mille ans passent. Puis Sauron commence à se relever, en secret. Et les Neuf re
 
 Le premier d'entre eux, le plus puissant, s'appelle le Roi-Sorcier. Personne ne connaît plus son nom d'homme. Vers l'an mille trois cents du Troisième Âge, il s'installe au nord des Monts Brumeux. Il y fonde un royaume froid et sombre : l'Angmar.
 
-[[img:angmar|Un roi spectral couronné domine une armée sur des murailles noires dans des montagnes enneigées|Le Roi-Sorcier règne sur l'Angmar.]]
+[[img:angmar|Une forteresse noire aux bannières sombres dans des montagnes enneigées|L'Angmar, royaume du Roi-Sorcier.]]
 
 Sa mission est claire. Détruire ce qui reste des héritiers d'Élendil dans le Nord : le royaume d'Arnor, divisé en trois petits royaumes rivaux.
 
@@ -80,7 +80,7 @@ Ils traversent le fleuve Anduin, vêtus de longs manteaux noirs, montés sur des
 
 Ils arrivent dans la Comté le jour même où Frodon la quitte. À quelques heures près, tout était perdu.
 
-[[img:racine|Un cavalier noir penché sur un chemin de campagne, des hobbits cachés sous une racine|Les hobbits cachés sous une racine au passage d'un Cavalier Noir.]]
+[[img:racine|Trois hobbits couchés dans l'herbe derrière un arbre, un cavalier noir arrêté sur le chemin|Frodon, Sam et Pippin se cachent au passage d'un Cavalier Noir.]]
 
 Les Cavaliers Noirs suivent la piste des hobbits. Ils les flairent sur les chemins. À Bree, ils attaquent l'auberge en pleine nuit. Au Mont Venteux, sous la lune, cinq d'entre eux encerclent les hobbits.
 
@@ -96,7 +96,7 @@ Aragorn conduit les hobbits vers Fondcombe, aussi vite qu'il le peut. Au Gué de
 
 Alors la rivière se soulève. Elrond et Gandalf ont libéré les eaux. Une vague immense déferle, et dans l'écume galopent des chevaux blancs. Les Cavaliers Noirs sont emportés. Ils perdent leurs montures, et doivent retourner au Mordor à pied.
 
-[[img:gue|Des vagues en forme de chevaux blancs emportent des cavaliers noirs, un hobbit sur un cheval blanc atteint la rive|La crue du Gué de Bruinen.]]
+[[img:gue|Des vagues en forme de chevaux blancs emportent neuf cavaliers noirs|La crue du Gué de Bruinen.]]
 
 Quand ils reviennent, ce n'est plus à cheval. Les Nazgûl chevauchent désormais d'horribles bêtes ailées, sans plumes, aux ailes de cuir. Ils survolent la Terre du Milieu, et leur seul passage fait tomber les soldats à genoux.
 
@@ -116,7 +116,7 @@ Le jeune guerrier enlève son casque. De longs cheveux d'or tombent sur ses épa
 
 Elle tranche la tête de la bête ailée. Le Roi-Sorcier lève sa masse, brise son bouclier. Alors Merry, oublié de tous, frappe le spectre derrière le genou avec une épée ancienne, trouvée dans les Hauts des Galgals, forgée autrefois contre l'Angmar. Le sortilège qui unissait le spectre à sa volonté se brise. Éowyn plonge son épée sous la couronne.
 
-[[img:eowyn|Une guerrière aux cheveux d'or, épée levée, face à un roi spectral et à une bête ailée devant une cité en feu|Éowyn et Merry contre le Roi-Sorcier.]]
+[[img:eowyn|Une guerrière aux cheveux d'or, bouclier vert au cheval blanc, face à un roi spectral devant une cité en feu|Éowyn et Merry contre le Roi-Sorcier.]]
 
 Le Roi-Sorcier s'effondre. Son cri s'élève dans les airs et s'éteint à jamais. Il n'est pas tombé de la main d'un homme. Mais d'une femme et d'un hobbit.
 

@@ -36,13 +36,13 @@ Cinq cents ans passent. Le monde se reconstruit. Et dans l'ombre, Sauron observe
 
 Et il se présente aux Elfes, les mains ouvertes, avec une offre irrésistible : leur enseigner les secrets de la création.
 
-[[img:annatar|Annatar, être lumineux en robe d'or, accueilli par les forgerons elfes|Annatar, le Seigneur des Dons, accueilli en Eregion.]]
+[[img:annatar|Annatar, de dos, face à un forgeron elfe méfiant|Annatar, le Seigneur des Dons, accueilli en Eregion.]]
 
 Certains se méfient. Le grand roi elfe Gil-galad refuse de le recevoir. Elrond aussi garde ses distances. Et Galadriel, déjà, ne lui fait pas confiance. Mais dans le royaume d'Eregion, au pied des Montagnes de Brume, vivent les meilleurs forgerons elfes du monde. Leur chef s'appelle Celebrimbor. Il est le petit-fils de Fëanor, le créateur des Silmarils.
 
 Et comme son grand-père, il rêve de créer quelque chose de plus grand que lui. Annatar lui offre exactement ça. Pendant des siècles, ils travaillent ensemble. Et de leurs forges naissent les Anneaux de Pouvoir.
 
-[[img:forges-eregion|Elfes et Annatar forgeant des anneaux dans une grande forge|Les forges d'Eregion, où naissent les Anneaux de Pouvoir.]]
+[[img:forges-eregion|Un forgeron elfe martèle un anneau rougeoyant sous le regard d'un homme en cape, vu de dos|Les forges d'Eregion, où naissent les Anneaux de Pouvoir.]]
 
 Sept anneaux. Puis neuf. Des objets capables de ralentir le temps, de préserver, d'embellir le monde. Celebrimbor forge seul, en secret, trois anneaux de plus. Ceux-là, Sauron ne les a jamais touchés. Mais pendant ce temps, loin à l'est, dans le pays sombre de Mordor, Sauron forge un dernier anneau. Dans le feu de la Montagne du Destin, Orodruin.
 
@@ -56,7 +56,7 @@ Ils retirent leurs anneaux. Ils les cachent. Le piège n'a pas fonctionné. Alor
 
 Les Sept, il les donne aux seigneurs des Nains, mais les Nains résistent à son emprise : ils deviennent seulement plus avides d'or. Les Neuf, il les offre à des rois des Hommes. Ceux-là ne résistent pas. Un à un, ils deviennent ses esclaves. Des ombres. Des spectres. Les Nazgûl.
 
-[[img:neuf-rois|Une main tend un anneau d'or à un roi agenouillé, huit autres rois couronnés attendent autour de lui|Les Neuf, offerts aux rois des Hommes.]]
+[[img:neuf-rois|Un seigneur encapuchonné, de dos, tend un anneau d'or à neuf rois couronnés|Les Neuf, offerts aux rois des Hommes.]]
 
 ## ch4 | La chute de Númenor
 
@@ -90,7 +90,7 @@ Ils écrasent les armées de Sauron devant les portes du Mordor, puis assiègent
 
 Isildur ramasse les morceaux de l'épée de son père. Et d'un seul coup, il tranche le doigt de Sauron. Celui qui porte l'Anneau.
 
-[[img:isildur|Isildur tient l'Anneau près des fragments de l'épée de son père|Isildur prend l'Anneau.]]
+[[img:isildur|Isildur agenouillé, l'épée brisée de son père dans une main, l'Anneau dans l'autre|Isildur prend l'Anneau.]]
 
 Le corps de Sauron s'effondre. Son esprit s'enfuit dans les ténèbres. Elrond est là. Il supplie Isildur de jeter l'Anneau dans le feu de la montagne. Tout de suite. Pendant qu'il le peut encore. Isildur refuse. Il le garde. Deux ans plus tard, il tombe dans une embuscade d'orques près d'un fleuve. L'Anneau glisse de son doigt et disparaît dans l'eau.
 
@@ -118,7 +118,7 @@ L'idée qu'on puisse avoir l'Anneau Unique entre les mains, et vouloir le détru
 
 Au dernier moment, Frodon n'y arrive pas. L'Anneau est trop fort. Il le passe à son doigt. Et Gollum, surgi de l'ombre, le lui arrache d'un coup de dents… avant de basculer dans le feu.
 
-[[img:montagne-du-destin|Gollum au bord de la Crevasse du Destin, l'Anneau à la main|La Montagne du Destin.]]
+[[img:montagne-du-destin|Gollum, de dos, brandit l'Anneau devant la crevasse de feu|La Montagne du Destin.]]
 
 L'Anneau fond. Barad-dûr s'écroule. Les Nazgûl s'embrasent dans le ciel. La terre de Mordor tremble et s'ouvre. Et de la tour en ruine s'élève une ombre immense, noire, qui se penche un instant vers le monde… comme une main tendue. Puis un grand vent venu de l'Ouest la saisit… et la disperse. Sauron ne reviendra jamais.
 

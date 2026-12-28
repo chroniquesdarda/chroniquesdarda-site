@@ -87,7 +87,7 @@ FICHES = [
             ("La mort de Fëanor", [
                 "À peine débarqué, Fëanor écrase une armée d'Orques lors de la Bataille sous les Étoiles. Emporté par sa fureur, il poursuit les fuyards jusqu'aux abords d'Angband, où les Balrogs l'encerclent. Ses fils le ramènent mortellement blessé. Il meurt en maudissant Morgoth, et son corps se consume en cendres, tant son esprit était ardent.",
                 ("img", "feanor-balrogs", "Un guerrier elfe encerclé par des démons de feu", "Fëanor face aux Balrogs."),
-                ("img", "feanor-cendres", "Des elfes en deuil autour de cendres incandescentes", "Le corps de Fëanor se consume en cendres."),
+                ("img", "feanor-cendres", "Des elfes en deuil autour de cendres incandescentes, sous un ciel étoilé", "Le corps de Fëanor se consume en cendres."),
                 "Ses fils, liés par le serment, poursuivront les Silmarils jusqu'à la fin de l'Âge, quitte à attaquer d'autres Elfes. Le sort des trois joyaux est raconté dans <a href=\"/glossaire/silmarils/\">notre fiche sur les Silmarils</a>.",
             ]),
         ],
@@ -146,7 +146,7 @@ FICHES = [
         "seo_title": "Les Anneaux de Pouvoir : combien, qui les a forgés, qui les porte ? (Tolkien)",
         "description": "Les Anneaux de Pouvoir selon Tolkien : les Trois des Elfes, les Sept des Nains, les Neuf des Hommes et l'Anneau Unique. Qui les a forgés, qui les porte et ce qu'ils deviennent.",
         "lede": "Vingt anneaux, forgés au Second Âge par des Elfes trompés et par Sauron lui-même. Un seul les gouverne tous.",
-        "hero": "anneau-unique", "hero_alt": "Sauron lève l'Anneau Unique dans le feu de la Montagne du Destin",
+        "hero": "anneau-unique", "hero_alt": "Une main noire tient l'Anneau Unique devant les flammes",
         "essentiel": [
             "Il y a vingt Anneaux de Pouvoir : trois pour les Elfes, sept pour les Nains, neuf pour les Hommes, et l'Anneau Unique de Sauron.",
             "Ils sont forgés en Eregion au Second Âge par les forgerons elfes menés par Celebrimbor, avec l'aide de Sauron déguisé en Annatar.",
@@ -156,22 +156,22 @@ FICHES = [
         "sections": [
             ("Annatar, le Seigneur des Dons", [
                 "Vers l'an 1200 du Second Âge, un être lumineux se présente aux Elfes sous le nom d'Annatar, « le Seigneur des Dons ». C'est Sauron. Gil-galad et Elrond se méfient, Galadriel aussi. Mais les forgerons d'Eregion, menés par Celebrimbor, petit-fils de Fëanor, l'accueillent.",
-                ("img", "annatar", "Un être lumineux en robe dorée accueilli par des forgerons elfes", "Annatar en Eregion."),
+                ("img", "annatar", "Un visiteur en cape, vu de dos, face à un forgeron elfe méfiant", "Annatar en Eregion."),
                 "Avec son aide, ils forgent pendant des siècles des anneaux de plus en plus puissants. Vers 1590, Celebrimbor forge seul les Trois, les plus beaux, sans qu'Annatar y touche.",
-                ("img", "forges", "Des elfes et un être lumineux forgent des anneaux dans une grande forge", "Les forges d'Eregion."),
+                ("img", "forges", "Un forgeron elfe martèle un anneau rougeoyant sous le regard d'un homme en cape, vu de dos", "Les forges d'Eregion."),
                 ("img", "trois-anneaux", "Un forgeron elfe tient trois anneaux brillants", "Les Trois Anneaux des Elfes."),
             ]),
             ("L'Anneau Unique", [
                 "Vers 1600, Sauron forge en secret, dans le feu de la Montagne du Destin, un anneau qui doit dominer tous les autres. Il y verse une grande part de sa propre puissance. Dès qu'il le passe à son doigt, les Elfes l'entendent et comprennent la trahison : ils retirent leurs anneaux.",
-                ("img", "anneau-unique", "Un seigneur noir lève un anneau brûlant au milieu des flammes", "Sauron forge l'Anneau Unique."),
+                ("img", "anneau-unique", "Une main noire tient l'Anneau Unique devant les flammes", "Sauron forge l'Anneau Unique."),
                 ("img", "trahison", "Des forgerons elfes retirent leurs anneaux, effrayés", "Les Elfes découvrent la trahison."),
                 "Sauron déclare la guerre pour reprendre les anneaux. L'Eregion est détruite, Celebrimbor torturé et tué. Mais les Trois ont été cachés à temps.",
-                ("img", "anneaux-guerre", "Un seigneur noir en armure face à un forgeron elfe captif dans une cité en flammes", "La guerre des Elfes et de Sauron, et la chute de l'Eregion."),
+                ("img", "anneaux-guerre", "Un forgeron elfe captif entre deux orques, une silhouette noire se dresse dans la cité en flammes", "La guerre des Elfes et de Sauron, et la chute de l'Eregion."),
             ]),
             ("Les Sept, les Neuf et les Trois", [
                 "Les Sept sont donnés aux rois des Nains. Ils ne les asservissent pas, mais attisent leur soif d'or. Quatre sont détruits par des dragons, les autres repris par Sauron.",
                 "Les Neuf sont offerts à des rois et des sorciers des Hommes. Ils leur donnent une vie sans fin, puis les rendent invisibles et esclaves de l'Unique : ils deviennent les Nazgûl, les Spectres de l'Anneau.",
-                ("img", "neuf-rois", "Une main tend un anneau d'or à un roi agenouillé, huit autres rois couronnés attendent autour de lui", "Les Neuf, offerts aux rois des Hommes."),
+                ("img", "neuf-rois", "Un seigneur encapuchonné, de dos, tend un anneau d'or à neuf rois couronnés", "Les Neuf, offerts aux rois des Hommes."),
                 "Les Trois restent aux Elfes : Narya, l'Anneau de Feu, donné par Círdan à Gandalf ; Nenya, l'Anneau de l'Eau, porté par Galadriel ; Vilya, l'Anneau de l'Air, porté par Elrond. Ils servent à préserver, pas à dominer.",
             ]),
             ("Le destin de l'Unique", [
@@ -210,7 +210,7 @@ FICHES = [
                 "Son premier roi est Elros, fils d'Eärendil, qui a choisi d'être mortel quand son frère jumeau Elrond choisissait de rester Elfe. Les Númenóreens vivent trois fois plus longtemps que les autres Hommes, deviennent de grands marins et de grands bâtisseurs. Une seule règle : ne jamais naviguer vers l'ouest au point de perdre de vue les côtes de l'île.",
                 ("img", "numenor-ile-etoile", "Une île en forme d'étoile au milieu d'une mer étincelante, des navires au premier plan", "L'île en étoile de Númenor."),
                 ("img", "numenor-meneltarma", "Des pèlerins vêtus de blanc au sommet d'une montagne sacrée, face à la mer", "Le Meneltarma, la montagne sacrée au centre de l'île."),
-                ("img", "numenor-armenelos", "Une cité blanche aux tours dorées au bord d'un port", "Armenelos, la cité des rois."),
+                ("img", "numenor-armenelos", "Une cité blanche au pied d'une haute montagne, au milieu d'une plaine verte", "Armenelos, la cité des rois."),
             ]),
             ("La peur de la mort", [
                 "Au fil des siècles, les rois se mettent à envier l'immortalité des Elfes et à contester l'interdit. Le peuple se divise entre les Hommes du Roi et les Fidèles, restés amis des Elfes. En Terre du Milieu, les Númenóreens deviennent des conquérants qui lèvent des tributs.",
@@ -345,13 +345,13 @@ FICHES += [
         "sections": [
             ("Neuf rois des Hommes", [
                 "Après la forge de l'Anneau Unique, Sauron distribue les Neuf Anneaux à des hommes puissants : des rois, des sorciers, des guerriers, dont trois seigneurs de Númenor. Ils deviennent riches et redoutés. Mais leurs anneaux les consument lentement.",
-                ("img", "nazgul-neuf-rois", "Une main tend un anneau d'or à un roi agenouillé, huit autres rois couronnés attendent autour de lui", "Les Neuf Anneaux offerts aux rois des Hommes."),
+                ("img", "nazgul-neuf-rois", "Un seigneur encapuchonné, de dos, tend un anneau d'or à neuf rois couronnés", "Les Neuf Anneaux offerts aux rois des Hommes."),
                 "Un à un, ils deviennent invisibles, sauf aux yeux de ceux qui portent un anneau, et entrent dans le monde des ombres. Vers l'an 2251 du Second Âge, on les voit apparaître pour la première fois : les Úlairi, les Spectres de l'Anneau. Leur volonté n'est plus que celle de Sauron.",
                 ("img", "nazgul-spectres", "Neuf rois couronnés qui s'effacent en ombres grises dans le brouillard", "Les rois deviennent des spectres."),
             ]),
             ("Le Roi-Sorcier d'Angmar", [
                 "Le plus grand des Neuf, le Roi-Sorcier, fonde vers l'an 1300 du Troisième Âge le royaume d'Angmar, au nord des Monts Brumeux. Pendant des siècles, il fait la guerre aux héritiers d'Élendil, jusqu'à détruire en 1974 le dernier royaume du Nord, l'Arthedain.",
-                ("img", "nazgul-angmar", "Un roi spectral couronné domine une armée et des loups sur les remparts d'une forteresse enneigée", "Le Roi-Sorcier d'Angmar."),
+                ("img", "nazgul-angmar", "Une forteresse noire aux bannières sombres dans des montagnes enneigées", "L'Angmar, royaume du Roi-Sorcier."),
                 "L'année suivante, l'armée du Gondor et les Elfes l'écrasent à la bataille de Fornost. L'Elfe Glorfindel prédit alors que le Roi-Sorcier ne tombera pas de la main d'un homme. Il s'enfuit vers le sud.",
                 ("img", "nazgul-fornost", "Un seigneur elfe à cheval blanc charge un cavalier noir qui s'enfuit", "Glorfindel à la bataille de Fornost."),
                 "En 2002, les Nazgûl prennent la cité gondorienne de Minas Ithil. Elle devient Minas Morgul, la Tour de la Sorcellerie, d'où le Roi-Sorcier menacera le Gondor pendant plus de mille ans.",
@@ -359,14 +359,14 @@ FICHES += [
             ]),
             ("La traque de l'Anneau", [
                 "En 3018, Sauron apprend de Gollum que l'Anneau est chez un « Sacquet », dans la Comté. Il envoie les Neuf, vêtus de noir et montés sur des chevaux noirs. Ils arrivent dans la Comté le jour même où Frodon la quitte.",
-                ("img", "nazgul-cavalier-comte", "Un hobbit caché sous les racines d'un arbre, un cavalier noir à cheval sur le chemin", "Un Cavalier Noir dans la Comté."),
+                ("img", "nazgul-cavalier-comte", "Trois hobbits couchés dans l'herbe derrière un arbre, un cavalier noir arrêté sur le chemin", "Un Cavalier Noir dans la Comté."),
                 "Au Mont Venteux, le Roi-Sorcier frappe Frodon d'une lame de Morgul, dont un éclat cherche son cœur. Au Gué de Bruinen, les Neuf sont emportés par une crue qu'Elrond déchaîne, ornée de chevaux d'écume blanche. Ils perdent leurs montures et doivent retourner au Mordor.",
                 ("img", "nazgul-mont-venteux", "Des spectres armés d'épées encerclent des hobbits sur une colline en ruine", "L'attaque du Mont Venteux."),
-                ("img", "nazgul-gue", "Une crue de vagues en forme de chevaux emporte des cavaliers noirs, un elfe à cheval blanc sur la rive", "Le Gué de Bruinen."),
+                ("img", "nazgul-gue", "Une crue de vagues en forme de chevaux blancs emporte neuf cavaliers noirs", "Le Gué de Bruinen."),
             ]),
             ("La fin des Neuf", [
                 "Pendant la Guerre de l'Anneau, les Nazgûl reviennent montés sur des bêtes ailées. Devant Minas Tirith, le Roi-Sorcier affronte Éowyn, nièce du roi Théoden, déguisée en guerrier. Merry le frappe d'une lame ancienne forgée contre Angmar, et Éowyn l'achève : ce n'est pas un homme qui le tue, mais une femme et un hobbit.",
-                ("img", "nazgul-eowyn", "Une guerrière blonde affronte le Roi-Sorcier, un hobbit armé d'une dague derrière elle", "Éowyn et Merry face au Roi-Sorcier."),
+                ("img", "nazgul-eowyn", "Une guerrière blonde au bouclier orné d'un cheval blanc fait face au Roi-Sorcier, un hobbit armé d'une dague à ses côtés", "Éowyn et Merry face au Roi-Sorcier."),
                 "Le 25 mars 3019, quand l'Anneau tombe dans le feu, les huit derniers Nazgûl volent vers la Montagne du Destin. Ils sont pris dans l'éruption et disparaissent pour toujours.",
                 ("img", "nazgul-fin", "Des bêtes ailées en flammes tombent au-dessus d'un volcan en éruption", "La fin des Nazgûl."),
             ]),
@@ -404,7 +404,7 @@ FICHES += [
             ("Les cinq Istari", [
                 "Vers l'an 1000 du Troisième Âge, les Valar envoient en Terre du Milieu cinq messagers, les Istari, sous l'apparence de vieillards. Ils ne doivent pas dominer les peuples par la force, mais les aider à résister à Sauron. Olórin hésite : il craint Sauron. Il part pourtant.",
                 "Il y a Saroumane le Blanc, chef de l'ordre, Radagast le Brun, ami des bêtes et des oiseaux, et deux magiciens bleus qui partent vers l'Est et dont on n'entend plus parler. Gandalf arrive le dernier. À son débarquement aux Havres Gris, Círdan lui remet Narya, l'Anneau de Feu, au grand dépit de Saroumane.",
-                ("img", "saroumane-anneau-feu", "Un vieil elfe remet un anneau rouge à un magicien gris, un magicien blanc les observe", "Círdan confie Narya à Gandalf."),
+                ("img", "saroumane-anneau-feu", "Un vieil elfe barbu tend un anneau à pierre rouge à un magicien en gris", "Círdan confie Narya à Gandalf."),
                 ("img", "gandalf-radagast", "Un magicien brun assis dans une forêt entouré d'animaux", "Radagast le Brun."),
                 ("img", "gandalf-bleus", "Deux magiciens en bleu s'éloignent vers un soleil rouge à l'est", "Les deux magiciens bleus partent vers l'Est."),
             ]),
@@ -418,8 +418,8 @@ FICHES += [
                 "Dans la Moria, sur le pont de Khazad-dûm, Gandalf affronte un Balrog pour sauver la Communauté. Ils tombent ensemble dans l'abîme et combattent jusqu'au sommet d'une montagne, où Gandalf meurt après l'avoir vaincu. Il est renvoyé, plus puissant, en Gandalf le Blanc.",
                 ("img", "gandalf-gripoil", "Un magicien blanc chevauche un cheval blanc au galop dans les plaines", "Gandalf le Blanc sur Gripoil."),
                 "Il chasse Saroumane de l'ordre, défend Minas Tirith et, seul sur son cheval, tient tête au Roi-Sorcier devant la porte brisée de la cité. En 3021, sa mission accomplie, il embarque aux Havres Gris avec Frodon, Bilbon, Elrond et Galadriel. Ce n'est qu'à ce moment qu'il montre Narya à son doigt.",
-                ("img", "gandalf-portes", "Un magicien blanc à cheval fait face à un cavalier noir sous une porte en ruine", "Gandalf face au Roi-Sorcier, à la porte de Minas Tirith."),
-                ("img", "gandalf-havres", "Un magicien et des hobbits sur un quai, devant un navire blanc au coucher du soleil", "Le départ des Havres Gris."),
+                ("img", "gandalf-portes", "Un magicien en blanc à cheval, vu de dos, fait face à un cavalier noir couronné devant une porte brisée", "Gandalf face au Roi-Sorcier, à la porte de Minas Tirith."),
+                ("img", "gandalf-havres", "Trois hobbits sur un quai regardent des voyageurs embarquer sur un navire blanc au coucher du soleil", "Le départ des Havres Gris."),
             ]),
         ],
         "faq": [
@@ -441,7 +441,7 @@ FICHES += [
         "seo_title": "Saroumane : comment le chef des magiciens a trahi (Tolkien)",
         "description": "L'histoire de Saroumane selon Tolkien : chef des Istari et du Conseil Blanc, seigneur d'Orthanc, piégé par le palantír, traître à Gandalf, vaincu par les Ents, et sa fin misérable dans la Comté.",
         "lede": "Le plus grand des magiciens, envoyé pour combattre Sauron. Il a voulu l'Anneau pour lui-même, et il a fini sous les coups de son propre serviteur, sur le seuil d'un trou de hobbit.",
-        "hero": "saroumane-miniature", "hero_alt": "Saroumane, cheveux blancs, les mains sur un globe sombre qui reflète des flammes",
+        "hero": "saroumane-miniature", "hero_alt": "Saroumane, longue barbe blanche, robe aux couleurs changeantes, un bâton de bois à la main",
         "essentiel": [
             "Saroumane est un Maia, Curunír de son nom elfique, chef des cinq Istari envoyés pour s'opposer à Sauron au Troisième Âge.",
             "Il dirige le Conseil Blanc et s'installe dans la tour d'Orthanc, en Isengard. Par le palantír de la tour, il tombe sous l'emprise de Sauron.",
@@ -451,6 +451,7 @@ FICHES += [
         "sections": [
             ("Le chef de l'ordre", [
                 "Saroumane arrive le premier des Istari, vers l'an 1000 du Troisième Âge, vêtu de blanc. Il vient du peuple d'Aulë le forgeron, comme Sauron autrefois. Il est le plus savant des magiciens, et le plus fier.",
+                ("img", "saroumane-arrivee", "Cinq magiciens, un en blanc, un en gris, un en brun et deux en bleu, débarquent devant un elfe barbu", "L'arrivée des Istari aux Havres Gris."),
                 "Quand le Conseil Blanc se réunit en 2463 pour lutter contre l'ombre, c'est lui qu'on choisit pour le présider, contre l'avis de Galadriel, qui aurait préféré Gandalf.",
                 ("img", "saroumane-conseil", "Un magicien blanc debout parle devant des seigneurs elfes assis autour d'une table", "Saroumane préside le Conseil Blanc."),
             ]),
@@ -463,7 +464,7 @@ FICHES += [
             ("La trahison", [
                 "Saroumane abat les arbres de l'Isengard pour nourrir ses forges et lève une armée d'Orques et d'Uruk-hai. En 3018, Gandalf vient lui demander conseil. Saroumane lui propose de s'allier au pouvoir qui monte. Gandalf refuse : il est enfermé au sommet d'Orthanc, d'où l'aigle Gwaihir finit par le sauver.",
                 ("img", "saroumane-isengard", "Un magicien blanc contemple une vallée transformée en forges fumantes autour d'une tour", "L'Isengard devenu forge de guerre."),
-                ("img", "saroumane-gandalf-prisonnier", "Un magicien gris prisonnier au sommet d'une tour, un aigle géant arrive dans la nuit", "Gandalf prisonnier d'Orthanc."),
+                ("img", "saroumane-gandalf-prisonnier", "Un aigle gigantesque descend vers un magicien en gris seul au sommet d'une tour noire", "Gandalf prisonnier d'Orthanc."),
                 "Pendant que son armée attaque le Rohan au Gouffre de Helm, les Ents, menés par Sylvebarbe, détruisent l'Isengard et le noient sous les eaux de l'Isen. Enfermé dans sa tour, Saroumane refuse la dernière chance que lui offre Gandalf, qui brise son bâton et le chasse de l'ordre.",
                 ("img", "saroumane-ents", "Des arbres géants marchent et détruisent les murs de l'Isengard inondé", "Les Ents détruisent l'Isengard."),
                 ("img", "saroumane-baton-brise", "Un magicien blanc tend la main vers un autre au balcon d'une tour", "Gandalf brise le bâton de Saroumane."),
@@ -512,12 +513,12 @@ FICHES += [
             ]),
             ("Le duel", [
                 "En 3441, Sauron sort lui-même combattre sur les pentes de la Montagne du Destin. Il tue Gil-galad et Élendil, dont l'épée Narsil se brise sous lui. Mais Sauron est vaincu à son tour, et Isildur, avec le tronçon de l'épée de son père, lui tranche le doigt qui porte l'Anneau.",
-                ("img", "alliance-duel", "Deux rois combattent un géant en armure noire sur un volcan", "Gil-galad et Élendil face à Sauron."),
-                ("img", "alliance-isildur", "Isildur agenouillé près du corps de son père, l'Anneau dans la main", "Isildur prend l'Anneau."),
+                ("img", "alliance-duel", "Un roi elfe armé d'une lance et un roi des Hommes armé d'une épée face à une silhouette noire et brûlante", "Gil-galad et Élendil face à Sauron."),
+                ("img", "alliance-isildur", "Isildur agenouillé, une épée brisée dans une main, l'Anneau dans l'autre", "Isildur prend l'Anneau."),
             ]),
             ("Le refus et les Champs aux Iris", [
                 "Elrond et Círdan, présents à ses côtés, le pressent de jeter l'Anneau dans le feu tout proche. Isildur refuse : il le garde en compensation de la mort de son père et de son frère. Sauron n'est pas détruit, seulement privé de son corps et de sa puissance.",
-                ("img", "alliance-refus", "Un seigneur elfe tend la main vers Isildur qui serre l'Anneau contre lui", "Isildur refuse de détruire l'Anneau."),
+                ("img", "alliance-refus", "Elrond et Círdan face à Isildur, le poing serré contre lui, sur le champ de bataille", "Isildur refuse de détruire l'Anneau."),
                 "Deux ans plus tard, en l'an 2 du Troisième Âge, Isildur et ses fils tombent dans une embuscade d'Orques aux Champs aux Iris. Il passe l'Anneau, devient invisible et plonge dans l'Anduin. L'Anneau glisse de son doigt, et les Orques le tuent. L'Anneau reste au fond du fleuve près de deux mille cinq cents ans, jusqu'à ce que Déagol le trouve. La suite est dans <a href=\"/histoires/gollum/\">notre récit de Gollum</a>.",
                 ("img", "alliance-iris", "Isildur blessé dans le fleuve, l'Anneau s'éloignant de sa main", "Les Champs aux Iris."),
             ]),
@@ -563,7 +564,7 @@ FICHES += [
         "seo_title": "Les Balrogs : qui sont les démons de feu de Tolkien ?",
         "description": "Qui sont les Balrogs : des Maiar de feu passés à Morgoth, Gothmog, Ecthelion et Glorfindel, le Fléau de Durin dans la Moria, et le combat de Gandalf.",
         "lede": "Des esprits de feu qui ont choisi l'ombre avant même la création du monde. Il en a fallu un seul pour vider la plus grande cité des Nains.",
-        "hero": "balrog-miniature", "hero_alt": "Un démon de feu aux cornes immenses brandit un fouet de flammes",
+        "hero": "balrog-miniature", "hero_alt": "Un démon d'ombre à la crinière de flammes brandit une épée ardente devant des elfes",
         "essentiel": [
             "Les Balrogs sont des Maiar, des esprits de feu, séduits par Melkor dès l'origine du monde. Ils deviennent ses guerriers les plus redoutés.",
             "Armés de fouets de flammes et entourés d'ombre, ils tuent Fëanor et le roi Fingon au Premier Âge. Leur seigneur s'appelle Gothmog.",
@@ -630,6 +631,7 @@ FICHES += [
             ]),
             ("La chute", [
                 "En 510, une nuit de fête, Morgoth lance sur Gondolin des dragons de feu et des créatures de fer, menés par des Balrogs. La cité brûle. Ecthelion tue Gothmog, le seigneur des Balrogs, et meurt avec lui ; Turgon meurt dans sa tour. <a href=\"/glossaire/balrogs/\">Lire la fiche des Balrogs</a>.",
+                ("img", "gondolin-dragons-fer", "Un dragon de feu sans ailes brise le rempart d'une cité blanche", "L'assaut des dragons de Morgoth."),
                 "Idril avait fait creuser en secret un passage sous la montagne. Avec Tuor et le petit Eärendil, elle mène les survivants hors de la cité. Dans le col de Cirith Thoronath, Glorfindel se sacrifie pour les protéger d'un Balrog. Les rescapés atteignent les bouches du Sirion.",
                 ("img", "gondolin-idril-earendil", "Une femme elfe blonde, torche levée, guide un enfant et des réfugiés dans un tunnel", "Idril et le petit Eärendil dans le passage secret."),
                 ("img", "gondolin-fuite", "Des réfugiés montent un sentier de montagne enneigé avec des lanternes, la cité brûle derrière eux", "La fuite des survivants dans la montagne."),
@@ -875,6 +877,7 @@ FICHES += [
             ]),
             ("Les cinq magiciens", [
                 "Au Troisième Âge, les Valar envoient cinq Maiar en Terre du Milieu sous l'apparence de vieillards : Curumo (Saroumane), serviteur d'Aulë ; Olórin (Gandalf), qui vivait à Lórien ; Aiwendil (Radagast), serviteur de Yavanna ; et les deux magiciens bleus, Alatar et Pallando, serviteurs d'Oromë. <a href=\"/glossaire/gandalf/\">Lire la fiche Gandalf</a>.",
+                ("img", "saroumane-arrivee", "Cinq magiciens, un en blanc, un en gris, un en brun et deux en bleu, débarquent devant un elfe barbu", "L'arrivée des magiciens aux Havres Gris."),
             ]),
             ("Les Maiar de l'ombre", [
                 "Dès l'origine, Melkor attire à lui des Maiar. Le plus grand est Mairon, serviteur d'Aulë, qui devient Sauron. D'autres, des esprits de feu, deviennent les Balrogs. <a href=\"/histoires/sauron/\">Lire l'histoire de Sauron</a> et <a href=\"/glossaire/balrogs/\">la fiche des Balrogs</a>.",

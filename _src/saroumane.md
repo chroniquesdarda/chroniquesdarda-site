@@ -14,10 +14,12 @@ Vers l'an 1000 du Troisième Âge, les Valar s'inquiètent. Sauron reprend des f
 
 Le premier à débarquer, c'est Saroumane. Grand, les cheveux noirs, la voix d'une beauté incroyable. Il porte une robe blanche. Il est le chef de l'ordre.
 
+[[img:arrivee|Cinq magiciens, un en blanc, un en gris, un en brun et deux en bleu, débarquent devant un elfe barbu|L'arrivée des Istari aux Havres Gris.]]
+
 
 Gandalf arrive après lui. Plus petit, plus humble, vêtu de gris, appuyé sur un bâton. Mais Círdan, le seigneur des Havres, devine quelque chose que Saroumane ignore. Il remet à Gandalf l'un des trois anneaux des Elfes : Narya, l'Anneau de Feu.
 
-[[img:anneau-feu|Un vieux seigneur elfe remet un anneau à un magicien en gris, sous le regard d'un magicien en blanc|Círdan confie Narya à Gandalf.]]
+[[img:anneau-feu|Un vieil elfe barbu tend un anneau à pierre rouge à un magicien en gris|Círdan confie Narya à Gandalf.]]
 
 Saroumane finira par l'apprendre. Et il ne le pardonnera jamais.
 
@@ -51,7 +53,7 @@ Et quand deux esprits se rencontrent à travers les palantíri, c'est le plus fo
 
 Saroumane croit observer Sauron. En réalité, c'est Sauron qui l'observe. Jour après jour, il le séduit, l'effraie, le domine. Saroumane se persuade qu'il ne peut pas vaincre le Seigneur des Ténèbres. Alors autant s'allier à lui. Et peut-être, un jour, le trahir et prendre l'Anneau pour lui seul.
 
-[[img:hero|Un magicien aux cheveux noirs en robe aux mille couleurs, les mains sur une sphère où brille un œil de feu|Sauron domine Saroumane à travers le palantír.]]
+[[img:hero|Un vieux magicien en robe aux couleurs changeantes, la main au-dessus d'une sphère noire|Sauron domine Saroumane à travers le palantír.]]
 
 Il ne sait pas encore qu'il n'est plus qu'un pion.
 
