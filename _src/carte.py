@@ -26,7 +26,7 @@ LABELS = [
     ("Marais Morts", 1100, 612, "wood", None),
     # eaux
     ("Belegaer, la Grande Mer", 150, 640, "sea", None), ("Mer de Rhûn", 1378, 410, "water", None),
-    ("Anduin", 868, 345, "water", None), ("Brandevin", 372, 290, "water", None),
+    ("Anduin", 868, 345, "water", None), ("Brandevin", 372, 290, "water", None), ("Lac Evendim", 326, 131, "water", None),
     ("Gwathló", 420, 505, "water", None), ("Isen", 428, 618, "water", None),
     ("Entalluve", 745, 508, "water", None), ("Baie de Belfalas", 700, 945, "water", None),
     # lieux
